@@ -10,7 +10,7 @@ chapo: >-
 tags: ["Mercato", "Cyclisme féminin", "Saison 2027", "St Michel-Auber93"]
 ---
 
-À l'approche de la saison 2027, St Michel-Preference Home-Auber93, équipe française de rang Women's ProTeam, s'appuie sur plusieurs recrues italiennes. Deux contrats ont été annoncés en août et en septembre.
+À l'approche de la saison 2027, St Michel-Preference Home-Auber93, équipe française de rang Women's ProTeam, s'appuie sur plusieurs recrues italiennes. Les contrats de Martina Fidanza et de Cristina Tonetti ont été annoncés en août et en septembre.
 
 ## Martina Fidanza et Cristina Tonetti, pour deux ans
 
