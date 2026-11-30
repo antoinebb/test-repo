@@ -22,4 +22,4 @@ Le 10 janvier, Van Aert sera à Bilzen pour les championnats de Belgique. Il dis
 
 Sa participation aux Mondiaux en Belgique reste soumise à sélection : le coureur précise qu'il doit encore obtenir sa place dans l'équipe. « Les championnats du monde en Belgique sont évidemment quelque chose que j'attends avec impatience », a déclaré Van Aert.
 
-Il aborde cet hiver sans objectif chiffré. « Je veux y aller course par course, voir comment les choses évoluent et essayer de tirer le maximum de chaque course », a-t-il expliqué.
+Pour le reste de l'hiver, il compte avancer course par course. « Je veux y aller course par course, voir comment les choses évoluent et essayer de tirer le maximum de chaque course », a-t-il expliqué.
