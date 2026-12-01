@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Cofidis prolonge son engagement dans le cyclisme jusqu'en 2030"
-date: 2026-12-01 22:00:00 +0100
+date: 2026-12-01 21:55:00 +0100
 format: Mercato-équipes
 description: >-
   Cofidis prolonge de deux ans son engagement auprès de ses équipes masculine, féminine et para-cyclisme, jusqu'en 2030, avec un retour en WorldTour visé en 2029.
