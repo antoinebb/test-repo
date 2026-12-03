@@ -1,13 +1,13 @@
 ---
 layout: post
 title: "Noemi Rüegg prolonge chez EF jusqu'en 2029"
-date: 2026-12-03 21:55:00 +0100
+date: 2026-12-03 21:50:00 +0100
 format: Mercato-équipes
 description: >-
   La Suissesse Noemi Rüegg prolonge chez EF jusqu'à fin 2029. En 2027, elle débutera en février et visera Milan-San Remo.
 chapo: >-
   La Suissesse Noemi Rüegg a prolongé son contrat avec la formation féminine EF jusqu'à la fin de la saison 2029. L'équipe l'a annoncé jeudi 3 décembre.
-tags: ["Mercato", "Cyclisme féminin", "Noemi Rüegg", "Saison 2027"]
+tags: ["Mercato", "Saison 2027", "Tour Down Under"]
 ---
 
 Âgée de 25 ans, Noemi Rüegg s'engage pour trois saisons supplémentaires. Elle avait rejoint en 2024 l'équipe féminine, alors tout juste créée, et lui avait offert une victoire dès sa première journée de course, au Trofeo Felanitx-Colònia de Sant Jordi.
