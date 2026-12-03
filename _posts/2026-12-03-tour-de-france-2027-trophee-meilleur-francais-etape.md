@@ -4,10 +4,10 @@ title: "Tour de France 2027 : un trophée pour le meilleur Français d'étape"
 date: 2026-12-03 17:55:00 +0100
 format: Avant-course
 description: >-
-  Dès 2027, le Tour de France et le Tour Femmes récompenseront à chaque étape le premier Français et la première Française à franchir la ligne.
+  Dès 2027, le Tour de France et le Tour de France Femmes distingueront à chaque étape le premier Français et la première Française sur la ligne.
 chapo: >-
   À partir de 2027, chaque étape du Tour de France et du Tour de France Femmes avec Zwift distinguera le meilleur Français ou la meilleure Française. Annoncé jeudi 3 décembre, le trophée est porté par Krys.
-tags: ["Tour de France", "Tour de France Femmes", "Saison 2027"]
+tags: ["Tour de France 2027", "Avant-course", "Saison 2027"]
 ---
 
 Une nouvelle récompense fera son apparition sur les routes du Tour en 2027. Sur la course masculine, elle reviendra à chaque étape au premier coureur français à franchir la ligne d'arrivée. Sur le Tour de France Femmes avec Zwift, la première Française à terminer l'étape sera distinguée de la même manière.
@@ -20,4 +20,4 @@ Le trophée est porté par l'opticien Krys, qui a été pendant douze ans le par
 
 ## Dès l'été 2027
 
-La première attribution aura lieu lors de la prochaine édition. Le Tour de France 2027 s'élancera d'Édimbourg le 2 juillet. Le Tour de France Femmes avec Zwift suivra du 30 juillet au 7 août, avec un départ de Leeds et une arrivée au sommet du Puy de Dôme.
+La première attribution aura lieu lors de la prochaine édition. C'est d'Édimbourg, le 2 juillet, que partira la prochaine Grande Boucle. Le Tour de France Femmes avec Zwift suivra du 30 juillet au 7 août, avec un départ de Leeds et une arrivée au sommet du Puy de Dôme.
