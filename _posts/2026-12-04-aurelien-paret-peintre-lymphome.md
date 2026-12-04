@@ -18,7 +18,7 @@ Le suivi du Français est assuré par l'équipe médicale de Decathlon CMA CGM, 
 
 Le directeur général de l'équipe, Dominique Serieys, a lui aussi réagi : « Nous voulons avant tout regarder l'avenir avec espoir et optimisme. »
 
-## Un pilier de l'équipe
+## Son parcours
 
 Aurélien Paret-Peintre court pour la formation française depuis ses débuts professionnels. Il compte notamment à son palmarès une victoire d'étape sur le Tour d'Italie 2023.
 
