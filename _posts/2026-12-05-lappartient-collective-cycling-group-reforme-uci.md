@@ -24,7 +24,7 @@ En 2025, l'UCI avait bloqué le projet OneCycling, dont est issu le CCG, le juge
 
 ## Pas d'« argent facile »
 
-Évoquant les millions espérés du PIF, le fonds souverain saoudien, pour soutenir OneCycling, le président de l'UCI a rappelé qu'il s'agissait d'un investissement, dont les apporteurs attendent un retour, et non de sponsoring. « Tout le monde doit comprendre qu'il n'y a pas d'argent facile », a-t-il insisté.
+Évoquant les millions espérés du PIF pour soutenir OneCycling, le président de l'UCI a rappelé qu'il s'agissait d'un investissement, dont les apporteurs attendent un retour, et non de sponsoring. « Tout le monde doit comprendre qu'il n'y a pas d'argent facile », a-t-il insisté.
 
 Il défend aussi le modèle actuel, fondé sur le sponsoring, qui s'est montré selon lui « bien plus efficace » que celui d'autres sports pendant la crise du Covid. « Ne rêvez pas de millions qui ne reposent pas sur une économie réelle », a-t-il ajouté.
 
