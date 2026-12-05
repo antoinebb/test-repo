@@ -6,7 +6,7 @@ format: Analyse
 description: >-
   Le président de l'UCI se dit ouvert au Collective Cycling Group, lancé par des équipes, avant la présentation de sa réforme à Benidorm.
 chapo: >-
-  David Lappartient ne voit pas d'un mauvais œil le Collective Cycling Group, la société lancée en novembre par des équipes professionnelles. Le président de l'UCI prévient toutefois qu'il n'y a pas d'argent facile, à quelques jours de la présentation des grandes lignes de sa réforme.
+  David Lappartient ne voit pas d'un mauvais œil le Collective Cycling Group, la société lancée en novembre par des équipes professionnelles. Le président de l'UCI estime par ailleurs que de nouveaux revenus doivent reposer sur une économie réelle, à quelques jours de la présentation des grandes lignes de sa réforme.
 tags: ["UCI", "David Lappartient", "Collective Cycling Group", "Gouvernance", "WorldTour"]
 ---
 
@@ -20,13 +20,13 @@ Interrogé en entretien sur ce nouvel acteur, David Lappartient s'est montré ou
 
 Il distingue le CCG d'un circuit dissident : « Ce n'est pas une ligue dissidente, ce n'est dirigé contre aucune des parties prenantes, ni contre l'UCI. » Selon lui, le groupement veut travailler avec l'instance et rester en son sein.
 
-En 2025, l'UCI avait fermé la porte à un autre projet, OneCycling, qu'elle jugeait incompatible avec son cadre de gouvernance et de réglementation.
+En 2025, l'UCI avait bloqué le projet OneCycling, dont est issu le CCG, le jugeant incompatible avec son cadre de gouvernance et de réglementation.
 
 ## Pas d'« argent facile »
 
-Le dirigeant français met cependant en garde contre les attentes de nouveaux revenus. « Tout le monde doit comprendre qu'il n'y a pas d'argent facile », a-t-il insisté.
+Évoquant les millions espérés du PIF, le fonds souverain saoudien, pour soutenir OneCycling, le président de l'UCI a rappelé qu'il s'agissait d'un investissement, dont les apporteurs attendent un retour, et non de sponsoring. « Tout le monde doit comprendre qu'il n'y a pas d'argent facile », a-t-il insisté.
 
-Il défend aussi le modèle actuel, fondé sur le sponsoring, qu'il juge « bien plus efficace » face à la crise du Covid que celui d'autres sports. « Ne rêvez pas de millions qui ne reposent pas sur une économie réelle », a-t-il ajouté.
+Il défend aussi le modèle actuel, fondé sur le sponsoring, qui s'est montré selon lui « bien plus efficace » que celui d'autres sports pendant la crise du Covid. « Ne rêvez pas de millions qui ne reposent pas sur une économie réelle », a-t-il ajouté.
 
 ## Rendez-vous à Benidorm
 
