@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Pogačar devrait débuter sa saison 2027 à l'UAE Tour"
-date: 2026-12-06 18:25:00 +0100
+date: 2026-12-06 18:05:00 +0100
 format: Avant-course
 description: >-
   Selon Mauro Gianetti, Tadej Pogačar devrait lancer sa saison 2027 sur l'UAE Tour, la course de son équipe, organisée en février.
