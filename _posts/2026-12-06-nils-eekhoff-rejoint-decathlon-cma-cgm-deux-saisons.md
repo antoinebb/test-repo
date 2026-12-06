@@ -15,7 +15,3 @@ Nils Eekhoff change d'équipe. Le Néerlandais de 28 ans a signé avec Decathlon
 ## Sept saisons au niveau WorldTour chez Picnic PostNL
 
 Eekhoff quitte Picnic PostNL, formation avec laquelle il a passé sept saisons au niveau WorldTour. Chez les professionnels, il compte notamment Nokere Koerse 2025 à son palmarès.
-
-## Un rôle pour le sprint et les courses par étapes
-
-Romain Bardet, sports manager de Decathlon CMA CGM en 2027, a indiqué que le Néerlandais aiderait à renforcer le train de sprint de l'équipe, tout en soutenant ses ambitions sur les courses par étapes.
