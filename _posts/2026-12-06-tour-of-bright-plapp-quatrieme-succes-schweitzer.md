@@ -7,6 +7,13 @@ description: >-
   Luke Plapp remporte le Tour of Bright pour la quatrième année de suite. Chez les femmes, Tully Schweitzer gagne l'étape finale et le général.
 chapo: >-
   Luke Plapp (Jayco-AlUla) a remporté ce dimanche le Tour of Bright pour la quatrième année consécutive, en s'imposant au sommet du Mount Buffalo. Chez les femmes, Tully Schweitzer (Redcat) a conclu sa victoire au classement général par un succès au sprint sur la dernière étape.
+image: /assets/img/2026-12-06-tour-of-bright-illustration.jpg
+image_width: 1600
+image_height: 1073
+image_alt: "Deux coureurs cyclistes en maillots d'équipe prennent un virage en descente sur une route mouillée, dans une forêt d'eucalyptus embrumée"
+image_caption: "Image d'illustration, coureurs non identifiés."
+image_label: "Illustration"
+image_credit: "Peloton Actu"
 tags: ["Luke Plapp", "Tour of Bright", "Australie", "Jayco-AlUla"]
 ---
 
