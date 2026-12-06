@@ -10,7 +10,7 @@ chapo: >-
 tags: ["Luke Plapp", "Tour of Bright", "Australie", "Jayco-AlUla"]
 ---
 
-Course de club organisée dans les Alpes du Victoria, en Australie, le Tour of Bright ne figure pas au calendrier UCI. Il attire pourtant chaque mois de décembre, environ un mois avant le Tour Down Under, des coureurs professionnels, à commencer par Luke Plapp, qui court chez lui.
+Course de club organisée dans les Alpes du Victoria, en Australie, le Tour of Bright ne figure pas au calendrier UCI. Disputé en décembre, environ un mois avant le Tour Down Under, il attire pourtant des coureurs professionnels, à commencer par Luke Plapp, qui court chez lui.
 
 ## Plapp rattrape Shannon sur le gravier
 
@@ -18,7 +18,7 @@ L'étape finale masculine, longue de 67,1 km, avait été rallongée de 7 km pou
 
 Le coureur de Jayco-AlUla a rejoint Shannon à environ 12 km de l'arrivée. Les deux hommes ont franchi ensemble la portion de gravier, puis Plapp a attaqué dans le dernier virage pour s'imposer. « C'était sacrément dur de le rattraper », a-t-il reconnu (traduction de l'anglais). Julian Baudry (Team Brennan) a pris la troisième place, à 1 min 05 s, devant Mark O'Brien (Trappist).
 
-Au classement général final, Plapp devance Baudry, qui gagne deux places lors de cette dernière journée, et O'Brien. L'Australien avait construit son succès dès le contre-la-montre de samedi : sur 16,5 km, il avait signé un temps de 19 min 31 s, avec 53 secondes d'avance sur Harry Leask. Le matin même, sur la première étape (114 km), qui passait par le Tawonga Gap, O'Brien l'avait emporté en terminant avec lui.
+Au classement général final, Plapp devance Baudry, qui gagne deux places lors de cette dernière journée, et O'Brien. L'Australien avait construit son succès dès le contre-la-montre de samedi : sur 16,5 km, il avait signé un temps de 19 min 31 s, avec 53 secondes d'avance sur Harry Leask. Plus tôt dans la journée, sur la première étape (114 km), qui passait par le Tawonga Gap, O'Brien l'avait emporté en terminant avec lui.
 
 ## Schweitzer conclut au sprint
 
