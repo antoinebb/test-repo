@@ -16,6 +16,6 @@ Tadej Pogačar devrait faire sa rentrée 2027 à l'UAE Tour. C'est ce qu'a indiq
 
 Selon le dirigeant, le Tour de France reste l'objectif principal du Slovène pour la saison à venir.
 
-Gianetti a également affirmé que Pogačar était complètement remis de la chute subie sur la Vuelta, qui avait mis fin à sa saison 2026.
+Gianetti a également affirmé que Pogačar était complètement remis de la chute qui l'avait contraint à l'abandon sur la Vuelta.
 
 Le reste de son calendrier 2027 n'a pas été détaillé à ce stade.
