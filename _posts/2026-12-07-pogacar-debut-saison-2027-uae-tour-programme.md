@@ -18,4 +18,4 @@ Selon le dirigeant, le Tour de France reste l'objectif principal du Slovène pou
 
 Gianetti a également affirmé que Pogačar était complètement remis de la chute subie sur la Vuelta, qui avait mis fin à sa saison 2026.
 
-Ces déclarations donnent une direction pour le début de saison, mais l'article ne s'appuie sur aucun programme détaillé publié par l'équipe.
+Le reste de son calendrier 2027 n'a pas été détaillé à ce stade.
