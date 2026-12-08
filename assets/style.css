@@ -67,7 +67,6 @@ a { color: inherit; text-decoration-color: var(--accent); text-underline-offset:
 .card .thumb { display: block; margin-bottom: 12px; }
 .card .thumb img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: center 60%; background: var(--line); }
 .hero figcaption { margin-top: 6px; font: 13px/1.4 "Helvetica Neue", Arial, sans-serif; color: var(--muted); }
-.hero .credit { overflow-wrap: anywhere; }
 .hero .credit a { color: inherit; }
 .hero.inline { margin: 28px 0; }
 .hero.portrait { max-width: 440px; margin-left: auto; margin-right: auto; }
