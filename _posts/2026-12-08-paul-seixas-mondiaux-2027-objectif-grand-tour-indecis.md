@@ -7,6 +7,14 @@ description: >-
   Paul Seixas fait des Mondiaux 2027 son principal objectif. Strade Bianche et Tirreno sont au programme, pas encore le Tour ni le Giro.
 chapo: >-
   À la présentation de l'équipe Decathlon CMA CGM, lundi 7 décembre à Lille, Paul Seixas a désigné les championnats du monde comme son principal objectif de 2027. Strade Bianche et Tirreno-Adriatico sont à son programme, mais le choix entre Giro et Tour de France n'est pas arrêté.
+image: /assets/img/2026-12-08-seixas-victoire.jpg
+image_width: 1280
+image_height: 853
+image_alt: "Paul Seixas, en maillot Decathlon CMA CGM, célèbre en franchissant seul la ligne devant le public"
+image_caption: "Paul Seixas, vainqueur sous le maillot Decathlon CMA CGM."
+image_credit: "Kakoula10 (Wikimedia Commons)"
+image_license: "CC BY-SA 4.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 tags: ["Paul Seixas", "Decathlon CMA CGM", "Saison 2027", "Championnats du monde"]
 ---
 
@@ -15,6 +23,11 @@ Paul Seixas a un cap pour 2027 : les championnats du monde, organisés en Haute-
 ## Deux courses italiennes déjà connues
 
 Pour le début de saison, deux rendez-vous sont fixés. « Pour l'instant, je sais seulement que je vais faire les Strade Bianche et Tirreno-Adriatico », a-t-il indiqué.
+
+<figure class="hero inline portrait">
+  <img src="{{ '/assets/img/2026-12-08-seixas-podium-europe-2025.jpg' | relative_url }}" alt="Paul Seixas en maillot de l&#39;équipe de France, une médaille de bronze autour du cou" width="1280" height="1707" loading="lazy">
+  <figcaption>Paul Seixas, médaillé de bronze aux championnats d'Europe 2025. <span class="credit">Photo : Kakoula10 (Wikimedia Commons) · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Paul_Seixas_-_podium_medaille_bronze_-_2025_European_road_championship.jpg" rel="noopener">source</a></span></figcaption>
+</figure>
 
 ## Tour ou Giro, la question reste ouverte
 

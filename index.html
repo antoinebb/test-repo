@@ -6,7 +6,7 @@ title: Accueil
   {% for post in site.posts %}
   <article class="card{% if forloop.first %} lead{% endif %}">
     <p class="kicker">{{ post.format }} · <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d/%m/%Y" }}</time></p>
-    {% if post.image %}<a class="thumb" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ post.image | relative_url }}" alt="" width="{{ post.image_width | default: 1200 }}" height="{{ post.image_height | default: 675 }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}"></a>{% endif %}
+    {% if post.image %}<a class="thumb" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ post.image | relative_url }}" alt=""{% if post.image_position %} style="object-position: {{ post.image_position }}"{% endif %} width="{{ post.image_width | default: 1200 }}" height="{{ post.image_height | default: 675 }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}"></a>{% endif %}
     <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
     <p>{{ post.description }}</p>
   </article>

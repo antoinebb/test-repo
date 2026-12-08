@@ -7,6 +7,16 @@ description: >-
   Le Belge Oliver Naesen, 36 ans, annonce que 2027 sera sa dernière saison. Il espère ensuite devenir directeur sportif.
 chapo: >-
   Oliver Naesen a annoncé que la saison 2027 serait la dernière de sa carrière. Le coureur belge de Decathlon CMA CGM, 36 ans, s'est exprimé en marge de la présentation de son équipe à Lille, lundi 7 décembre, et dit espérer devenir directeur sportif.
+image: /assets/img/2026-12-08-naesen-tour-2025.jpg
+image_width: 1280
+image_height: 1183
+image_alt: "Oliver Naesen, dossard 155, roule au milieu du public"
+image_caption: "Oliver Naesen (dossard 155) sur le Tour de France 2025."
+image_credit: "Renhour48 (Wikimedia Commons)"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+image_source: "https://commons.wikimedia.org/wiki/Category:Tour_de_France_2025,_%C3%A9tape_4"
+image_position: "center 12%"
 tags: ["Oliver Naesen", "Decathlon CMA CGM", "Saison 2027", "Fin de carrière"]
 ---
 
@@ -17,6 +27,11 @@ La date de sortie est fixée : Oliver Naesen raccrochera à l'issue de la saison
 Naesen a rejoint en 2017 la formation française alors nommée AG2R La Mondiale, devenue depuis Decathlon CMA CGM. Il n'en est plus parti.
 
 Cette même année 2017, il a été sacré champion de Belgique sur route. Son palmarès compte aussi deux victoires à la Bretagne Classic, en 2016 et en 2018, ainsi qu'une deuxième place sur Milan-Sanremo en 2019.
+
+<figure class="hero inline portrait">
+  <img src="{{ '/assets/img/2026-12-08-naesen-portrait.jpg' | relative_url }}" alt="Oliver Naesen en maillot Decathlon CMA CGM, les mains posées sur son vélo" width="1280" height="2538" loading="lazy">
+  <figcaption>Oliver Naesen sous les couleurs de Decathlon CMA CGM. <span class="credit">Photo : Joost Pauwels (Wikimedia Commons) · <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener">CC0</a></span></figcaption>
+</figure>
 
 ## L'envie de passer dans la voiture
 
