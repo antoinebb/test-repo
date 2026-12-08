@@ -9,7 +9,7 @@ layout: default
   <figure class="hero">
     <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}" width="{{ page.image_width | default: 1200 }}" height="{{ page.image_height | default: 675 }}" fetchpriority="high">
     <figcaption>
-      {% if page.image_caption %}{{ page.image_caption }} {% endif %}<span class="credit">{{ page.image_label | default: "Photo" }} : {{ page.image_credit }}{% if page.image_license %} · {% if page.image_license_url %}<a href="{{ page.image_license_url }}" rel="license noopener">{{ page.image_license }}</a>{% else %}{{ page.image_license }}{% endif %}{% endif %}{% if page.image_source %} · <a href="{{ page.image_source }}" rel="noopener">source</a>{% endif %}</span>
+      {% if page.image_caption %}{{ page.image_caption }} {% endif %}<span class="credit">{{ page.image_label | default: "Photo" }} : {{ page.image_credit }}{% if page.image_license %} · {% if page.image_license_url %}<a href="{{ page.image_license_url }}" rel="license noopener">{{ page.image_license }}</a>{% else %}{{ page.image_license }}{% endif %}{% endif %}{% if page.image_source %} · <a href="{{ page.image_source }}" rel="noopener">source</a>{% endif %}{% if page.image_modification %} · {{ page.image_modification }}{% endif %}</span>
     </figcaption>
   </figure>
   {% endif %}

@@ -12,11 +12,12 @@ image_width: 1280
 image_height: 1144
 image_alt: "Laura Molenaar à vélo en montée, en tenue VolkerWessels, encouragée par deux spectateurs"
 image_caption: "Laura Molenaar, ici avec VolkerWessels sur le Tour de France Femmes 2025."
-image_credit: "Tournasol7 (Wikimedia Commons)"
+image_credit: "« Laura Molenaar TdFF 2025 (98) » par Tournasol7, via Wikimedia Commons"
 image_license: "CC BY 4.0"
-image_license_url: "https://creativecommons.org/licenses/by/4.0/"
-image_source: "https://commons.wikimedia.org/wiki/Category:Tour_de_France_Femmes_2025,_%C3%A9tape_9"
+image_license_url: "https://creativecommons.org/licenses/by/4.0/deed.fr"
 image_position: "center 15%"
+image_source: "https://commons.wikimedia.org/wiki/File:Laura_Molenaar_TdFF_2025_(98).jpg"
+image_modification: "Aucune modification."
 tags: ["Cyclisme féminin", "Decathlon CMA CGM", "Julie Bego", "Saison 2027"]
 ---
 
@@ -30,7 +31,7 @@ La Française Océane Mahé rejoint également le projet. Elle s'est imposée en
 
 <figure class="hero inline portrait">
   <img src="{{ '/assets/img/2026-12-08-bego-glasgow-2023.jpg' | relative_url }}" alt="Julie Bego sourit sur le podium, vêtue du maillot arc-en-ciel et d&#39;une médaille d&#39;or" width="1280" height="1707" loading="lazy">
-  <figcaption>Julie Bego, championne du monde juniors à Glasgow en 2023. <span class="credit">Photo : CS Wolves (Wikimedia Commons) · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a></span></figcaption>
+  <figcaption>Julie Bego, championne du monde juniors à Glasgow en 2023. <span class="credit">Photo : « Julie Bego - 2023 UCI Road World Championships (Women's junior road race - podium) » par Cs-wolves, via Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Julie_Bego_-_2023_UCI_Road_World_Championships_(Women%27s_junior_road_race_-_podium).jpg" rel="noopener">source</a> · Aucune modification.</span></figcaption>
 </figure>
 
 ## L'effectif 2027

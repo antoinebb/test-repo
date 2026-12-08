@@ -12,9 +12,11 @@ image_width: 1280
 image_height: 853
 image_alt: "Paul Seixas, en maillot Decathlon CMA CGM, célèbre en franchissant seul la ligne devant le public"
 image_caption: "Paul Seixas, vainqueur sous le maillot Decathlon CMA CGM."
-image_credit: "Kakoula10 (Wikimedia Commons)"
+image_credit: "« Paul Seixas - Vainqueur en solitaire - Faun Ardèche Classic 2026 » par Kakoula10, via Wikimedia Commons"
 image_license: "CC BY-SA 4.0"
-image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+image_source: "https://commons.wikimedia.org/wiki/File:Paul_Seixas_-_Vainqueur_en_solitaire_-_Faun_Ard%C3%A8che_Classic_2026.jpg"
+image_modification: "Aucune modification."
 tags: ["Paul Seixas", "Decathlon CMA CGM", "Saison 2027", "Championnats du monde"]
 ---
 
@@ -26,7 +28,7 @@ Pour le début de saison, deux rendez-vous sont fixés. « Pour l'instant, je sa
 
 <figure class="hero inline portrait">
   <img src="{{ '/assets/img/2026-12-08-seixas-podium-europe-2025.jpg' | relative_url }}" alt="Paul Seixas en maillot de l&#39;équipe de France, une médaille de bronze autour du cou" width="1280" height="1707" loading="lazy">
-  <figcaption>Paul Seixas, médaillé de bronze aux championnats d'Europe 2025. <span class="credit">Photo : Kakoula10 (Wikimedia Commons) · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Paul_Seixas_-_podium_medaille_bronze_-_2025_European_road_championship.jpg" rel="noopener">source</a></span></figcaption>
+  <figcaption>Paul Seixas, médaillé de bronze aux championnats d'Europe 2025. <span class="credit">Photo : « Paul Seixas - podium médaille bronze - 2025 European road championship » par Kakoula10, via Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Paul_Seixas_-_podium_medaille_bronze_-_2025_European_road_championship.jpg" rel="noopener">source</a> · Aucune modification.</span></figcaption>
 </figure>
 
 ## Tour ou Giro, la question reste ouverte
