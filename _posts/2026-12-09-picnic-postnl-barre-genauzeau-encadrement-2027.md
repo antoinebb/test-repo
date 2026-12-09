@@ -22,7 +22,7 @@ Benoît Génauzeau est un ancien coureur. Il a passé l'essentiel de sa carrièr
 
 ## Wiersma et Welten complètent l'annonce
 
-Anton Wiersma, formé à la logistique, a progressé au sein de BikeAid, dont il était devenu l'un des principaux coaches. Bram Welten, apprécié pour son sens tactique et sa lecture de la course, change de rôle et accompagnera la nouvelle génération.
+Anton Wiersma, issu du monde de la logistique, a progressé au sein de BikeAid, dont il était devenu l'un des principaux coaches. Bram Welten, apprécié pour son sens tactique et sa lecture de la course, change de rôle et accompagnera la nouvelle génération.
 
 « Nous sommes heureux d'accueillir Cédric, Benoit et Anton dans l'équipe », a déclaré Roy Curvers, de la direction sportive de la formation (traduction de l'anglais).
 
