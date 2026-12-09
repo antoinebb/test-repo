@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Le GP La Marseillaise 2027 est annulé pour raisons financières"
-date: 2026-12-09 14:05:00 +0100
+date: 2026-12-09 13:58:00 +0100
 format: Analyse
 description: >-
   La 49e édition du GP La Marseillaise, prévue le 31 janvier 2027, n'aura pas lieu : baisse des aides locales et départ de partenaires.
