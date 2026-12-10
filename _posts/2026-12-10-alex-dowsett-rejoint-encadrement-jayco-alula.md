@@ -15,6 +15,7 @@ image_caption: "Photo d'archive : Alex Dowsett lors du contre-la-montre des Cham
 image_credit: "Cs-wolves (Wikimedia Commons)"
 image_license: "CC BY-SA 4.0"
 image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+image_position: "center 6%"
 image_source: "https://commons.wikimedia.org/wiki/File:Alex_Dowsett_-_2018_UEC_European_Road_Championships_(Men%27s_time_trial).jpg"
 tags: ["Jayco AlUla", "Alex Dowsett", "XDS Astana", "Encadrement sportif", "Saison 2027"]
 ---
