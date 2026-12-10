@@ -18,8 +18,8 @@ Sa mission consiste à renforcer le département performance de l'équipe. Elle 
 
 ## Après un passage chez XDS Astana
 
-Dowsett arrive de XDS Astana. Après sa carrière de coureur, il avait fait son retour dans le peloton en intégrant le staff de performance de l'équipe kazakhe, son premier rôle d'encadrement chez les professionnels.
+Dowsett arrive de XDS Astana. Après sa carrière de coureur, il avait fait son retour dans le peloton en intégrant le staff de performance de l'équipe kazakhe.
 
-## Un spécialiste du chrono
+## Ancien détenteur du record de l'heure
 
-Le Britannique a mis fin à sa carrière de coureur à la fin de la saison 2022. Spécialiste de l'effort solitaire, il a détenu le record de l'heure. Son palmarès compte aussi deux victoires d'étape au Tour d'Italie et six titres de champion national.
+Le Britannique a mis fin à sa carrière de coureur à la fin de la saison 2022. Il a détenu le record de l'heure. Son palmarès compte aussi deux victoires d'étape au Tour d'Italie et six titres de champion national.
