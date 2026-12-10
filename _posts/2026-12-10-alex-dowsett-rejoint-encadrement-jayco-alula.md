@@ -6,7 +6,7 @@ format: Mercato-équipes
 description: >-
   L'ancien détenteur du record de l'heure Alex Dowsett quitte XDS Astana pour devenir responsable de la performance technique de Jayco AlUla.
 chapo: >-
-  Alex Dowsett change d'équipe WorldTour. L'ancien rouleur britannique, qui travaillait dans le staff de XDS Astana, a été recruté par la structure GreenEDGE Cycling, qui gère Jayco AlUla, comme responsable de la performance technique. L'arrivée a été annoncée mercredi 9 décembre.
+  Alex Dowsett change d'équipe. L'ancien rouleur britannique, qui travaillait dans le staff de XDS Astana, a été recruté par la structure GreenEDGE Cycling, qui gère Jayco AlUla, comme responsable de la performance technique. L'arrivée a été annoncée mercredi 9 décembre.
 tags: ["Jayco AlUla", "Alex Dowsett", "XDS Astana", "Encadrement sportif", "Saison 2027"]
 ---
 
@@ -18,7 +18,7 @@ Sa mission consiste à renforcer le département performance de l'équipe. Elle 
 
 ## Après un passage chez XDS Astana
 
-Dowsett arrive de XDS Astana. Après sa carrière de coureur, il avait fait son retour dans le peloton en intégrant le staff de performance de l'équipe kazakhe.
+Dowsett arrive de XDS Astana. Après sa carrière de coureur, il avait rejoint le staff de performance de cette formation.
 
 ## Ancien détenteur du record de l'heure
 
