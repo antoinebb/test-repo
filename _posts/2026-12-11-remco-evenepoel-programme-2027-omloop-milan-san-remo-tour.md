@@ -10,7 +10,7 @@ chapo: >-
 tags: ["Remco Evenepoel", "Red Bull-Bora-Hansgrohe", "Saison 2027", "Milan-San Remo", "Tour de France 2027"]
 ---
 
-Remco Evenepoel a présenté ce vendredi 11 décembre son programme pour 2027, lors de la journée médias de Red Bull-Bora-Hansgrohe à Palma de Majorque. Pour sa deuxième saison sous ces couleurs, le Belge de 26 ans garde le Tour de France comme objectif central, mais il construit le printemps le plus chargé en classiques de sa carrière.
+Remco Evenepoel a présenté ce vendredi 11 décembre son programme pour 2027, lors de la journée médias de Red Bull-Bora-Hansgrohe à Palma de Majorque. Pour sa deuxième saison sous ces couleurs, le Belge de 26 ans garde le Tour de France comme objectif central, et élargit son printemps à de nouvelles classiques.
 
 ## Un printemps à quatre classiques majeures
 
