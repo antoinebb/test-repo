@@ -7,6 +7,14 @@ description: >-
   L'UCI a publié la liste des équipes professionnelles 2027 et confirmé le refus des licences WorldTour de Picnic PostNL, qui saisit le TAS.
 chapo: >-
   L'UCI a publié ce vendredi la liste des 52 équipes professionnelles enregistrées pour 2027 et confirmé que Picnic PostNL perd ses licences WorldTour, chez les hommes comme chez les femmes. L'équipe a annoncé faire appel devant le Tribunal arbitral du sport.
+image: /assets/img/2026-12-11-uci-52-equipes-peloton-tour-2026.jpg
+image_width: 1280
+image_height: 985
+image_alt: "Le peloton du Tour de France 2026 sur une route bordée de spectateurs, avec un motard en tête et une montagne en arrière-plan"
+image_caption: "Photo d'archive : le peloton lors du Tour de France 2026."
+image_credit: "Florian Pépellin"
+image_license: "CC BY-SA 4.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
 tags: ["UCI", "Picnic PostNL", "WorldTour", "Licences 2027", "Saison 2027"]
 ---
 
