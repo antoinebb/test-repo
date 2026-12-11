@@ -4,7 +4,7 @@ title: "Picnic PostNL privée de licence WorldTour pour 2027"
 date: 2026-12-11 08:15:00 +0100
 format: Mercato-équipes
 description: >-
-  Les équipes masculine et féminine de Picnic PostNL n'obtiennent pas de licence WorldTour 2027. L'équipe veut saisir le TAS. L'UCI n'a rien officialisé.
+  Les équipes masculine et féminine de Picnic PostNL n'ont pas de licence WorldTour 2027. L'équipe veut saisir le TAS. L'UCI n'a rien officialisé.
 chapo: >-
   Picnic PostNL ne fera pas partie du WorldTour en 2027. Ses équipes masculine et féminine n'ont pas obtenu de licence pour la saison prochaine, selon des informations concordantes apparues jeudi 10 décembre au soir. L'équipe néerlandaise entend contester la décision devant le Tribunal arbitral du sport. Ni l'UCI ni la formation n'ont encore communiqué officiellement.
 tags: ["Picnic PostNL", "UCI", "WorldTour", "Licences 2027", "Saison 2027"]
