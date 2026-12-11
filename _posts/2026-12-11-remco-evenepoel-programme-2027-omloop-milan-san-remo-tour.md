@@ -8,12 +8,12 @@ description: >-
 chapo: >-
   Red Bull-Bora-Hansgrohe a dévoilé ce vendredi à Majorque le programme 2027 de Remco Evenepoel. Le Belge élargit son printemps avec deux premières, l'Omloop Nieuwsblad et Milan-San Remo, mais fait l'impasse sur Paris-Roubaix et sur le Giro. Deuxième du dernier Tour de France, il y retournera pour jouer la victoire.
 tags: ["Remco Evenepoel", "Red Bull-Bora-Hansgrohe", "Saison 2027", "Milan-San Remo", "Tour de France 2027"]
-image: /assets/img/2026-12-11-remco-evenepoel-presentation-tour-2026.jpg
+image: /assets/img/2026-12-11-remco-evenepoel-presentation-tour-2026-leger.jpg
 image_width: 1280
 image_height: 1369
 image_alt: "Remco Evenepoel en maillot Red Bull-Bora-Hansgrohe, lunettes relevées sur la tête, sur la scène de la présentation des équipes"
-image_caption: "Photo d'archive : Remco Evenepoel lors de la présentation des équipes du Tour de France 2026."
-image_credit: "MFonzatti (Wikimedia Commons)"
+image_caption: "Remco Evenepoel à la présentation des équipes du Tour de France 2026."
+image_credit: "MFonzatti / Wikimedia Commons"
 image_license: "CC BY-SA 4.0"
 image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
 image_position: "center 20%"
