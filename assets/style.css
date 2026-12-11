@@ -76,3 +76,12 @@ a { color: inherit; text-decoration-color: var(--accent); text-underline-offset:
   .post h1 { font-size: 28px; }
   .card.lead h2 { font-size: 26px; }
 }
+
+.pager { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 24px 0 8px; font-size: 16px; }
+.pager a { text-decoration: none; }
+.pager a:hover { text-decoration: underline; }
+.pager .pages { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.pager .pages a, .pager .pages .current { min-width: 32px; padding: 4px 8px; text-align: center; border: 1px solid var(--line); border-radius: 4px; }
+.pager .pages .current { background: var(--line); font-weight: 600; }
+.pager .off { visibility: hidden; }
+@media (max-width: 600px) { .pager .pages { display: none; } .pager { padding-top: 16px; } }
