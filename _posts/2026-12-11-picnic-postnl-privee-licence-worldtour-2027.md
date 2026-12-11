@@ -8,6 +8,15 @@ description: >-
 chapo: >-
   Picnic PostNL n'aurait pas obtenu de licence WorldTour pour 2027, selon des informations concordantes apparues jeudi 10 décembre au soir. Selon les mêmes sources, l'équipe néerlandaise entend contester la décision devant le Tribunal arbitral du sport. Ni l'UCI ni la formation n'ont encore communiqué publiquement.
 tags: ["Picnic PostNL", "UCI", "WorldTour", "Licences 2027", "Saison 2027"]
+image: /assets/img/2026-12-11-picnic-postnl-tour-2026.jpg
+image_width: 1280
+image_height: 855
+image_alt: "Les coureurs de Picnic PostNL alignés sur scène avec leurs vélos, en maillot bleu, rouge et orange"
+image_caption: "Photo d'archive : l'équipe Picnic PostNL lors de la présentation des équipes du Tour de France 2026."
+image_credit: "MFonzatti (Wikimedia Commons)"
+image_license: "CC BY-SA 4.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+image_source: "https://commons.wikimedia.org/wiki/File:TDF2026-0_04_Picnic-PostNL.jpg"
 ---
 
 Picnic PostNL n'aurait pas obtenu de licence WorldTour pour 2027. L'information est apparue jeudi 10 décembre en soirée, recoupée par plusieurs sources indépendantes : l'équipe masculine de la formation néerlandaise ne retrouverait pas sa place dans la première division la saison prochaine.
