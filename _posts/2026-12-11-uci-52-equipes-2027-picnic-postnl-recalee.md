@@ -14,7 +14,7 @@ L'Union cycliste internationale a rendu publique, vendredi 11 décembre, la list
 
 ## Picnic PostNL privée de WorldTour
 
-Le communiqué confirme ce qui circulait depuis la veille au soir. Team Picnic PostNL, qui ne disposait que d'une licence d'un an pour 2026, a vu sa demande de prolongation rejetée par la commission des licences de l'UCI. La décision concerne l'équipe masculine et l'équipe féminine.
+Team Picnic PostNL, qui ne disposait que d'une licence d'un an pour 2026, a vu sa demande de prolongation rejetée par la commission des licences de l'UCI. La décision concerne l'équipe masculine et l'équipe féminine.
 
 L'UCI a ensuite précisé que la commission avait jugé, à la suite d'une nouvelle évaluation du critère financier, que les circonstances ne permettaient pas de prolonger les deux licences. Elle rappelle que les licences d'un an accordées pour 2026 l'avaient été en raison de préoccupations liées à ce même critère.
 
@@ -24,14 +24,14 @@ Picnic PostNL a annoncé qu'elle ferait appel immédiatement devant le Tribunal 
 
 ## Jayco GreenEdge et Lease a Bike sur la liste
 
-Parmi les 17 WorldTeams masculines, douze ont été enregistrées directement. Les deux formations australiennes y figurent sous le nom de Team Jayco GreenEdge, chez les hommes comme chez les femmes. L'équipe masculine jusqu'ici appelée Visma \| Lease a Bike apparaît sous le nom de Lease a Bike Men's Pro Cycling Team, et sa formation féminine sous celui de Rabobank \| Lease a Bike Women's Pro Cycling Team.
+Parmi les 17 WorldTeams masculines, douze ont été enregistrées directement, dont Team Jayco GreenEdge. L'équipe féminine du même nom figure parmi les douze Women's WorldTeams enregistrées directement. L'équipe masculine néerlandaise apparaît sous le nom de Lease a Bike Men's Pro Cycling Team, et la formation féminine Rabobank \| Lease a Bike Women's Pro Cycling Team figure, elle aussi, parmi les Women's WorldTeams enregistrées directement.
 
 Cinq autres WorldTeams ont été validées par la commission des licences après audition : Bahrain Victorious, Lotto Intermarché, Soudal-Safety Jogger, XDS Astana Team et Decathlon CMA CGM Team. L'enregistrement de XDS Astana reste conditionné à la remise de documents complémentaires dans un délai fixé.
 
-Chez les ProTeams masculines, Pinarello Q36.5 et XEFI ont aussi dû passer devant la commission. XEFI, le nouveau nom de l'équipe française jusqu'ici connue sous le nom de TotalEnergies, est soumise à la même condition qu'XDS Astana.
+Chez les ProTeams masculines, Pinarello Q36.5 Pro Cycling Team et XEFI ont aussi dû passer devant la commission. XEFI est soumise à la même condition qu'XDS Astana.
 
 ## Quatre ProTeams invitées partout
 
-En application du règlement, quatre ProTeams masculines seront invitées à toutes les épreuves du WorldTour en 2027 : Pinarello Q36.5, Tudor, Cofidis et XEFI. Chez les femmes, Laboral Kutxa-Fundación Euskadi et VolkerWessels sont invitées à toutes les courses du Women's WorldTour.
+En application du règlement, quatre ProTeams masculines seront invitées à toutes les épreuves du WorldTour en 2027 : Pinarello Q36.5, Tudor Pro Cycling Team, Cofidis et XEFI. Chez les femmes, Laboral Kutxa-Fundación Euskadi et VolkerWessels Cycling Team sont invitées à toutes les courses du Women's WorldTour.
 
-Côté féminin, Decathlon CMA CGM fait son entrée parmi les Women's ProTeams, aux côtés notamment de Cofidis, de St Michel-Préférence Home-Auber 93 et de Mayenne Monbana My Pie. Canyon//SRAM a été validée comme WorldTeam après audition.
+Côté féminin, Decathlon CMA CGM fait son entrée parmi les Women's ProTeams, aux côtés notamment de Cofidis Women Team, de St Michel-Préférence Home-Auber 93 et de Mayenne Monbana My Pie. Canyon//SRAM Scalable Capital a été validée comme Women's WorldTeam après audition.
