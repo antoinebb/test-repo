@@ -20,6 +20,6 @@ Castelli explique s'être inspiré de certaines des tenues les plus marquantes d
 
 ## Les coureurs conquis
 
-Paul Magnier et Tim Merlier ont donné leur avis dans le communiqué de présentation. « C'est simple et épuré, et on voit tout de suite que c'est notre équipe », a déclaré Paul Magnier (traduction de l'anglais). « C'est un beau maillot. Épuré, classique, avec ce bleu du Wolfpack », a ajouté Tim Merlier (traduction de l'anglais).
+Paul Magnier et Tim Merlier ont donné leur avis dans le communiqué de présentation. « C'est simple et épuré, et on voit tout de suite que c'est notre équipe », a déclaré Paul Magnier (traduction de l'anglais). « C'est un beau maillot. Épuré, classique, et ce bleu du Wolfpack », a ajouté Tim Merlier (traduction de l'anglais).
 
 La tenue a été présentée par un communiqué, des photos et une vidéo publiés par l'équipe sur ses canaux officiels.
