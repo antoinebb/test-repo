@@ -6,7 +6,7 @@ format: Avant-course
 description: >-
   Tom Pidcock reprendra au Tour de la Région de Murcie le 12 février, avec Milan-San Remo, les Ardennaises et le Tour de France au programme.
 chapo: >-
-  Tom Pidcock a présenté son programme provisoire pour 2027. Le leader de Pinarello-Q36.5 reprendra la compétition au Tour de la Région de Murcie, le 12 février, avant un printemps tourné vers Milan-San Remo et les classiques ardennaises, puis le Tour de France. Le Britannique reconnaît des erreurs et un sprint en recul.
+  Tom Pidcock a présenté son programme provisoire pour 2027. Le coureur de Pinarello-Q36.5 reprendra la compétition au Tour de la Région de Murcie, le 12 février, avant un printemps tourné vers Milan-San Remo et les classiques ardennaises, puis le Tour de France. Le Britannique reconnaît des erreurs et un sprint en recul.
 tags: ["Tom Pidcock", "Pinarello-Q36.5", "Saison 2027", "Milan-San Remo", "Tour de France 2027"]
 ---
 
@@ -16,9 +16,9 @@ Tom Pidcock a détaillé ses plans pour la saison 2027 lors de la journée médi
 
 Le Britannique reprendra la compétition en Espagne, au Tour de la Région de Murcie, programmé les 12 et 13 février. Il enchaînera avec la Clásica Jaén et le Tour de l'Algarve, toujours en février.
 
-En mars, il est attendu aux Strade Bianche, puis à Milano-Torino et à Milan-San Remo, le 20 mars, avant le Tour de Catalogne. Fin avril, il disputera les trois classiques ardennaises : l'Amstel Gold Race, la Flèche Wallonne et Liège-Bastogne-Liège.
+En mars, il est attendu aux Strade Bianche, puis à Milano-Torino et à Milan-San Remo, le 20 mars, avant le Tour de Catalogne. En avril, il disputera les trois classiques ardennaises : l'Amstel Gold Race, la Flèche Wallonne et Liège-Bastogne-Liège.
 
-Après le Tour de Suisse en juin, il prendra le départ du Tour de France, qui partira d'Édimbourg le vendredi 2 juillet. Les championnats du monde figurent aussi dans ses réflexions, sans être arrêtés à ce stade.
+Après le Tour de Suisse en juin, il prendra le départ du Tour de France, qui partira d'Édimbourg le vendredi 2 juillet. Les championnats du monde complètent ce programme provisoire.
 
 Pidcock a terminé dans le top 10 du Tour de France 2026.
 
