@@ -8,6 +8,15 @@ description: >-
 chapo: >-
   Tom Pidcock a présenté son programme provisoire pour 2027. Le coureur de Pinarello-Q36.5 reprendra la compétition au Tour de la Région de Murcie, le 12 février, avant un printemps tourné vers Milan-San Remo et les classiques ardennaises, puis le Tour de France. Le Britannique reconnaît des erreurs et un sprint en recul.
 tags: ["Tom Pidcock", "Pinarello-Q36.5", "Saison 2027", "Milan-San Remo", "Tour de France 2027"]
+image: /assets/img/2026-12-11-tom-pidcock-gand-2025.jpg
+image_width: 1280
+image_height: 1923
+image_alt: "Tom Pidcock souriant sur scène, en maillot de l'équipe Q36.5 et casquette, devant un fond bleu"
+image_caption: "Photo d'archive : Tom Pidcock lors d'une présentation d'équipe à Gand, en mars 2025."
+image_credit: "Joost Pauwels (Wikimedia Commons)"
+image_license: "CC0"
+image_position: "center 15%"
+image_source: "https://commons.wikimedia.org/wiki/File:Tom_Pidcock_(2025).jpg"
 ---
 
 Tom Pidcock a détaillé ses plans pour la saison 2027 lors de la journée médias de son équipe, Pinarello-Q36.5, organisée mardi 8 décembre à Jávea, en Espagne. Le programme reste provisoire.
