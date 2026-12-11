@@ -26,6 +26,6 @@ Cette issue s'inscrit dans une année d'incertitude. En décembre 2025, lors de 
 
 En octobre 2026, Picnic PostNL ne figurait pas parmi les équipes ayant remis à temps les documents essentiels en vue de leur enregistrement pour 2027, selon la liste publiée par l'UCI. L'équipe avait expliqué devoir encore fournir des informations sur la finalisation d'un partenariat avec un fournisseur technique pour la saison à venir.
 
-L'UCI devait publier la liste définitive des équipes pour 2027 au plus tard le 8 décembre. Cette date est passée sans publication.
+L'UCI devait publier le 8 décembre la liste définitive des équipes WorldTour et ProTeams enregistrées pour 2027. Cette date est passée sans publication.
 
-Mercredi 9 décembre, Picnic PostNL présentait encore son encadrement sportif pour 2027, avec notamment l'arrivée de Cédric Barre et Benoît Génauzeau.
+Mercredi 9 décembre, Picnic PostNL présentait encore son encadrement sportif pour 2027, avec notamment l'arrivée de Cédric Barre et Benoît Genauzeau.
