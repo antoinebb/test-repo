@@ -24,7 +24,7 @@ Pidcock a terminé dans le top 10 du Tour de France 2026.
 
 ## Un Monument ou un podium
 
-Interrogé sur ce qui lui paraît le plus accessible, une victoire sur un Monument ou un podium du Tour, il répond qu'« il y a plus de chances de gagner un Monument », tout en estimant que « les deux sont possibles » au regard de ses capacités (traduction de l'anglais).
+Partagé entre une première victoire sur un Monument et un podium du Tour, il estime qu'« il y a plus de chances de gagner un Monument », tout en jugeant que « les deux sont possibles » au regard de ses capacités (traduction de l'anglais).
 
 ## Des erreurs à corriger
 
