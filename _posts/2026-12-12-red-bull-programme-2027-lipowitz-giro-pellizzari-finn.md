@@ -8,16 +8,16 @@ description: >-
 chapo: >-
   Red Bull-Bora-Hansgrohe a détaillé vendredi à Majorque les grandes lignes de sa saison 2027. Florian Lipowitz fait l'impasse sur le Tour de France pour viser le Giro avec Jai Hindley et Giulio Pellizzari, lui-même prévu ensuite sur la Grande Boucle. Lorenzo Finn débutera en WorldTour dès janvier, au Tour Down Under.
 tags: ["Red Bull-Bora-Hansgrohe", "Florian Lipowitz", "Giulio Pellizzari", "Lorenzo Finn", "Saison 2027"]
-image: /assets/img/2026-12-12-red-bull-podium-slovenie-2026.jpg
+image: /assets/img/2026-12-12-pellizzari-vrsic-slovenie-2026.jpg
 image_width: 1280
-image_height: 912
-image_alt: "Florian Lipowitz en maillot vert au centre du podium du Tour de Slovénie 2026, entre Giulio Pellizzari en maillot Red Bull-Bora-Hansgrohe et Jakob Omrzel en maillot Bahrain Victorious"
-image_caption: "Photo d'archive : Florian Lipowitz (au centre) et Giulio Pellizzari (à gauche) sur le podium final du Tour de Slovénie 2026, avec Jakob Omrzel à droite."
+image_height: 869
+image_alt: "Giulio Pellizzari en maillot Red Bull-Bora-Hansgrohe, sur son vélo dans la montée du col de Vršič"
+image_caption: "Photo d'archive : Giulio Pellizzari dans la montée du col de Vršič lors de la 4e étape du Tour de Slovénie 2026."
 image_credit: "Petar Milošević (Wikimedia Commons)"
 image_license: "CC BY-SA 4.0"
 image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-image_position: "center 25%"
-image_source: "https://commons.wikimedia.org/wiki/File:2026_Tour_of_Slovenia_podium_(1st_Florian_Lipowitz,_2nd_Giulio_Pellizzari,_3rd_Jakob_Omrzel).jpg"
+image_position: "center 10%"
+image_source: "https://commons.wikimedia.org/wiki/File:Giulio_Pellizzari_(team_Red_Bull-Bora-hansgrohe),_Stage_4,_2026_Tour_of_Slovenia.jpg"
 ---
 
 Red Bull-Bora-Hansgrohe a présenté le vendredi 11 décembre, lors de sa journée médias à Palma de Majorque, les programmes 2027 de ses principaux leaders. La formation allemande s'est fixé pour objectif de gagner un grand tour, en commençant par le Giro, en mai.
@@ -41,8 +41,8 @@ Les trois coureurs suivront d'abord des programmes séparés. Hindley ouvrira sa
 Après le Giro, Giulio Pellizzari figure sur la liste préliminaire de l'équipe pour le Tour de France, où il roulerait aux côtés de Remco Evenepoel. Ce serait sa première participation à la Grande Boucle, et donc son premier doublé Giro-Tour. « Je vais faire le Tour de France en 2027 », a-t-il affirmé vendredi à Majorque.
 
 <figure class="hero inline">
-  <img src="{{ '/assets/img/2026-12-12-pellizzari-vrsic-slovenie-2026.jpg' | relative_url }}" alt="Giulio Pellizzari en maillot Red Bull-Bora-Hansgrohe, sur son vélo dans la montée du col de Vršič" width="1280" height="869" loading="lazy">
-  <figcaption>Photo d'archive : Giulio Pellizzari dans la montée du col de Vršič lors de la 4e étape du Tour de Slovénie 2026. <span class="credit">Photo : Petar Milošević (Wikimedia Commons) · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Giulio_Pellizzari_(team_Red_Bull-Bora-hansgrohe),_Stage_4,_2026_Tour_of_Slovenia.jpg" rel="noopener">source</a></span></figcaption>
+  <img src="{{ '/assets/img/2026-12-12-red-bull-podium-slovenie-2026.jpg' | relative_url }}" alt="Florian Lipowitz en maillot vert au centre du podium du Tour de Slovénie 2026, entre Giulio Pellizzari en maillot Red Bull-Bora-Hansgrohe et Jakob Omrzel en maillot Bahrain Victorious" width="1280" height="912" loading="lazy">
+  <figcaption>Photo d'archive : Florian Lipowitz (au centre) et Giulio Pellizzari (à gauche) sur le podium final du Tour de Slovénie 2026, avec Jakob Omrzel à droite. <span class="credit">Photo : Petar Milošević (Wikimedia Commons) · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026_Tour_of_Slovenia_podium_(1st_Florian_Lipowitz,_2nd_Giulio_Pellizzari,_3rd_Jakob_Omrzel).jpg" rel="noopener">source</a></span></figcaption>
 </figure>
 
 Sixième du Giro 2025 et vainqueur du Tour des Alpes en avril dernier, l'Italien de 23 ans disputera en mai son quatrième Tour d'Italie.
