@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Lipowitz au Giro, Pellizzari prévu au Giro et au Tour en 2027"
-date: 2026-12-12 14:30:00 +0100
+date: 2026-12-12 13:45:00 +0100
 format: Mercato-équipes
 description: >-
   Red Bull-Bora-Hansgrohe envoie Lipowitz, Hindley et Pellizzari au Giro 2027. Pellizzari est prévu au Tour, Finn débute au Tour Down Under.
