@@ -10,11 +10,21 @@ chapo: >-
 tags: ["Cyclo-cross", "Coupe du monde", "Casasola", "Fouquenet", "Glasgow"]
 ---
 
+<figure class="hero inline portrait">
+  <img src="{{ '/assets/img/2026-12-13-casasola-maasmechelen-2026.jpg' | relative_url }}" alt="Sara Casasola à vélo, en maillot vert, blanc et rouge" width="1280" height="1600">
+  <figcaption>Photo d'archive : Sara Casasola à la Coupe du monde de cyclo-cross de Maasmechelen (Belgique), le 24 janvier 2026. <span class="credit">Photo : Hoebele (Wikimedia Commons) · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_Sara_Casasola.jpg" rel="noopener">source</a></span></figcaption>
+</figure>
+
 ## Partie dès le premier tour
 
 Le parcours très boueux de Kelvingrove Park n'a laissé que peu de répit aux coureuses. Casasola a pris les devants dès le premier tour, bouclé avec 12 secondes d'avance, et n'a plus été rejointe. Amandine Fouquenet, bien partie, passait alors à 15 secondes. L'Italienne a livré une course sans faute, pendant que plusieurs de ses rivales enchaînaient les erreurs.
 
 Lucinda Brand, championne du monde en titre, et Ceylin Alvarado ont été piégées dès l'entame. Brand, tombée en début de course, a ensuite remonté jusqu'à la deuxième place. Manon Bakker complète le podium. Première Française, Amandine Fouquenet prend la 6e place, à 2'47" de la gagnante.
+
+<figure class="hero inline portrait">
+  <img src="{{ '/assets/img/2026-12-13-fouquenet-maasmechelen-2026.jpg' | relative_url }}" alt="Amandine Fouquenet à vélo, en maillot blanc et rouge" width="777" height="1036" loading="lazy">
+  <figcaption>Photo d'archive : Amandine Fouquenet à la Coupe du monde de cyclo-cross de Maasmechelen (Belgique), le 24 janvier 2026. <span class="credit">Photo : Hoebele (Wikimedia Commons) · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_Amandine_Fouquenet_1.jpg" rel="noopener">source</a></span></figcaption>
+</figure>
 
 ## Deux victoires de rang
 
