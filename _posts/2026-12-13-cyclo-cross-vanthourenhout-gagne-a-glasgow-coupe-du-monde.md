@@ -30,7 +30,7 @@ Derrière, Cameron Mason a accéléré et s'est un temps détaché du groupe de 
 
 ## Le classement de la Coupe du monde
 
-Vanthourenhout signe sa première victoire de la saison en Coupe du monde. Il profite aussi de l'absence de Thibau Nys, vainqueur des deux premières manches, pour lui ravir la première place.
+Vanthourenhout signe sa sixième victoire de la saison toutes compétitions confondues, et sa première en Coupe du monde. Il profite aussi de l'absence de Thibau Nys, vainqueur des deux premières manches, pour lui ravir la première place.
 
 1. Michael Vanthourenhout (BEL), 90 points
 2. Thibau Nys (BEL), 80
