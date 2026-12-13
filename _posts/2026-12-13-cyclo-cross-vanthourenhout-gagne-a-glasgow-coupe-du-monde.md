@@ -25,6 +25,11 @@ Vanthourenhout signe sa première victoire de la saison en Coupe du monde. Il pr
 3. Cameron Mason (GBR), 69
 4. Joran Wyseure (BEL), 66
 5. Jente Michels (BEL), 63
+6. Witse Meeussen (BEL), 57
+7. Gerben Kuypers (BEL), 57
+8. Tibor Del Grosso (NED), 56
+9. Kevin Kuhn (SUI), 55
+10. Joris Nieuwenhuis (NED), 47
 
 ## Le top 10 à Glasgow
 
@@ -34,7 +39,7 @@ Vanthourenhout signe sa première victoire de la saison en Coupe du monde. Il pr
 4. Jente Michels (BEL), à 53"
 5. Joran Wyseure (BEL), à 1'07"
 6. Kevin Kuhn (SUI), à 1'18"
-7. Witse Meeussen (BEL)
-8. Gerben Kuypers (BEL)
-9. Joris Nieuwenhuis (NED)
-10. Stefano Viezzi (ITA)
+7. Witse Meeussen (BEL), à 1'29"
+8. Gerben Kuypers (BEL), à 1'30"
+9. Joris Nieuwenhuis (NED), à 2'03"
+10. Stefano Viezzi (ITA), à 2'15"
