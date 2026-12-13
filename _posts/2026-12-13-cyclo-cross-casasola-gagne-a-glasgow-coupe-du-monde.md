@@ -3,6 +3,8 @@ layout: post
 title: "Casasola s'impose à Glasgow et prend la tête de la Coupe du monde"
 date: 2026-12-13 14:46:00 +0100
 format: Cyclo-cross
+thumb: /assets/img/2026-12-13-casasola-maasmechelen-2026.jpg
+thumb_position: "center 15%"
 description: >-
   Sara Casasola gagne en solitaire à Glasgow et prend la tête de la Coupe du monde femmes de cyclo-cross. Amandine Fouquenet termine 6e.
 chapo: >-
