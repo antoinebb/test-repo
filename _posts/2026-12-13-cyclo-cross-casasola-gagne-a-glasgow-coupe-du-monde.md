@@ -12,7 +12,7 @@ tags: ["Cyclo-cross", "Coupe du monde", "Casasola", "Fouquenet", "Glasgow"]
 
 ## Partie dès le premier tour
 
-Le parcours très boueux de Kelvingrove Park n'a laissé que peu de répit aux coureuses. Casasola a pris les devants dès le premier tour, bouclé avec 12 secondes d'avance, et n'a plus été rejointe. Amandine Fouquenet, bien partie, passait alors à 15 secondes. Elle a livré une course sans faute, pendant que plusieurs de ses rivales enchaînaient les erreurs.
+Le parcours très boueux de Kelvingrove Park n'a laissé que peu de répit aux coureuses. Casasola a pris les devants dès le premier tour, bouclé avec 12 secondes d'avance, et n'a plus été rejointe. Amandine Fouquenet, bien partie, passait alors à 15 secondes. L'Italienne a livré une course sans faute, pendant que plusieurs de ses rivales enchaînaient les erreurs.
 
 Lucinda Brand, championne du monde en titre, et Ceylin Alvarado ont été piégées dès l'entame. Brand, tombée en début de course, a ensuite remonté jusqu'à la deuxième place. Manon Bakker complète le podium. Première Française, Amandine Fouquenet prend la 6e place, à 2'47" de la gagnante.
 
