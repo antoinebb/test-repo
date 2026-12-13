@@ -12,9 +12,9 @@ tags: ["Cyclo-cross", "Coupe du monde", "Vanthourenhout", "Verstrynge", "Glasgow
 
 ## Seul dès le deuxième tour
 
-Sur le parcours boueux de Kelvingrove Park, Tibor Del Grosso a pris le meilleur départ avant de reculer. Vanthourenhout est passé à l'offensive dès le deuxième tour et s'est isolé en tête. À l'entame de la troisième boucle, il comptait déjà une quinzaine de secondes d'avance sur Kevin Kuhn, son premier poursuivant. Il n'a plus été repris.
+Sur le parcours boueux de Kelvingrove Park, Tibor Del Grosso a pris le meilleur départ avant de reculer. Vanthourenhout a attaqué dans le dévers au deuxième des sept tours et s'est isolé en tête. À l'entame de la troisième boucle, il comptait déjà une quinzaine de secondes d'avance sur Kevin Kuhn, son premier poursuivant. Il n'a plus été repris et s'est imposé en 1 h 00 min 16 s.
 
-Derrière, Emiel Verstrynge s'est dégagé du groupe de chasse pour prendre la deuxième place, dès son premier cyclo-cross de l'hiver. Cameron Mason complète le podium à domicile, malgré un départ manqué qui l'avait obligé à remonter.
+Derrière, Emiel Verstrynge s'est dégagé en fin de course du groupe de chasse pour prendre la deuxième place, dès son premier cyclo-cross de l'hiver. Cameron Mason complète le podium à domicile, malgré un départ manqué qui l'avait obligé à remonter.
 
 ## Le classement de la Coupe du monde
 
@@ -31,9 +31,9 @@ Vanthourenhout signe sa première victoire de la saison en Coupe du monde. Il pr
 1. Michael Vanthourenhout (BEL)
 2. Emiel Verstrynge (BEL), à 31"
 3. Cameron Mason (GBR), à 41"
-4. Jente Michels (BEL)
-5. Joran Wyseure (BEL)
-6. Kevin Kuhn (SUI)
+4. Jente Michels (BEL), à 53"
+5. Joran Wyseure (BEL), à 1'07"
+6. Kevin Kuhn (SUI), à 1'18"
 7. Witse Meeussen (BEL)
 8. Gerben Kuypers (BEL)
 9. Joris Nieuwenhuis (NED)
