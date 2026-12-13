@@ -2,11 +2,11 @@
 layout: post
 title: "Casasola s'impose à Glasgow et prend la tête de la Coupe du monde"
 date: 2026-12-13 14:46:00 +0100
-format: Compte rendu
+format: Cyclo-cross
 description: >-
   Sara Casasola gagne en solitaire à Glasgow et prend la tête de la Coupe du monde femmes de cyclo-cross. Amandine Fouquenet termine 6e.
 chapo: >-
-  Sara Casasola a gagné en solitaire la 3e manche de la Coupe du monde femmes, ce dimanche 13 décembre à Glasgow. L'Italienne devance Lucinda Brand de 49 secondes et Manon Bakker de 57 secondes, et s'empare de la tête de la Coupe du monde.
+  Sara Casasola a gagné en solitaire la 3e manche de la Coupe du monde de cyclo-cross femmes, ce dimanche 13 décembre à Glasgow. L'Italienne devance Lucinda Brand de 49 secondes et Manon Bakker de 57 secondes, et s'empare de la tête de la Coupe du monde.
 tags: ["Cyclo-cross", "Coupe du monde", "Casasola", "Fouquenet", "Glasgow"]
 ---
 
