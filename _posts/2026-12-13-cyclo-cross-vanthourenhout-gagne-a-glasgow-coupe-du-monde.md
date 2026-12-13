@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Vanthourenhout gagne à Glasgow et prend la tête de la Coupe du monde"
-date: 2026-12-13 16:18:00 +0100
+date: 2026-12-13 16:15:00 +0100
 format: Cyclo-cross
 description: >-
   Michael Vanthourenhout gagne en solitaire à Glasgow devant Verstrynge et Mason, et prend la tête de la Coupe du monde de cyclo-cross.
