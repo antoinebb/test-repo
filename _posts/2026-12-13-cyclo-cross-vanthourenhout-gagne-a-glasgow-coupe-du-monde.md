@@ -1,0 +1,40 @@
+---
+layout: post
+title: "Vanthourenhout gagne à Glasgow et prend la tête de la Coupe du monde"
+date: 2026-12-13 16:18:00 +0100
+format: Cyclo-cross
+description: >-
+  Michael Vanthourenhout gagne en solitaire à Glasgow devant Verstrynge et Mason, et prend la tête de la Coupe du monde de cyclo-cross.
+chapo: >-
+  Michael Vanthourenhout a gagné en solitaire la 3e manche de la Coupe du monde de cyclo-cross hommes, ce dimanche 13 décembre à Glasgow. Le Belge devance Emiel Verstrynge de 31 secondes et Cameron Mason de 41 secondes, et prend la tête de la Coupe du monde.
+tags: ["Cyclo-cross", "Coupe du monde", "Vanthourenhout", "Verstrynge", "Glasgow"]
+---
+
+## Seul dès le deuxième tour
+
+Sur le parcours boueux de Kelvingrove Park, Tibor Del Grosso a pris le meilleur départ avant de reculer. Vanthourenhout est passé à l'offensive dès le deuxième tour et s'est isolé en tête. À l'entame de la troisième boucle, il comptait déjà une quinzaine de secondes d'avance sur Kevin Kuhn, son premier poursuivant. Il n'a plus été repris.
+
+Derrière, Emiel Verstrynge s'est dégagé du groupe de chasse pour prendre la deuxième place, dès son premier cyclo-cross de l'hiver. Cameron Mason complète le podium à domicile, malgré un départ manqué qui l'avait obligé à remonter.
+
+## Le classement de la Coupe du monde
+
+Vanthourenhout signe sa première victoire de la saison en Coupe du monde. Il profite aussi de l'absence de Thibau Nys, vainqueur des deux premières manches, pour lui ravir la première place.
+
+1. Michael Vanthourenhout (BEL), 90 points
+2. Thibau Nys (BEL), 80
+3. Cameron Mason (GBR), 69
+4. Joran Wyseure (BEL), 66
+5. Jente Michels (BEL), 63
+
+## Le top 10 à Glasgow
+
+1. Michael Vanthourenhout (BEL)
+2. Emiel Verstrynge (BEL), à 31"
+3. Cameron Mason (GBR), à 41"
+4. Jente Michels (BEL)
+5. Joran Wyseure (BEL)
+6. Kevin Kuhn (SUI)
+7. Witse Meeussen (BEL)
+8. Gerben Kuypers (BEL)
+9. Joris Nieuwenhuis (NED)
+10. Stefano Viezzi (ITA)
