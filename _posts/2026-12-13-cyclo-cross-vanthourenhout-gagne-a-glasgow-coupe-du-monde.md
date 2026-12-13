@@ -23,6 +23,12 @@ Sur le parcours boueux de Kelvingrove Park, Tibor Del Grosso a pris le meilleur 
 
 Derrière, Cameron Mason a accéléré et s'est un temps détaché du groupe de chasse. Lorsqu'il a réclamé un relais, Joran Wyseure a haussé le rythme et le Britannique a dû s'accrocher. C'est finalement Emiel Verstrynge qui a lâché le groupe pour prendre la deuxième place, dès son premier cyclo-cross de l'hiver. Mason, qui avait manqué sa pédale au départ et dû remonter, a devancé Jente Michels dans le dernier tour, au terme d'une lutte serrée, et complète le podium à domicile. Après deux quatrièmes places à Ostrava et Tábor, il décroche son premier podium de la saison en Coupe du monde.
 
+## Les réactions
+
+Une partie du public a sifflé le vainqueur pendant la course. « Je les considère simplement comme des supporters. Ça n'a fait que me pousser encore plus », a déclaré Vanthourenhout (traduit du néerlandais). Il est aussi revenu sur son début de course : « Mon premier tour n'était pourtant pas bon. À un moment, j'étais vingtième. »
+
+Très ému après sa troisième place devant le public écossais, Cameron Mason a réagi : « Je n'arrive pas à y croire. C'était vraiment mon objectif. » (propos traduits)
+
 <figure class="hero inline">
   <img src="{{ '/assets/img/2026-12-13-podium-pont-chateau-2023.jpg' | relative_url }}" alt="Trois coureurs médaillés sur un podium, le vainqueur au centre en maillot de champion d'Europe" width="1280" height="958">
   <figcaption>Photo d'archive : Michael Vanthourenhout (au centre), Cameron Mason (à gauche) et Lars van der Haar (à droite) sur le podium des Championnats d'Europe de cyclo-cross à Pont-Château, le 5 novembre 2023. <span class="credit">Photo : MFonzatti (Wikimedia Commons) · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Pont-Ch%C3%A2teau_2023_men_elites_podium.jpg" rel="noopener">source</a></span></figcaption>
