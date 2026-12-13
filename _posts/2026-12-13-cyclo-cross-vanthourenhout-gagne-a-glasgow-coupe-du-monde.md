@@ -19,9 +19,9 @@ tags: ["Cyclo-cross", "Coupe du monde", "Vanthourenhout", "Verstrynge", "Glasgow
 
 ## Seul dès le deuxième tour
 
-Sur le parcours boueux de Kelvingrove Park, Tibor Del Grosso a pris le meilleur départ avant de reculer. Vanthourenhout a attaqué dans le dévers au deuxième des sept tours et s'est isolé en tête. À l'entame de la troisième boucle, il comptait déjà une quinzaine de secondes d'avance sur Kevin Kuhn, son premier poursuivant. Il n'a plus été repris et s'est imposé en 1 h 00 min 16 s.
+Sur le parcours boueux de Kelvingrove Park, Tibor Del Grosso a pris le meilleur départ avant de reculer. Thomas Mein lui a brièvement ravi la tête, puis a chuté dans une descente glissante. Vanthourenhout a attaqué dans le dévers au deuxième des sept tours et s'est isolé en tête. À l'entame de la troisième boucle, il comptait déjà une quinzaine de secondes d'avance sur Kevin Kuhn, son premier poursuivant. Il n'a plus été repris et s'est imposé en 1 h 00 min 16 s.
 
-Derrière, Cameron Mason a accéléré et s'est un temps détaché du groupe de chasse. Lorsqu'il a réclamé un relais, Joran Wyseure a haussé le rythme et le Britannique a dû s'accrocher. C'est finalement Emiel Verstrynge qui a lâché le groupe pour prendre la deuxième place, dès son premier cyclo-cross de l'hiver. Mason, qui avait dû remonter après un départ manqué, a devancé Jente Michels dans le dernier tour, au terme d'une lutte serrée, et complète le podium à domicile.
+Derrière, Cameron Mason a accéléré et s'est un temps détaché du groupe de chasse. Lorsqu'il a réclamé un relais, Joran Wyseure a haussé le rythme et le Britannique a dû s'accrocher. C'est finalement Emiel Verstrynge qui a lâché le groupe pour prendre la deuxième place, dès son premier cyclo-cross de l'hiver. Mason, qui avait manqué sa pédale au départ et dû remonter, a devancé Jente Michels dans le dernier tour, au terme d'une lutte serrée, et complète le podium à domicile. Après deux quatrièmes places à Ostrava et Tábor, il décroche son premier podium de la saison en Coupe du monde.
 
 <figure class="hero inline">
   <img src="{{ '/assets/img/2026-12-13-podium-pont-chateau-2023.jpg' | relative_url }}" alt="Trois coureurs médaillés sur un podium, le vainqueur au centre en maillot de champion d'Europe" width="1280" height="958">
