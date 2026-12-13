@@ -14,7 +14,7 @@ tags: ["Cyclo-cross", "Coupe du monde", "Vanthourenhout", "Verstrynge", "Glasgow
 
 Sur le parcours boueux de Kelvingrove Park, Tibor Del Grosso a pris le meilleur départ avant de reculer. Vanthourenhout a attaqué dans le dévers au deuxième des sept tours et s'est isolé en tête. À l'entame de la troisième boucle, il comptait déjà une quinzaine de secondes d'avance sur Kevin Kuhn, son premier poursuivant. Il n'a plus été repris et s'est imposé en 1 h 00 min 16 s.
 
-Derrière, Emiel Verstrynge s'est dégagé en fin de course du groupe de chasse pour prendre la deuxième place, dès son premier cyclo-cross de l'hiver. Cameron Mason complète le podium à domicile, malgré un départ manqué qui l'avait obligé à remonter.
+Derrière, Cameron Mason a un temps tenté de s'extraire du groupe de chasse, mais c'est Emiel Verstrynge qui s'en est détaché en fin de course pour prendre la deuxième place, dès son premier cyclo-cross de l'hiver. Mason, qui avait dû remonter après un départ manqué, a devancé Jente Michels au terme d'une lutte serrée et complète le podium à domicile.
 
 ## Le classement de la Coupe du monde
 
