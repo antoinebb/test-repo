@@ -8,6 +8,15 @@ description: >-
 chapo: >-
   Visma-Lease a Bike a annoncé ce lundi 14 décembre la prolongation de Matisse Van Kerckhove jusqu'à la fin de la saison 2031. Le Belge de 20 ans, issu de l'équipe de développement, rejoindra l'effectif WorldTour en 2027.
 tags: ["Mercato", "Visma-Lease a Bike", "Matisse Van Kerckhove", "Saison 2027"]
+image: /assets/img/2026-12-14-van-kerckhove-clm-2025.jpg
+image_width: 1280
+image_height: 960
+image_alt: "Matisse Van Kerckhove en position de contre-la-montre, sous le maillot de la sélection belge"
+image_caption: "Photo d'archive : Matisse Van Kerckhove, en tenue de la sélection belge, lors du contre-la-montre espoirs des championnats d'Europe 2025 à Étoile-sur-Rhône."
+image_credit: "Kakoula10 (Wikimedia Commons)"
+image_license: "CC BY-SA 4.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+image_source: "https://commons.wikimedia.org/wiki/File:Matisse_Van_Kerckhove_-_2025_European_championship_-_TT_U23_-_%C3%89toile-sur-Rh%C3%B4ne.jpg"
 ---
 
 L'équipe mise sur la durée avec l'un de ses espoirs. Sa promotion en WorldTour avait été annoncée en janvier, avec un contrat de deux ans. Avant même son passage dans l'effectif WorldTour, son engagement court désormais jusqu'en 2031.
