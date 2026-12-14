@@ -22,6 +22,6 @@ Né en septembre 2006, le Belge a rejoint l'équipe de développement en 2025. C
 
 En 2026, il a remporté le classement général de la Flèche du Sud, au Luxembourg, puis celui de l'Alpes Isère Tour. Il s'est aussi imposé sur une étape du Giro Next Gen.
 
-En janvier, l'équipe expliquait vouloir le faire progresser comme coureur de classiques, également capable de jouer un rôle dans les contre-la-montre.
+En janvier, lors de l'annonce de sa promotion, le coureur disait vouloir devenir un solide coureur de classiques, également capable de jouer un rôle important dans les contre-la-montre.
 
-Son frère cadet Seff a lui aussi rejoint la structure, au sein de l'équipe de développement.
+Son frère cadet Seff s'est lui aussi engagé avec la structure, au sein de l'équipe de développement.
