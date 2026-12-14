@@ -10,7 +10,7 @@ chapo: >-
 tags: ["Mercato", "Visma-Lease a Bike", "Matisse Van Kerckhove", "Saison 2027"]
 ---
 
-L'équipe mise sur la durée avec l'un de ses espoirs. Sa promotion en WorldTour avait été annoncée en janvier, avec un contrat de deux ans. Avant même ses débuts au sein de l'effectif principal, son engagement court désormais jusqu'en 2031.
+L'équipe mise sur la durée avec l'un de ses espoirs. Sa promotion en WorldTour avait été annoncée en janvier, avec un contrat de deux ans. Avant même son passage dans l'effectif WorldTour, son engagement court désormais jusqu'en 2031.
 
 « La prolongation du contrat de Matisse est une suite logique pour nous », a déclaré Marc Reef, responsable de la course au sein de l'équipe (traduction de l'anglais). « Nous avons une grande confiance en lui et nous pensons qu'il a un potentiel important. »
 
