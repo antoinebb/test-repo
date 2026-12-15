@@ -14,11 +14,11 @@ Lors de son media day de décembre, organisé ce mardi 15 décembre, Lidl-Trek a
 
 ## Giro : Skjelmose et Gall en duo
 
-Pour le Giro d'Italia, l'équipe aura deux leaders : Mattias Skjelmose et Felix Gall. « Mattias Skjelmose et Felix Gall seront les deux leaders au Giro », a déclaré Grischa Niermann (traduction de l'anglais). Skjelmose lui-même estime que l'équipe peut aller chercher la victoire collectivement, selon des propos tenus lors de la même journée (traduction de l'anglais).
+Pour le Giro d'Italia, l'équipe aura deux leaders : Mattias Skjelmose et Felix Gall. Grischa Niermann a annoncé que Skjelmose et Gall seraient les deux leaders de l'équipe sur la course. Skjelmose lui-même estime que l'équipe peut aller chercher la victoire collectivement, selon des propos tenus lors de la même journée (traduction de l'anglais).
 
 ## Tour de France : Ayuso et Gee en co-leaders
 
-Au Tour de France, le leadership sera partagé entre Juan Ayuso et Derek Gee. « Au Tour, nous aurons Juan Ayuso avec Derek Gee comme co-leader », a indiqué Grischa Niermann (traduction de l'anglais). Mads Pedersen et Jonathan Milan feront également partie du groupe, ainsi que Filippo Ganna, confirmé pour la course. Les deux derniers noms de la sélection n'ont pas été dévoilés.
+Au Tour de France, le leadership sera partagé entre Juan Ayuso et Derek Gee. « Au Tour, nous aurons Juan Ayuso avec Derek Gee comme co-leader », a indiqué Grischa Niermann (traduction de l'anglais). Mads Pedersen et Jonathan Milan feront également partie du groupe, ainsi que Filippo Ganna, confirmé pour la course. Le reste de la sélection n'a pas encore été dévoilé.
 
 ## Pedersen au Giro puis au Tour
 
