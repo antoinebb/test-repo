@@ -10,7 +10,7 @@ chapo: >-
 tags: ["Mercato", "Anna van der Breggen", "SD Worx-Protime", "Saison 2027"]
 ---
 
-SD Worx-Protime a annoncé ce mardi 15 décembre que Anna van der Breggen avait prolongé son contrat de deux ans. La Néerlandaise de 36 ans, championne olympique à Rio de Janeiro, est désormais liée à l'équipe jusqu'en 2028.
+SD Worx-Protime a annoncé ce mardi 15 décembre qu'Anna van der Breggen avait prolongé son contrat de deux ans. La Néerlandaise de 36 ans, championne olympique à Rio de Janeiro, est désormais liée à l'équipe jusqu'en 2028.
 
 ## Une décision sans hésitation
 
