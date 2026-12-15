@@ -18,11 +18,11 @@ Pour le Giro d'Italia, l'équipe aura deux leaders : Mattias Skjelmose et Felix 
 
 ## Tour de France : Ayuso et Gee en co-leaders
 
-Au Tour de France, le leadership sera partagé entre Juan Ayuso et Derek Gee. « Au Tour, nous aurons Juan Ayuso avec Derek Gee comme co-leader », a indiqué Grischa Niermann (traduction de l'anglais). Mads Pedersen et Jonathan Milan feront également partie du groupe, ainsi que Filippo Ganna, confirmé pour la course. Le reste de la sélection n'a pas encore été dévoilé.
+Au Tour de France, le leadership sera partagé entre Juan Ayuso et Derek Gee. Pour le classement général du Tour, Grischa Niermann a indiqué que l'équipe comptait sur Juan Ayuso et Derek Gee comme co-leaders. Mads Pedersen et Jonathan Milan feront également partie du groupe, ainsi que Filippo Ganna, confirmé pour la course.
 
 ## Pedersen au Giro puis au Tour
 
-Mads Pedersen reste le leader de l'équipe sur les classiques et courra à la fois le Giro et le Tour en 2027. Au Tour, il sera présent pour aider Jonathan Milan dans les sprints. Le dirigeant a précisé que l'équipe prévoyait pour l'instant d'envoyer le Danois sur ces deux courses (traduction de l'anglais).
+Mads Pedersen courra à la fois le Giro et le Tour en 2027. Au Tour, il sera présent pour aider Jonathan Milan dans les sprints. Le dirigeant a précisé que l'équipe prévoyait pour l'instant d'envoyer le Danois sur ces deux courses (traduction de l'anglais).
 
 ## Vuelta : une idée, pas un programme
 
