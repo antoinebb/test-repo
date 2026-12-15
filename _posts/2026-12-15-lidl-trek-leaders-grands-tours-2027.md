@@ -8,6 +8,15 @@ description: >-
 chapo: >-
   Lors de son media day de décembre, Lidl-Trek a présenté ce mardi 15 décembre ses leaders pour 2027. Mattias Skjelmose et Felix Gall se partageront le leadership au Giro, Juan Ayuso et Derek Gee celui du Tour de France.
 tags: ["Lidl-Trek", "Tour de France 2027", "Giro 2027", "Saison 2027"]
+image: /assets/img/2026-12-15-lidl-trek-renewi-tour-2026.jpg
+image_width: 1280
+image_height: 591
+image_position: "center 35%"
+image_alt: "Sept coureurs de Lidl-Trek alignés sur scène lors d'une présentation d'équipes"
+image_caption: "Photo d'archive : des coureurs de Lidl-Trek lors de la présentation des équipes du Renewi Tour 2026."
+image_credit: "Joost Pauwels (Wikimedia Commons)"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/deed.fr"
 ---
 
 Lors de son media day de décembre, organisé ce mardi 15 décembre, Lidl-Trek a présenté la répartition des rôles de ses principaux coureurs sur les Grands Tours 2027. Les propos rapportés ci-dessous sont ceux de Grischa Niermann, l'un des dirigeants sportifs de l'équipe, présent avec Andy Schleck.
