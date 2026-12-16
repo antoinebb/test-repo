@@ -24,7 +24,7 @@ L'équipe féminine courra de son côté sous le nom Rabobank \| Lease a Bike Wo
 
 « Même si nos équipes courront sous des noms différents, elles partagent le même ADN, la même philosophie et les mêmes ambitions », a souligné Jasper Saeijs, directeur commercial (Chief Business Officer) de Yellow B. (traduction de l'anglais).
 
-## Un maillot jaune vif et l'arrivée de Nike
+## Un maillot jaune vif avec le logo de Nike
 
 Les trois équipes partageront pour l'essentiel la même identité visuelle. La nouvelle tenue est d'un jaune vif, avec des touches fluorescentes, et conserve le motif en nid d'abeilles, qui symbolise la philosophie de l'équipe.
 
