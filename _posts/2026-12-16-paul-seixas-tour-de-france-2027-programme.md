@@ -8,6 +8,16 @@ description: >-
 chapo: >-
   Le suspense est levé : Paul Seixas disputera le Tour de France en 2027, a annoncé mercredi son équipe, Decathlon CMA CGM. Le Français, quatrième en 2026, vise cette fois le podium, avant les championnats du monde en Haute-Savoie.
 tags: ["Paul Seixas", "Decathlon CMA CGM", "Tour de France 2027", "Saison 2027"]
+image: /assets/img/2026-12-16-paul-seixas-tdf-2026.jpg
+image_width: 960
+image_height: 1142
+image_position: "center 20%"
+image_alt: "Paul Seixas, casqué, sous le maillot Decathlon CMA CGM"
+image_caption: "Photo d'archive : Paul Seixas au départ de la 3e étape du Tour de France 2026."
+image_credit: "MFonzatti (Wikimedia Commons)"
+image_license: "CC BY-SA 4.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+image_source: "https://commons.wikimedia.org/wiki/File:TDF2026-3_37_Paul_Seixas.jpg"
 ---
 
 Il y a neuf jours, lors de la présentation de son équipe à Lille, Paul Seixas n'avait pas encore choisi son Grand Tour. C'est désormais fait : ce sera la Grande Boucle, qui s'élancera d'Édimbourg le 2 juillet, et non le Giro.

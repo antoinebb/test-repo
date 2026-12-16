@@ -8,6 +8,16 @@ description: >-
 chapo: >-
   L'équipe XEFI, qui prend la suite de TotalEnergies, a officialisé mercredi huit recrues pour 2027. Alexander Kamp, Enzo Paleni et Gil Gelders figurent parmi les nouveaux venus.
 tags: ["XEFI", "Mercato", "Saison 2027"]
+image: /assets/img/2026-12-16-xefi-gelders-dunkerque-2025.jpg
+image_width: 960
+image_height: 614
+image_position: "center 45%"
+image_alt: "Gil Gelders sous le maillot Soudal Quick-Step sur un secteur pavé, suivi d'un coureur Cofidis"
+image_caption: "Photo d'archive : Gil Gelders (n° 71), recrue de XEFI pour 2027, alors chez Soudal Quick-Step, sur le secteur pavé de Maing lors des Quatre Jours de Dunkerque 2025."
+image_credit: "Renhour48 (Wikimedia Commons)"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/deed.fr"
+image_source: "https://commons.wikimedia.org/wiki/File:Les_Quatre_Jours_de_Dunkerque_2025_-_Secteur_pav%C3%A9_de_Maing_-_Gil_Gelders_N%C2%B071.jpg"
 ---
 
 La formation vendéenne change de nom et renouvelle une partie de son effectif. Les huit coureurs annoncés viennent d'horizons variés :
