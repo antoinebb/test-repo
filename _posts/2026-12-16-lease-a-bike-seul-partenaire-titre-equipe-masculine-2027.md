@@ -4,9 +4,9 @@ title: "Lease a Bike seul partenaire-titre des hommes en 2027"
 date: 2026-12-16 21:59:00 +0100
 format: Mercato-équipes
 description: >-
-  L'équipe masculine de Visma | Lease a Bike devient Lease a Bike en 2027, sans nouveau partenaire-titre. Maillot jaune vif, avec le logo Nike.
+  L'équipe masculine de Visma | Lease a Bike devient Lease a Bike en 2027, sans nouveau partenaire-titre. Maillot jaune, avec le logo Nike.
 chapo: >-
-  L'équipe a annoncé le 16 décembre qu'elle courra en 2027 sous le nom Lease a Bike Men's Pro Cycling Team. Aucun partenaire-titre ne prend la place de Visma, qui reste « Founding Partner ». Les maillots seront jaune vif et porteront désormais le logo de Nike.
+  L'équipe a annoncé le 16 décembre qu'elle courra en 2027 sous le nom Lease a Bike Men's Pro Cycling Team. Aucun partenaire-titre ne prend la place de Visma, qui reste « Founding Partner ». Les maillots seront jaunes et porteront désormais le logo de Nike.
 tags: ["Visma-Lease a Bike", "Lease a Bike", "Sponsoring", "Saison 2027"]
 ---
 
@@ -24,8 +24,8 @@ L'équipe féminine courra de son côté sous le nom Rabobank \| Lease a Bike Wo
 
 « Même si nos équipes courront sous des noms différents, elles partagent le même ADN, la même philosophie et les mêmes ambitions », a souligné Jasper Saeijs, directeur commercial (Chief Business Officer) de Yellow B. (traduction de l'anglais).
 
-## Un maillot jaune vif avec le logo de Nike
+## Le jaune reste, avec le logo de Nike
 
-Les trois équipes partageront pour l'essentiel la même identité visuelle. La nouvelle tenue est d'un jaune vif, avec des touches fluorescentes, et conserve le motif en nid d'abeilles, qui symbolise la philosophie de l'équipe.
+Les trois équipes partageront pour l'essentiel la même identité visuelle. La nouvelle tenue conserve le jaune caractéristique de l'équipe et le motif en nid d'abeilles, qui symbolise sa philosophie, et y ajoute une touche fluorescente.
 
 Le logo de Nike, partenaire de l'équipe depuis 2025 pour les tenues hors course, figurera désormais sur le maillot de course. Nimbl est chargé de la conception technique de la tenue.
