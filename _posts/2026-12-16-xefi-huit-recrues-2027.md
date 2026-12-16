@@ -25,4 +25,4 @@ La formation vendéenne change de nom et renouvelle une partie de son effectif. 
 
 Tony Gallopin, membre de la direction sportive, a précisé le type de coureurs recherchés : « On cherchait globalement des puncheurs-sprinteurs, pour avoir un groupe à l'aise sur les classiques. »
 
-À ces huit arrivées s'ajoutent cinq coureurs venus de Vendée U, la réserve amateur de la structure, ce qui porte à treize le nombre de nouveaux visages.
+À ces huit arrivées s'ajoutent cinq coureurs venus de Vendée U, la réserve de la structure, ce qui porte à treize le nombre de nouveaux visages.

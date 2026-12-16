@@ -22,7 +22,7 @@ Seixas ouvrira sa saison au Tour d'Algarve, en février. Il enchaînera avec les
 
 Pour préparer le Tour, il passera par le Tour de Suisse. Viendront ensuite les championnats du monde, organisés fin août en Haute-Savoie, qu'il avait désignés comme son principal objectif de l'année. Il terminera par le Tour de Lombardie, qu'il a remporté en 2026, avec l'ambition de réaliser le doublé.
 
-« C'est un programme de très haut niveau avec une logique sportive assumée, en phase avec son talent », a estimé Romain Bardet, le directeur sportif de la formation française.
+« C'est un programme de très haut niveau avec une logique sportive assumée, en phase avec son talent », a estimé Romain Bardet, le manager sportif de la formation française.
 
 Au Giro, l'équipe misera notamment sur Matthew Riccitello et Léo Bisiaux.
 
