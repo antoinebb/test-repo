@@ -4,9 +4,9 @@ title: "Lease a Bike seul partenaire-titre des hommes en 2027"
 date: 2026-12-16 21:59:00 +0100
 format: Mercato-équipes
 description: >-
-  L'équipe masculine de Visma | Lease a Bike devient Lease a Bike en 2027, sans nouveau partenaire-titre. Maillot jaune vif et arrivée de Nike.
+  L'équipe masculine de Visma | Lease a Bike devient Lease a Bike en 2027, sans nouveau partenaire-titre. Maillot jaune vif, avec le logo Nike.
 chapo: >-
-  L'équipe a annoncé le 16 décembre qu'elle courra en 2027 sous le nom Lease a Bike Men's Pro Cycling Team. Aucun partenaire-titre ne prend la place de Visma, qui reste « Founding Partner ». Les maillots seront jaune vif et la marque Nike fait son arrivée.
+  L'équipe a annoncé le 16 décembre qu'elle courra en 2027 sous le nom Lease a Bike Men's Pro Cycling Team. Aucun partenaire-titre ne prend la place de Visma, qui reste « Founding Partner ». Les maillots seront jaune vif et porteront désormais le logo de Nike.
 tags: ["Visma-Lease a Bike", "Lease a Bike", "Sponsoring", "Saison 2027"]
 ---
 
@@ -26,6 +26,6 @@ L'équipe féminine courra de son côté sous le nom Rabobank \| Lease a Bike Wo
 
 ## Un maillot jaune vif et l'arrivée de Nike
 
-Les trois équipes partageront pour l'essentiel la même identité visuelle. La nouvelle tenue est d'un jaune vif, avec des touches fluorescentes, et conserve le motif en nid d'abeilles, clin d'œil au nom Yellow B.
+Les trois équipes partageront pour l'essentiel la même identité visuelle. La nouvelle tenue est d'un jaune vif, avec des touches fluorescentes, et conserve le motif en nid d'abeilles, qui symbolise la philosophie de l'équipe.
 
-La marque Nike fait son apparition sur le maillot et rejoint l'équipe comme nouveau partenaire. Nimbl est chargé de la conception technique de la tenue.
+Le logo de Nike, partenaire de l'équipe depuis 2025 pour les tenues hors course, figurera désormais sur le maillot de course. Nimbl est chargé de la conception technique de la tenue.
