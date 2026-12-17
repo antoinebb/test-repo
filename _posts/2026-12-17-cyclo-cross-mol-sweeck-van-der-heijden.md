@@ -8,6 +8,16 @@ description: >-
 chapo: >-
   Laurens Sweeck a remporté jeudi soir la manche HG Cross de Mol, le jour de ses 33 ans, devant son coéquipier Joran Wyseure. Chez les femmes, Inge van der Heijden a battu Julie Brouwers au sprint. Les deux vainqueurs courent pour Crelan-Corendon.
 tags: ["Cyclo-cross", "HG Cross", "Sweeck", "Van der Heijden", "Mol"]
+image: /assets/img/2026-12-17-sweeck-troyes-2023.jpg
+image_width: 960
+image_height: 720
+image_position: "center 30%"
+image_alt: "Laurens Sweeck, maillot vert, blanc et rouge de Crelan-Corendon, porte son vélo dans une montée boueuse devant les spectateurs"
+image_caption: "Photo d'archives : Laurens Sweeck porte son vélo lors de la Coupe du monde de cyclo-cross à Troyes, le 19 novembre 2023. Ce n'est pas la course de Mol. Image redimensionnée et compressée."
+image_credit: "Rz98 (Wikimedia Commons)"
+image_license: "CC BY-SA 4.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+image_source: "https://commons.wikimedia.org/wiki/File:Cyclocross_Troyes_2023_ME_009.jpg"
 ---
 
 ## Sweeck retrouve la victoire
@@ -21,6 +31,11 @@ Plusieurs grands noms manquaient au départ. Lejeune a pris le meilleur départ,
 Pour Lejeune, ce podium dépasse ses attentes. « Avant la saison, je ne pouvais qu'en rêver », a déclaré le jeune Belge.
 
 ## Van der Heijden plus rapide que Brouwers
+
+<figure class="hero inline">
+  <img src="{{ '/assets/img/2026-12-17-van-der-heijden-maasmechelen-2026.jpg' | relative_url }}" alt="Inge van der Heijden à vélo, en maillot blanc à bande bleue, devant un panneau publicitaire rouge" width="960" height="960" loading="lazy">
+  <figcaption>Photo d'archives : Inge van der Heijden lors de la Coupe du monde de cyclo-cross à Eisden, Maasmechelen, le 24 janvier 2026. Ce n'est pas la course de Mol. <span class="credit">Photo : Hoebele (Wikimedia Commons) · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_Inge_van_der_Heijden_1.jpg" rel="noopener">source</a> · image redimensionnée</span></figcaption>
+</figure>
 
 Chez les femmes, Inge van der Heijden (Crelan-Corendon) a pris la tête dès le premier tour et a creusé un premier écart. La Belge Julie Brouwers (Charles Liégeois CX Team) est revenue sur elle dans le dernier tour. La victoire s'est jouée au sprint, remporté par la Néerlandaise en 46'54".
 

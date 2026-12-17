@@ -8,9 +8,16 @@ description: >-
 chapo: >-
   Pauline van Baarle, ex-Ferrand-Prévot, a dévoilé les grandes lignes de sa saison 2027. La Française vise d'abord le Tour des Flandres, puis une deuxième victoire sur le Tour de France Femmes. Elle ne disputera pas Paris-Roubaix.
 tags: ["Pauline van Baarle", "Cyclisme féminin", "Rabobank-Lease a Bike", "Saison 2027"]
+thumb: /assets/img/2026-12-17-van-baarle-bastogne-2026.jpg
+thumb_position: "center 25%"
 ---
 
 Pour sa troisième saison dans l'équipe néerlandaise, rebaptisée Rabobank-Lease a Bike, Pauline van Baarle a fixé ses priorités. La reprise est prévue en mars sur le Faun Tour Femmes.
+
+<figure class="hero inline portrait">
+  <img src="{{ '/assets/img/2026-12-17-van-baarle-bastogne-2026.jpg' | relative_url }}" alt="Pauline van Baarle, casque et maillot jaunes de Visma-Lease a Bike, salue de la main sur un podium" width="500" height="889" loading="lazy">
+  <figcaption>Photo d'archives : Pauline van Baarle, alors Ferrand-Prévot, à la présentation des équipes de Liège-Bastogne-Liège 2026 à Bastogne. <span class="credit">Photo : Hoebele (Wikimedia Commons) · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026_LBL_women_start_-_Pauline_Ferrand-Pr%C3%A9vot.jpg" rel="noopener">source</a> · image redimensionnée</span></figcaption>
+</figure>
 
 ## Les Flandres d'abord
 

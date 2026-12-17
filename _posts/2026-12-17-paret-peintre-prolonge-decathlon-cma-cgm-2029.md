@@ -8,6 +8,16 @@ description: >-
 chapo: >-
   Decathlon CMA CGM a annoncé ce jeudi la prolongation d'Aurélien Paret-Peintre jusqu'à la fin de la saison 2029. Le Français de 30 ans avait révélé début décembre être soigné pour un lymphome.
 tags: ["Mercato", "Aurélien Paret-Peintre", "Decathlon CMA CGM", "Saison 2027"]
+image: /assets/img/2026-12-17-paret-peintre-tdf-2025.jpg
+image_width: 960
+image_height: 865
+image_position: "center 30%"
+image_alt: "Aurélien Paret-Peintre, casque vert d'eau et maillot bleu de Decathlon AG2R La Mondiale, dans une côte devant des spectateurs"
+image_caption: "Photo d'archives : Aurélien Paret-Peintre, dossard 156, dans la côte de Thésy pendant la 20e étape du Tour de France 2025."
+image_credit: "René Hourdry (Wikimedia Commons)"
+image_license: "CC0 1.0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+image_source: "https://commons.wikimedia.org/wiki/File:Tour_de_France_2025_-_Etape_20_-_C%C3%B4te_de_Th%C3%A9sy_-_Aur%C3%A9lien_Paret-Peintre_N_156.jpg"
 ---
 
 Aurélien Paret-Peintre reste chez Decathlon CMA CGM. L'équipe a ajouté ce jeudi 17 décembre deux saisons à son contrat, qui court désormais jusqu'à la fin de l'année 2029.
