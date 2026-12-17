@@ -10,17 +10,17 @@ chapo: >-
 tags: ["Pauline van Baarle", "Cyclisme féminin", "Rabobank-Lease a Bike", "Saison 2027"]
 ---
 
-Pour sa troisième saison dans l'équipe néerlandaise, rebaptisée Rabobank-Lease a Bike, Pauline van Baarle a fixé ses priorités. La reprise est prévue en mars sur la Faun, en Ardèche.
+Pour sa troisième saison dans l'équipe néerlandaise, rebaptisée Rabobank-Lease a Bike, Pauline van Baarle a fixé ses priorités. La reprise est prévue en mars sur le Faun Tour Femmes.
 
 ## Les Flandres d'abord
 
-« Le premier objectif de la saison sera le Tour des Flandres », a-t-elle annoncé. Deuxième de la course lors des deux dernières éditions, elle veut cette fois la gagner. « Cette course figure tout en haut de ma liste de souhaits », a-t-elle ajouté.
+« Le premier objectif de la saison sera le Tour des Flandres », a-t-elle annoncé. Deuxième de la course lors des deux dernières éditions, elle veut cette fois la gagner. « Cette course figure tout en haut de ma liste de souhaits », a-t-elle aussi déclaré.
 
 Liège-Bastogne-Liège figure aussi à son programme. Paris-Roubaix, qu'elle a remporté en 2025, n'en fait en revanche pas partie.
 
 ## Le Tour en été
 
-Le deuxième grand rendez-vous sera le Tour de France Femmes, qu'elle a également gagné en 2025. La Française y visera un deuxième succès au classement général.
+Le deuxième grand rendez-vous sera le Tour de France Femmes, qu'elle a également gagné en 2025. Son ambition : remporter l'épreuve une deuxième fois.
 
 ## Les ambitions de l'équipe
 
