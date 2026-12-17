@@ -22,7 +22,7 @@ Pour Lejeune, ce podium dépasse ses attentes. « Avant la saison, je ne pouvais
 
 ## Van der Heijden plus rapide que Brouwers
 
-Chez les femmes, Inge van der Heijden (Crelan-Corendon) a pris la tête dès le premier tour et a longtemps fait la course seule devant. La Belge Julie Brouwers (Charles Liégeois CX Team) est revenue sur elle dans le dernier tour. La victoire s'est jouée au sprint, remporté par la Néerlandaise en 46'54".
+Chez les femmes, Inge van der Heijden (Crelan-Corendon) a pris la tête dès le premier tour et a creusé un premier écart. La Belge Julie Brouwers (Charles Liégeois CX Team) est revenue sur elle dans le dernier tour. La victoire s'est jouée au sprint, remporté par la Néerlandaise en 46'54".
 
 Viktória Chladoňová (Visma \| Lease a Bike) termine troisième à 4 secondes, devant Leonie Bentveld, à 1'13". Première Française, Amandine Muller (Specialized TMRW) prend la sixième place, à 3'03".
 
