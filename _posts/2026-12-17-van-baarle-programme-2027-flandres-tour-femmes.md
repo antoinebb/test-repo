@@ -4,9 +4,9 @@ title: "Van Baarle vise le Tour des Flandres et le Tour Femmes en 2027"
 date: 2026-12-17 21:54:00 +0100
 format: Avant-course
 description: >-
-  Pauline van Baarle (ex-Ferrand-Prévot) fait du Tour des Flandres son premier objectif 2027, avant le Tour de France Femmes. Sans Paris-Roubaix.
+  Pauline van Baarle (ex-Ferrand-Prévot) vise en 2027 le Tour des Flandres, le Tour de France Femmes et les Mondiaux en Haute-Savoie.
 chapo: >-
-  Pauline van Baarle, ex-Ferrand-Prévot, a dévoilé les grandes lignes de sa saison 2027. La Française vise d'abord le Tour des Flandres, puis une deuxième victoire sur le Tour de France Femmes. Elle ne disputera pas Paris-Roubaix.
+  Pauline van Baarle, ex-Ferrand-Prévot, a dévoilé les grandes lignes de sa saison 2027. La Française vise d'abord le Tour des Flandres, puis une deuxième victoire sur le Tour de France Femmes et les Championnats du monde en Haute-Savoie. Elle ne disputera pas Paris-Roubaix.
 tags: ["Pauline van Baarle", "Cyclisme féminin", "Rabobank-Lease a Bike", "Saison 2027"]
 thumb: /assets/img/2026-12-17-van-baarle-bastogne-2026.jpg
 thumb_position: "center 25%"
@@ -28,6 +28,10 @@ Liège-Bastogne-Liège figure aussi à son programme. Paris-Roubaix, qu'elle a r
 ## Le Tour en été
 
 Le deuxième grand rendez-vous sera le Tour de France Femmes, qu'elle a également gagné en 2025. Son ambition : remporter l'épreuve une deuxième fois.
+
+## Les Mondiaux à domicile
+
+Les Championnats du monde, organisés en Haute-Savoie, constituent son troisième grand objectif de la saison. La course en ligne féminine y est programmée le 5 septembre, moins d'un mois après l'arrivée du Tour de France Femmes.
 
 ## Les ambitions de l'équipe
 
