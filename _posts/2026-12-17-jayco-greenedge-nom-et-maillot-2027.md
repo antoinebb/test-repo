@@ -4,9 +4,9 @@ title: "Jayco reprend le nom GreenEDGE pour 2027"
 date: 2026-12-17 17:55:00 +0100
 format: Mercato-équipes
 description: >-
-  L'équipe australienne s'appellera Jayco GreenEDGE en 2027. AlUla disparaît du nom et le nouveau maillot MAAP passe au blanc.
+  L'équipe australienne s'appellera Jayco GreenEDGE en 2027. AlUla disparaît du nom et le nouveau maillot MAAP mêle blanc et fluo.
 chapo: >-
-  La formation australienne courra en 2027 sous le nom de Jayco GreenEDGE, chez les hommes comme chez les femmes. AlUla n'apparaît plus dans l'intitulé, et un maillot majoritairement blanc accompagne ce changement.
+  La formation australienne courra en 2027 sous le nom de Jayco GreenEDGE, chez les hommes comme chez les femmes. AlUla n'apparaît plus dans l'intitulé, et un maillot mêlant blanc et fluo accompagne ce changement.
 tags: ["Jayco GreenEDGE", "AlUla", "Sponsoring", "Saison 2027"]
 ---
 
@@ -16,9 +16,9 @@ GreenEDGE Cycling a annoncé le nom que porteront ses équipes la saison prochai
 
 AlUla figurait jusqu'ici dans le nom de l'équipe et n'est pas repris pour 2027. Le 11 décembre, l'équipe expliquait que les discussions sur un renouvellement avaient été ralenties « en raison des circonstances actuelles au Moyen-Orient » (traduction de l'anglais), mais restaient en cours. Elle remerciait aussi AlUla pour son soutien depuis cinq ans et demi.
 
-## Un maillot blanc signé MAAP
+## Un nouveau maillot signé MAAP
 
-La nouvelle tenue, toujours conçue par MAAP, adopte une base blanche relevée de détails fluo. Exit le violet de la saison passée.
+La nouvelle tenue, toujours conçue par MAAP, associe le blanc à des couleurs fluo.
 
 « Pour 2027 encore, MAAP a réalisé une tenue incroyable », a déclaré Brent Copeland, le manager général de GreenEDGE Cycling (traduction de l'anglais).
 
