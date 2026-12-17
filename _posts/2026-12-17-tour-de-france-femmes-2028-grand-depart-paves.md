@@ -10,7 +10,7 @@ chapo: >-
 tags: ["Tour de France Femmes", "Tour de France Femmes 2028", "Hauts-de-France", "Pavés", "Cyclisme féminin"]
 ---
 
-Les organisateurs ont dévoilé ce 17 décembre, au siège de la Région, les trois premiers jours liés aux Hauts-de-France. Après la Suisse en 2026 et le Royaume-Uni en 2027, le Grand Départ reviendra en France.
+Les organisateurs ont dévoilé ce 17 décembre, au siège de la Région, les trois premiers jours de course de l'édition 2028.
 
 ## Arras - Boulogne-sur-Mer pour le premier maillot jaune
 
