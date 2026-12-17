@@ -14,7 +14,7 @@ Pour sa troisième saison dans l'équipe néerlandaise, rebaptisée Rabobank-Lea
 
 ## Les Flandres d'abord
 
-« Le premier objectif de la saison sera le Tour des Flandres », a-t-elle annoncé. Deuxième de la course lors des deux dernières éditions, elle veut cette fois la gagner. « Cette course figure tout en haut de ma liste de souhaits », a-t-elle aussi déclaré.
+« Le premier objectif de la saison sera le Tour des Flandres », a-t-elle annoncé. Deuxième de la course lors des deux dernières éditions, elle veut cette fois la gagner. Elle place aussi cette course très haut sur sa liste de souhaits.
 
 Liège-Bastogne-Liège figure aussi à son programme. Paris-Roubaix, qu'elle a remporté en 2025, n'en fait en revanche pas partie.
 
