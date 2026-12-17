@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Mol : Sweeck gagne le jour de ses 33 ans, Van der Heijden au sprint"
-date: 2026-12-17 22:10:00 +0100
+date: 2026-12-17 22:05:00 +0100
 format: Cyclo-cross
 description: >-
   Laurens Sweeck gagne à Mol le jour de ses 33 ans devant Joran Wyseure. Inge van der Heijden bat Julie Brouwers au sprint.
