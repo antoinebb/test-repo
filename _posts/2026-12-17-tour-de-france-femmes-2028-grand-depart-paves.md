@@ -8,6 +8,15 @@ description: >-
 chapo: >-
   Le Grand Départ du Tour de France Femmes 2028 a été présenté ce jeudi à Lille. La course s'élancera d'Arras le samedi 5 août, rejoindra Boulogne-sur-Mer, puis affrontera les pavés dès le lendemain entre Saint-Quentin et Wallers-Arenberg.
 tags: ["Tour de France Femmes", "Tour de France Femmes 2028", "Hauts-de-France", "Pavés", "Cyclisme féminin"]
+image: /assets/img/2026-12-17-paris-roubaix-femmes-templeuve-2026.jpg
+image_width: 960
+image_height: 723
+image_alt: "Un petit groupe de coureuses sur un secteur pavé, sous l'arche du secteur 8 de Templeuve (L'Épinette), encouragé par des spectateurs"
+image_caption: "Photo d'archives : des coureuses sur les pavés de Templeuve (L'Épinette) lors de Paris-Roubaix Femmes 2026. Cette image ne montre ni Arenberg ni le Tour de France Femmes 2028."
+image_credit: "Felouch Kotek (Wikimedia Commons)"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+image_source: "https://commons.wikimedia.org/wiki/File:Paris_Roubaix_femmes_2026_%C3%A9chap%C3%A9e_%28cropped%29.jpg"
 ---
 
 Les organisateurs ont dévoilé ce 17 décembre, au siège de la Région, les trois premiers jours de course de l'édition 2028.
