@@ -14,12 +14,12 @@ GreenEDGE Cycling a annoncé le nom que porteront ses équipes la saison prochai
 
 ## Quelle suite pour AlUla ?
 
-AlUla figurait jusqu'ici dans le nom de l'équipe et n'est pas repris pour 2027. Cela ne signifie pas que toute relation est terminée. Le 11 décembre, l'équipe expliquait que les discussions sur un renouvellement avaient été ralenties « en raison des circonstances actuelles au Moyen-Orient », mais restaient en cours. Elle remerciait aussi AlUla pour son soutien depuis cinq ans et demi (traduction de l'anglais).
+AlUla figurait jusqu'ici dans le nom de l'équipe et n'est pas repris pour 2027. Le 11 décembre, l'équipe expliquait que les discussions sur un renouvellement avaient été ralenties « en raison des circonstances actuelles au Moyen-Orient » (traduction de l'anglais), mais restaient en cours. Elle remerciait aussi AlUla pour son soutien depuis cinq ans et demi.
 
 ## Un maillot blanc signé MAAP
 
-La nouvelle tenue, toujours conçue par MAAP, adopte une base blanche relevée de détails fluo. Elle tranche avec les teintes plus sombres des deux premières saisons de ce partenariat.
+La nouvelle tenue, toujours conçue par MAAP, adopte une base blanche relevée de détails fluo. Exit le violet de la saison passée.
 
 « Pour 2027 encore, MAAP a réalisé une tenue incroyable », a déclaré Brent Copeland, le manager général de GreenEDGE Cycling (traduction de l'anglais).
 
-Le maillot doit faire ses débuts en course au Tour Down Under, en janvier, à domicile pour l'équipe australienne.
+Le maillot doit faire ses débuts en WorldTour au Tour Down Under, en janvier, à domicile pour l'équipe australienne.

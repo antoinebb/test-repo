@@ -18,12 +18,12 @@ La première étape, longue de 144 km, partira d'Arras le samedi 5 août 2028 et
 
 ## Sept secteurs pavés le dimanche
 
-La deuxième étape, le 6 août, reliera Saint-Quentin, dans l'Aisne, à Wallers-Arenberg sur 130 km. Sept secteurs pavés sont au programme, pour un total de 16,5 km, concentrés dans la seconde moitié du parcours.
+La deuxième étape, le 6 août, reliera Saint-Quentin, dans l'Aisne, à Wallers-Arenberg sur 130 km. Le peloton devra franchir 16,5 km de pavés, répartis en sept secteurs tous situés après la mi-étape.
 
 « Le secteur clé, c'est celui de Haveluy, l'avant-dernier secteur », a indiqué Marion Rousse, la directrice de l'épreuve.
 
 ## Un troisième jour au départ de Maubeuge
 
-Le lundi 7 août, le peloton partira de Maubeuge, dans le Nord. L'arrivée de cette troisième étape n'a pas encore été dévoilée. Le parcours complet de l'édition 2028 doit être présenté en octobre 2027 à Paris.
+Le lundi 7 août, le peloton partira de Maubeuge, dans le Nord. L'arrivée de cette troisième étape n'a pas encore été dévoilée. Le parcours complet de l'édition 2028 doit être présenté en octobre 2027.
 
-« Chaque Grand Départ du Tour de France Femmes avec Zwift est une immense source de fierté », a déclaré Marion Rousse.
+« Chaque Grand Départ du Tour de France Femmes avec Zwift est une immense source de fierté, mais celui-ci est tout particulier », a déclaré Marion Rousse.

@@ -4,7 +4,7 @@ title: "Vingegaard vise le Tour 2027, Jorgenson leader au Giro"
 date: 2026-12-17 17:55:00 +0100
 format: Mercato-équipes
 description: >-
-  Vingegaard vise un troisième Tour de France en 2027 sans défendre son titre au Giro, confié à Jorgenson. Van Aert et Brennan seront du Tour.
+  Vingegaard vise un troisième Tour de France en 2027 sans défendre son titre au Giro, où Jorgenson sera leader. Van Aert et Brennan seront du Tour.
 chapo: >-
   Lease a Bike a présenté ses plans 2027 ce jeudi en Espagne. Jonas Vingegaard sera le leader au Tour de France et ne retournera pas sur le Giro, où Matteo Jorgenson aura la responsabilité de l'équipe. Wout van Aert et Matthew Brennan seront aussi du Tour.
 tags: ["Lease a Bike", "Jonas Vingegaard", "Wout van Aert", "Tour de France 2027", "Saison 2027"]
@@ -30,4 +30,4 @@ Le printemps de Van Aert passera par les Strade Bianche, Tirreno-Adriatico, Mila
 
 Le Belge n'en fait pas moins du Tour un rendez-vous majeur. « J'en fais même mon principal objectif », a-t-il indiqué.
 
-Pour les Monuments plus vallonnés, Liège-Bastogne-Liège et le Tour de Lombardie, l'équipe compte notamment sur Louis Barré et Ben Tulett.
+Louis Barré et Ben Tulett sont, eux, attendus sur Liège-Bastogne-Liège.
