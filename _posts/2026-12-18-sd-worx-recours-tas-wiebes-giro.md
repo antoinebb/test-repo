@@ -8,6 +8,8 @@ description: >-
 chapo: >-
   SD Worx-Protime prépare un recours devant le Tribunal arbitral du sport contre la disqualification de Lorena Wiebes au Giro d'Italia Women 2026. Son vélo avait été jugé 20 grammes sous le poids minimum. Aucune date de dépôt n'est fixée.
 tags: ["Lorena Wiebes", "SD Worx-Protime", "Giro d'Italia Women", "UCI", "TAS"]
+thumb: /assets/img/2026-12-18-wiebes-denain-2025.jpg
+thumb_position: "center 20%"
 ---
 
 Plus de six mois après les faits, l'affaire n'est pas refermée. Le manager de l'équipe néerlandaise, Danny Stam, a confirmé cette semaine, lors du stage d'hiver, que les juristes de l'équipe préparent une saisine du TAS. Des échanges ont déjà eu lieu avec le tribunal sur les conditions de dépôt. Aucun calendrier n'est fixé pour cette démarche formelle.
