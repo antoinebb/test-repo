@@ -28,4 +28,4 @@ Pour les coureurs et coureuses, la perte de la licence ne rompt pas automatiquem
 
 ## Le précédent Katusha
 
-Picnic PostNL ne serait pas la première équipe à contester un refus de licence devant le TAS. Fin 2012, Katusha s'était vu refuser sa place au plus haut niveau pour la saison 2013. Après avoir commencé l'année en deuxième division, l'équipe russe avait obtenu sa réintégration du TAS en février 2013.
+Picnic PostNL ne serait pas la première équipe à contester un refus de licence devant le TAS. Fin 2012, Katusha s'était vu refuser sa place au plus haut niveau pour la saison 2013. Après avoir commencé la saison sans licence WorldTour, l'équipe russe avait obtenu gain de cause devant le TAS le 15 février 2013 et retrouvé sa place.
