@@ -29,4 +29,4 @@ En juin, l'équipe avait déjà annoncé avoir pris un avocat et chiffrer le pr�
 
 ## Primes et points en jeu
 
-Devant le TAS, SD Worx-Protime cherche surtout à récupérer les primes et les points UCI perdus. Elle entend aussi mettre en cause le protocole de pesée de l'UCI et la façon dont il a été appliqué à Ravenne.
+Devant le TAS, SD Worx-Protime cherche surtout à récupérer les primes et les points UCI perdus. Elle entend aussi mettre en cause le protocole de pesée de l'UCI et la façon dont il est appliqué.
