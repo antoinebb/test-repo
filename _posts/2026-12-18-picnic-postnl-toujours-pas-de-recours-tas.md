@@ -8,6 +8,15 @@ description: >-
 chapo: >-
   Une semaine après le refus de ses licences WorldTour 2027, Picnic PostNL n'avait toujours pas saisi le Tribunal arbitral du sport vendredi à la mi-journée. L'équipe néerlandaise avait pourtant annoncé un recours immédiat. Le délai pour se replier sur la deuxième division, lui, est écoulé.
 tags: ["Picnic PostNL", "UCI", "WorldTour", "Licences 2027", "TAS"]
+image: /assets/img/2026-12-18-picnic-postnl-liege-2026.jpg
+image_width: 960
+image_height: 640
+image_alt: "Sept coureurs de Picnic PostNL en maillot bleu et orange, debout avec leurs vélos sur le podium de présentation des équipes à Liège"
+image_caption: "Photo d'archives : l'équipe masculine Picnic PostNL à la présentation des équipes de Liège-Bastogne-Liège 2026, quai des Ardennes à Liège. Image redimensionnée."
+image_credit: "Hoebele (Wikimedia Commons)"
+image_license: "CC BY-SA 4.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+image_source: "https://commons.wikimedia.org/wiki/File:2026_LBL_men_start_-_Team_Picnic-PostNL.jpg"
 ---
 
 Le 11 décembre, la commission des licences de l'UCI a refusé de prolonger les licences d'un an des équipes masculine et féminine de Picnic PostNL. Dans la foulée, la formation néerlandaise s'était dite sous le choc et avait annoncé qu'elle ferait appel immédiatement devant le Tribunal arbitral du sport (TAS), seule instance compétente pour contester une décision de la commission.
