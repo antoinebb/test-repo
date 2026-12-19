@@ -12,7 +12,7 @@ tags: ["Cyclo-cross", "Coupe du monde", "Van der Poel", "Van Aert", "Anvers"]
 
 ## Seul devant dès le deuxième tour
 
-Les deux hommes faisaient leur rentrée dans les labours, sur le parcours sablonneux d'Anvers, au bord de l'Escaut. Parti de la deuxième ligne, Mathieu van der Poel (Alpecin-Premier Tech) s'est rapidement replacé. Le Britannique Cameron Mason a pris un excellent départ. Au premier passage sur la ligne, le Néerlandais était déjà dans le groupe de tête, avec Mason, Gerben Kuypers et Michael Vanthourenhout, leader de la Coupe du monde au départ.
+Les deux hommes faisaient leur rentrée dans les labours, sur le parcours sablonneux d'Anvers, au bord de l'Escaut. Mathieu van der Poel (Alpecin-Premier Tech) s'est rapidement replacé. Le Britannique Cameron Mason a pris un excellent départ. Au premier passage sur la ligne, le Néerlandais était déjà dans le groupe de tête, avec Mason, Gerben Kuypers et Michael Vanthourenhout, leader de la Coupe du monde au départ.
 
 Van der Poel n'a pas attendu : il s'est échappé dès le deuxième des sept tours et n'a plus été revu. Le champion du monde s'impose en 56'02", avec 1'33" d'avance sur Del Grosso, son coéquipier. C'est sa neuvième victoire à Anvers.
 
@@ -24,7 +24,7 @@ La rentrée de Wout van Aert (Visma-Lease a Bike) a été plus compliquée. Part
 
 Il a ensuite remonté le peloton tour après tour. À la mi-course, il avait rejoint le groupe des poursuivants, avec Del Grosso, Vanthourenhout, Kuypers et Mason, à environ une minute de Van der Poel.
 
-Dans le final, Del Grosso a pris la deuxième place. Van Aert termine troisième, à 1'37", quatre secondes devant Vanthourenhout. Kuypers, dans le même temps que son coéquipier, et Mason complètent le top 6.
+Dans le final, Del Grosso a pris la deuxième place. Van Aert termine troisième, à 1'37", quatre secondes devant Vanthourenhout. Kuypers, dans le même temps que son coéquipier, et Mason complètent le top 6. Quatrième, Vanthourenhout conserve la tête de la Coupe du monde.
 
 ## Le même scénario qu'en 2025
 
