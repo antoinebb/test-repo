@@ -19,27 +19,25 @@ tags: ["Cyclo-cross", "Coupe du monde", "Casasola", "Brand", "Anvers"]
 
 ## Un duel de cinq tours dans le sable
 
-Sur le parcours sablonneux tracé au bord de l'Escaut, la course s'est vite résumée à un face-à-face. Fem van Empel a pris le meilleur départ, puis Marie Schreiber, Lucinda Brand et Sara Casasola sont passées tour à tour en tête dans les premières minutes. Dès le premier tour, Casasola (Crelan-Corendon) et Brand (Baloise Verzekeringen-Het Poetsbureau Lions) ont creusé un petit écart sur le reste du groupe.
+Sur le parcours sablonneux tracé au bord de l'Escaut, la course s'est vite résumée à un face-à-face. Dès le premier tour, Sara Casasola (Crelan-Corendon) et Brand (Baloise Verzekeringen-Het Poetsbureau Lions) ont creusé un petit écart sur le reste du groupe.
 
-Pendant cinq tours, les deux femmes se sont relayées en tête sans jamais parvenir à se séparer. Chacune a commis quelques erreurs dans le sable, et chacune a pu revenir sur l'autre. Au début du dernier tour, elles passaient encore ensemble sur la ligne, avec près d'une demi-minute d'avance sur Shirin van Anrooij.
+Pendant cinq tours, les deux femmes se sont relayées en tête sans jamais parvenir à se séparer. Chacune a commis quelques erreurs dans le sable, et chacune a pu revenir sur l'autre. Les deux femmes ont abordé le dernier des cinq tours ensemble, loin devant leurs poursuivantes.
 
 ## Brand glisse dans le dernier tour
 
-Dans l'ultime boucle, Brand a pris l'initiative pour tenter de décrocher sa rivale, sans y parvenir. Casasola a ensuite accéléré à son tour. La championne du monde est revenue dans le sable, mais elle a glissé dans une section en dévers et a perdu la roue de l'Italienne. Casasola a terminé seule et s'impose en 48'22", avec 22 secondes d'avance sur Brand.
+Dans l'ultime boucle, Brand a pris l'initiative pour tenter de décrocher sa rivale, sans y parvenir. Casasola a répliqué par sa propre accélération. Dans une section en dévers, la championne du monde a glissé et a perdu la roue de l'Italienne. Casasola a terminé seule et s'impose en 48'22", avec 22 secondes d'avance sur Brand.
 
 « C'est incroyable, honnêtement », a déclaré Casasola à l'arrivée (traduit de l'anglais).
 
-Shirin van Anrooij prend la troisième place, à 40 secondes. C'est son premier podium en Coupe du monde depuis sa deuxième place à Coxyde (Koksijde), le 21 décembre 2025. Ceylin del Carmen Alvarado (à 1'04") et Manon Bakker (à 1'06") suivent.
-
-Première Française, Lison Desprez termine 14e, à 2'08".
+Shirin van Anrooij prend la troisième place, à 40 secondes. La Néerlandaise retrouve un podium de Coupe du monde pour la première fois depuis un an. Ceylin del Carmen Alvarado (à 1'04") et Manon Bakker (à 1'06") suivent.
 
 ## Trois victoires de rang
 
-Après Tábor et Glasgow, Casasola enchaîne une troisième victoire consécutive en Coupe du monde. Brand, elle, poursuit sa remontée après un début de saison difficile en République tchèque : 15e à Ostrava, puis absente du podium à Tábor, elle signe à Anvers un deuxième rang d'affilée, une semaine après Glasgow. La Néerlandaise avait remporté l'édition 2025 de la manche anversoise, la première victoire de sa carrière dans cette course.
+Après Tábor et Glasgow, Casasola enchaîne une troisième victoire consécutive en Coupe du monde. À Tábor, le 29 novembre, la championne d'Italie avait décroché la première victoire de sa carrière dans la compétition. Dimanche dernier à Glasgow, elle s'était imposée en solitaire, avec 49 secondes d'avance sur Brand. Brand, elle, poursuit sa remontée après un début de saison difficile en République tchèque : 15e à Ostrava, puis absente du podium à Tábor, elle signe à Anvers un deuxième rang d'affilée, une semaine après Glasgow. La Néerlandaise avait remporté l'édition 2025 de la manche anversoise, la première victoire de sa carrière dans cette course.
 
-Au classement général, l'Italienne compte désormais plus de 40 points d'avance sur Brand, qui remonte à la deuxième place avec 92 points, un de plus que Manon Bakker.
+Au classement général, l'Italienne conforte sa place de leader. Brand remonte à la deuxième place avec 92 points, un de plus que Manon Bakker.
 
-La Coupe du monde se poursuit dès dimanche à Coxyde.
+La Coupe du monde se poursuit dès dimanche 20 décembre à Coxyde (Koksijde), avant Gavere le 26 décembre.
 
 ## Le top 10 à Anvers
 
