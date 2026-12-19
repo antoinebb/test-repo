@@ -6,7 +6,7 @@ format: Mercato-équipes
 description: >-
   L'équipe féminine, qui deviendra TotalEnergies-FDJ United le 1er janvier, présente un maillot 2027 à dominante blanche, signé Gobik.
 chapo: >-
-  L'équipe féminine FDJ United-Suez, future TotalEnergies-FDJ United, a présenté son maillot 2027, à dominante blanche. Il met en avant le logo de son nouveau partenaire-titre.
+  L'équipe féminine FDJ United-Suez, future TotalEnergies-FDJ United, a présenté son maillot 2027, à dominante blanche. Il met en avant le logo de son nouveau co-partenaire titre.
 tags: ["TotalEnergies-FDJ United", "Maillot 2027", "Gobik", "Cyclisme féminin"]
 ---
 
@@ -14,7 +14,7 @@ L'équipe féminine WorldTour FDJ United-Suez, qui devient TotalEnergies-FDJ Uni
 
 ## Un maillot blanc, logo TotalEnergies en évidence
 
-Le grand logo multicolore de TotalEnergies occupe la poitrine du maillot. Cette tenue accompagne l'arrivée de TotalEnergies comme partenaire-titre.
+Le grand logo multicolore de TotalEnergies occupe la poitrine du maillot. Cette tenue accompagne l'arrivée de TotalEnergies comme co-partenaire titre.
 
 ## Un changement de nom au 1er janvier
 
