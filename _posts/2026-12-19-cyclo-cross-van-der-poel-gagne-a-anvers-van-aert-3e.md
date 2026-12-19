@@ -26,6 +26,11 @@ Van der Poel n'a pas attendu : il s'est échappé dès le deuxième des sept tou
 
 ## La remontée de Van Aert
 
+<figure class="hero inline portrait">
+  <img src="{{ '/assets/img/2026-12-19-wout-van-aert-namur-2015.jpg' | relative_url }}" alt="Wout van Aert dans un virage boueux, devant des spectateurs" width="733" height="1100" loading="lazy">
+  <figcaption>Photo d'archive : Wout van Aert dans un virage boueux lors de la Coupe du monde de cyclo-cross à Namur, le 20 décembre 2015. La photo ne montre pas la course d'Anvers. <span class="credit">Photo : Flowizm (Wikimedia Commons), version redimensionnée · <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Wout_Van_Aert_(24397226542).jpg" rel="noopener">source</a></span></figcaption>
+</figure>
+
 La rentrée de Wout van Aert (Visma-Lease a Bike) a été plus compliquée. Parti de la cinquième ligne, le Belge est tombé dans le sable dès le premier tour et a dû changer de vélo. Au premier passage, il ne pointait qu'au 19e rang, à 24 secondes des premiers.
 
 Il a ensuite remonté le peloton tour après tour. À la mi-course, il avait rejoint le groupe des poursuivants, avec Del Grosso, Vanthourenhout, Kuypers et Mason, à environ une minute de Van der Poel.
