@@ -3,12 +3,18 @@ layout: post
 title: "Van der Poel gagne à Anvers pour sa rentrée, Van Aert 3e"
 date: 2026-12-19 16:30:00 +0100
 format: Cyclo-cross
+thumb: /assets/img/2026-12-19-mathieu-van-der-poel-lievin-2025.jpg
 description: >-
   Pour sa première course de l'hiver, Mathieu van der Poel gagne en solitaire à Anvers. Tombé au départ, Wout van Aert remonte à la 3e place.
 chapo: >-
   Mathieu van der Poel a remporté en solitaire la 4e manche de la Coupe du monde de cyclo-cross, ce samedi 19 décembre à Anvers, pour sa première course de l'hiver. Le champion du monde devance son coéquipier Tibor Del Grosso de 1'33". Tombé dans le premier tour, Wout van Aert termine 3e.
 tags: ["Cyclo-cross", "Coupe du monde", "Van der Poel", "Van Aert", "Anvers"]
 ---
+
+<figure class="hero inline">
+  <img src="{{ '/assets/img/2026-12-19-mathieu-van-der-poel-lievin-2025.jpg' | relative_url }}" alt="Mathieu van der Poel à vélo, en maillot orange de l'équipe des Pays-Bas, sur un terrain boueux" width="1100" height="831">
+  <figcaption>Photo d'archive : Mathieu van der Poel, en tenue de l'équipe des Pays-Bas, aux championnats du monde de cyclo-cross à Liévin, le 2 février 2025. La photo ne montre pas la course d'Anvers. <span class="credit">Photo : Rz98 (Wikimedia Commons), version modifiée (redimensionnement, légère baisse de la luminosité) · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Cyclocross_Lievin_2025_-_Mathieu_van_der_Poel.jpg" rel="noopener">source</a></span></figcaption>
+</figure>
 
 ## Seul devant dès le deuxième tour
 
