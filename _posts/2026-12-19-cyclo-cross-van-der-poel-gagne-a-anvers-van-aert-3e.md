@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Van der Poel gagne à Anvers pour sa rentrée, Van Aert 3e"
-date: 2026-12-19 16:45:00 +0100
+date: 2026-12-19 16:30:00 +0100
 format: Cyclo-cross
 description: >-
   Pour sa première course de l'hiver, Mathieu van der Poel gagne en solitaire à Anvers. Tombé au départ, Wout van Aert remonte à la 3e place.
