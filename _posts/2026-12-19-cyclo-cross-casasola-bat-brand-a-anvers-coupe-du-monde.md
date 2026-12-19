@@ -21,7 +21,7 @@ tags: ["Cyclo-cross", "Coupe du monde", "Casasola", "Brand", "Anvers"]
 
 Sur le parcours sablonneux tracé au bord de l'Escaut, la course s'est vite résumée à un face-à-face. Dès le premier tour, Sara Casasola (Crelan-Corendon) et Brand (Baloise Verzekeringen-Het Poetsbureau Lions) ont creusé un petit écart sur le reste du groupe.
 
-Pendant cinq tours, les deux femmes se sont relayées en tête sans jamais parvenir à se séparer. Chacune a commis quelques erreurs dans le sable, et chacune a pu revenir sur l'autre. Les deux femmes ont abordé le dernier des cinq tours ensemble, loin devant leurs poursuivantes.
+Pendant cinq tours, les deux femmes se sont relayées en tête sans jamais parvenir à se séparer. Chacune a commis quelques erreurs dans le sable, et chacune a pu revenir sur l'autre. Elles ont abordé le dernier des cinq tours ensemble, loin devant leurs poursuivantes.
 
 ## Brand glisse dans le dernier tour
 
