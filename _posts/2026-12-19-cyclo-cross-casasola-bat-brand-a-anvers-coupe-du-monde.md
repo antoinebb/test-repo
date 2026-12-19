@@ -35,7 +35,7 @@ Première Française, Lison Desprez termine 14e, à 2'08".
 
 ## Trois victoires de rang
 
-Après Tábor et Glasgow, Casasola enchaîne une troisième victoire consécutive en Coupe du monde. Pour Brand, il s'agit d'un deuxième rang d'affilée, une semaine après Glasgow. La Néerlandaise avait remporté l'édition 2025 à Anvers.
+Après Tábor et Glasgow, Casasola enchaîne une troisième victoire consécutive en Coupe du monde. Brand, elle, poursuit sa remontée après un début de saison difficile en République tchèque : 15e à Ostrava, puis absente du podium à Tábor, elle signe à Anvers un deuxième rang d'affilée, une semaine après Glasgow. La Néerlandaise avait remporté l'édition 2025 de la manche anversoise, la première victoire de sa carrière dans cette course.
 
 Au classement général, l'Italienne compte désormais plus de 40 points d'avance sur Brand, qui remonte à la deuxième place avec 92 points, un de plus que Manon Bakker.
 
