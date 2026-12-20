@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Coxyde : Sara Casasola enchaîne une 4e victoire en Coupe du monde"
-date: 2026-12-20 21:45:00 +0100
+date: 2026-12-20 21:37:00 +0100
 format: Cyclo-cross
 thumb: /assets/img/2026-12-20-casasola-alvarado-maasmechelen-2026.jpg
 thumb_position: "center 25%"

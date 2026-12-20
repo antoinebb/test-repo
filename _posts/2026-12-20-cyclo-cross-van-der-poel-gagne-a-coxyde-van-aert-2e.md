@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Coxyde : Van der Poel double la mise, Van Aert deuxième"
-date: 2026-12-20 21:46:00 +0100
+date: 2026-12-20 21:38:00 +0100
 format: Cyclo-cross
 thumb: /assets/img/2026-12-20-van-aert-coxyde-2018.jpg
 thumb_position: "70% 30%"
