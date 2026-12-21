@@ -17,7 +17,7 @@ image_credit: "Ferenc Stubán (Wikimedia Commons)"
 image_license: "Domaine public"
 image_source: "https://commons.wikimedia.org/wiki/File:Fabian_Cancellara_Tirreno.jpg"
 thumb: /assets/img/2026-12-21-ganna-chrono-montreal-2026.jpg
-thumb_position: "30% 20%"
+thumb_position: "center top"
 ---
 
 Les organisateurs annoncent 15 250 mètres de dénivelé positif, à travers la Toscane, l'Ombrie, l'Émilie-Romagne, les Marches et la République de Saint-Marin.
