@@ -30,9 +30,9 @@ Le lendemain, la route vers Narni, plus roulante, se terminera par une ligne dro
 
 ## Saint-Marin, l'étape reine
 
-La quatrième étape est la plus dure : 216 kilomètres et plus de 4 000 mètres de dénivelé, sans jamais dépasser 1 000 mètres d'altitude. Après le col de Casenova, le col de Viamaggio et la montée de San Leo, les coureurs aborderont un circuit de 46,4 kilomètres dans la République de Saint-Marin. Les 6,5 derniers kilomètres montent, avec des passages jusqu'à 15 %. C'est la première fois qu'une étape de l'épreuve arrivera hors d'Italie.
+La quatrième étape est la grande étape de montagne : 216 kilomètres et plus de 4 000 mètres de dénivelé, sans jamais dépasser 1 000 mètres d'altitude. Après le col de Casenova, le col de Viamaggio et la montée de San Leo, les coureurs aborderont un circuit de 46,4 kilomètres dans la République de Saint-Marin. Les 6,5 derniers kilomètres montent, avec des passages jusqu'à 15 %. C'est la première fois qu'une étape de l'épreuve arrivera hors d'Italie.
 
-Les difficultés se poursuivront vendredi avec le Cippo di Carpegna (6 km, jusqu'à 14 %), suivi d'une longue descente vers Piandimeleto. Samedi, le Monte San Vicino sera gravi deux fois, avant environ 12 kilomètres de descente vers Matelica. La dernière étape, plate sur ses 70 derniers kilomètres, s'achèvera par un circuit d'environ 15 kilomètres à couvrir cinq fois.
+Les difficultés se poursuivront vendredi avec le Cippo di Carpegna (6 km, jusqu'à 14 %), suivi d'une descente technique, avant une arrivée en léger faux plat montant à Piandimeleto. Samedi, le Monte San Vicino sera gravi deux fois, avant environ 12 kilomètres de descente vers Matelica. La dernière étape, plate sur ses 70 derniers kilomètres, s'achèvera par un circuit d'environ 15 kilomètres à couvrir cinq fois.
 
 « Nous avons dessiné un Tirreno-Adriatico complet », a déclaré Stefano Allocchio, le directeur de course (traduction de l'italien).
 
