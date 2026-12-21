@@ -8,16 +8,16 @@ description: >-
 chapo: >-
   Le parcours de Tirreno-Adriatico 2027 a été présenté ce lundi à Camaiore. Du 8 au 14 mars, la 62e édition proposera sept étapes et 1 106,9 kilomètres, avec un contre-la-montre d'ouverture et une arrivée à Saint-Marin.
 tags: ["Tirreno-Adriatico", "Parcours", "Saison 2027", "WorldTour"]
-image: /assets/img/2026-12-21-cancellara-tirreno-2010.jpg
+image: /assets/img/2026-12-21-ganna-chrono-montreal-2026.jpg
 image_width: 1250
-image_height: 938
-image_alt: "Fabian Cancellara, en maillot rouge à croix suisse de Saxo Bank, roule entre deux autres coureurs le long des barrières"
-image_caption: "Photo d'archive : Fabian Cancellara (en rouge) lors de la 6e étape de Tirreno-Adriatico, à Macerata, le 15 mars 2010. Cette photo ne montre pas le parcours 2027. Image redimensionnée."
-image_credit: "Ferenc Stubán (Wikimedia Commons)"
-image_license: "Domaine public"
-image_source: "https://commons.wikimedia.org/wiki/File:Fabian_Cancellara_Tirreno.jpg"
-thumb: /assets/img/2026-12-21-ganna-chrono-montreal-2026.jpg
-thumb_position: "center top"
+image_height: 1000
+image_position: "center top"
+image_alt: "Filippo Ganna, en tenue de l'équipe d'Italie, en position de contre-la-montre"
+image_caption: "Photo d'archive : Filippo Ganna (Italie) dans le contre-la-montre individuel des Mondiaux sur route, rue Saint-Denis à Montréal, le 20 septembre 2026. Ce n'est pas Tirreno-Adriatico. Image redimensionnée."
+image_credit: "Cs-wolves (Wikimedia Commons)"
+image_license: "CC BY-SA 4.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+image_source: "https://commons.wikimedia.org/wiki/File:Filippo_Ganna_-_2026_UCI_Road_World_Championships_%28Men%27s_time_trial%29.jpg"
 ---
 
 Les organisateurs annoncent 15 250 mètres de dénivelé positif, à travers la Toscane, l'Ombrie, l'Émilie-Romagne, les Marches et la République de Saint-Marin.
@@ -33,8 +33,8 @@ Les organisateurs annoncent 15 250 mètres de dénivelé positif, à travers la 
 - **Dimanche 14 mars** : Tolentino – San Benedetto del Tronto, 171 km
 
 <figure class="hero inline">
-  <img src="{{ '/assets/img/2026-12-21-ganna-chrono-montreal-2026.jpg' | relative_url }}" alt="Filippo Ganna, en tenue de l'équipe d'Italie, en position de contre-la-montre" width="1250" height="1000" loading="lazy">
-  <figcaption>Photo d'archive : Filippo Ganna (Italie) dans le contre-la-montre individuel des Mondiaux sur route, rue Saint-Denis à Montréal, le 20 septembre 2026. Ce n'est pas Tirreno-Adriatico. Image redimensionnée. <span class="credit">Photo : Cs-wolves (Wikimedia Commons) · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Filippo_Ganna_-_2026_UCI_Road_World_Championships_%28Men%27s_time_trial%29.jpg" rel="noopener">source</a></span></figcaption>
+  <img src="{{ '/assets/img/2026-12-21-cancellara-tirreno-2010.jpg' | relative_url }}" alt="Fabian Cancellara, en maillot rouge à croix suisse de Saxo Bank, roule entre deux autres coureurs le long des barrières" width="1250" height="938" loading="lazy">
+  <figcaption>Photo d'archive : Fabian Cancellara (en rouge) lors de la 6e étape de Tirreno-Adriatico, à Macerata, le 15 mars 2010. Cette photo ne montre pas le parcours 2027. Image redimensionnée. <span class="credit">Photo : Ferenc Stubán (Wikimedia Commons) · Domaine public · <a href="https://commons.wikimedia.org/wiki/File:Fabian_Cancellara_Tirreno.jpg" rel="noopener">source</a></span></figcaption>
 </figure>
 
 ## Des chemins blancs dès le deuxième jour
