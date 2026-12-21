@@ -16,6 +16,8 @@ image_caption: "Photo d'archive : Fabian Cancellara (en rouge) lors de la 6e ét
 image_credit: "Ferenc Stubán (Wikimedia Commons)"
 image_license: "Domaine public"
 image_source: "https://commons.wikimedia.org/wiki/File:Fabian_Cancellara_Tirreno.jpg"
+thumb: /assets/img/2026-12-21-ganna-chrono-montreal-2026.jpg
+thumb_position: "30% 20%"
 ---
 
 Les organisateurs annoncent 15 250 mètres de dénivelé positif, à travers la Toscane, l'Ombrie, l'Émilie-Romagne, les Marches et la République de Saint-Marin.
@@ -29,6 +31,11 @@ Les organisateurs annoncent 15 250 mètres de dénivelé positif, à travers la 
 - **Vendredi 12 mars** : Riccione – Piandimeleto, 179 km
 - **Samedi 13 mars** : Cagli – Matelica, 197 km
 - **Dimanche 14 mars** : Tolentino – San Benedetto del Tronto, 171 km
+
+<figure class="hero inline">
+  <img src="{{ '/assets/img/2026-12-21-ganna-chrono-montreal-2026.jpg' | relative_url }}" alt="Filippo Ganna, en tenue de l'équipe d'Italie, en position de contre-la-montre" width="1250" height="1000" loading="lazy">
+  <figcaption>Photo d'archive : Filippo Ganna (Italie) dans le contre-la-montre individuel des Mondiaux sur route, rue Saint-Denis à Montréal, le 20 septembre 2026. Ce n'est pas Tirreno-Adriatico. Image redimensionnée. <span class="credit">Photo : Cs-wolves (Wikimedia Commons) · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Filippo_Ganna_-_2026_UCI_Road_World_Championships_%28Men%27s_time_trial%29.jpg" rel="noopener">source</a></span></figcaption>
+</figure>
 
 ## Des chemins blancs dès le deuxième jour
 
