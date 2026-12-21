@@ -8,6 +8,14 @@ description: >-
 chapo: >-
   Le parcours de Tirreno-Adriatico 2027 a été présenté ce lundi à Camaiore. Du 8 au 14 mars, la 62e édition proposera sept étapes et 1 106,9 kilomètres, avec un contre-la-montre d'ouverture et une arrivée à Saint-Marin.
 tags: ["Tirreno-Adriatico", "Parcours", "Saison 2027", "WorldTour"]
+image: /assets/img/2026-12-21-cancellara-tirreno-2010.jpg
+image_width: 1250
+image_height: 938
+image_alt: "Fabian Cancellara, en maillot rouge à croix suisse de Saxo Bank, roule entre deux autres coureurs le long des barrières"
+image_caption: "Photo d'archive : Fabian Cancellara (en rouge) lors de la 6e étape de Tirreno-Adriatico, à Macerata, le 15 mars 2010. Cette photo ne montre pas le parcours 2027. Image redimensionnée."
+image_credit: "Ferenc Stubán (Wikimedia Commons)"
+image_license: "Domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Fabian_Cancellara_Tirreno.jpg"
 ---
 
 Les organisateurs annoncent 15 250 mètres de dénivelé positif, à travers la Toscane, l'Ombrie, l'Émilie-Romagne, les Marches et la République de Saint-Marin.
