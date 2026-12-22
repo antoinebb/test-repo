@@ -16,9 +16,9 @@ La course a mal commencé pour ses deux principales adversaires. Dès le premier
 
 Au troisième tour, la porteuse du maillot arc-en-ciel a accéléré dans le sable et pris seule les devants. Là encore, Alvarado et Bakker ont su revenir. La victoire allait se jouer entre ces trois coureuses.
 
-Le tournant est intervenu dans l'avant-dernier tour. En tentant de dépasser Brand par l'intérieur, Alvarado l'a touchée et a chuté pour la deuxième fois de l'après-midi. Restée sur son vélo, la championne du monde a pris le large. Bakker, elle aussi retardée, est parvenue à recoller avant l'ultime boucle.
+Le tournant est intervenu dans l'avant-dernier tour. En tentant de dépasser Brand par l'intérieur, Alvarado l'a touchée et a chuté pour la deuxième fois de l'après-midi. La championne du monde, elle, est restée sur son vélo.
 
-Brand a fait la différence dans ce dernier tour. Derrière elle, Alvarado n'avait pas renoncé : la championne des Pays-Bas a rattrapé puis dépassé Bakker pour s'emparer de la deuxième place, à deux secondes de la gagnante. Bakker complète le podium, une seconde plus loin.
+Brand a fait la différence dans l'ultime boucle. Malgré ses deux chutes, Alvarado, championne des Pays-Bas, prend la deuxième place à deux secondes de la gagnante. Bakker complète le podium, une seconde plus loin.
 
 Le reste du peloton a terminé nettement plus loin. Fem van Empel, quatrième, a concédé 47 secondes, et Betsema, cinquième, une minute.
 
