@@ -3,12 +3,19 @@ layout: post
 title: "Cyclo-cross : Kuypers s'impose à Hofstade, Nys seulement 10e"
 date: 2026-12-22 21:00:00 +0100
 format: Compte rendu
+thumb: /assets/img/2026-12-22-thibau-nys-troyes-2023.jpg
+thumb_position: "center 20%"
 description: >-
   Kuypers gagne en solitaire à Hofstade. Nys, 10e, perd sa série de six victoires et la tête du Trophée X2O.
 chapo: >-
   Gerben Kuypers a remporté en solitaire le Plage Cross de Hofstade, mardi 22 décembre, devant Joris Nieuwenhuis et Michael Vanthourenhout. Dixième, Thibau Nys voit sa série de six victoires s'arrêter et perd la tête du Trophée X2O à mi-parcours.
 tags: ["Cyclo-cross", "Trophée X2O", "Gerben Kuypers", "Thibau Nys"]
 ---
+
+<figure class="hero inline">
+  <img src="{{ '/assets/img/2026-12-22-thibau-nys-troyes-2023.jpg' | relative_url }}" alt="Thibau Nys, casque rouge et bleu, monte des marches boueuses en portant son vélo, devant des spectateurs" width="1200" height="900">
+  <figcaption>Photo d'archives : Thibau Nys lors de la Coupe du monde de cyclo-cross à Troyes, le 19 novembre 2023. Ce n'est pas Hofstade. <span class="credit">Photo : Rz98 (Wikimedia Commons) · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Cyclocross_Troyes_2023_ME_011.jpg" rel="noopener">source</a> · image redimensionnée et compressée</span></figcaption>
+</figure>
 
 ## Nys à l'offensive, sans s'isoler
 
