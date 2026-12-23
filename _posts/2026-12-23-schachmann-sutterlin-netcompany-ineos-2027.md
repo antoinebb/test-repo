@@ -15,7 +15,7 @@ Netcompany Ineos a officialisé ce mercredi 23 décembre l'arrivée de deux cour
 
 Max Schachmann arrive de Soudal Quick-Step, où il a passé deux saisons. Il compte à son palmarès deux victoires au classement général de Paris-Nice, en 2020 et en 2021. « Je regarde cette équipe avec admiration depuis que je suis un jeune coureur », a déclaré l'Allemand (traduction de l'anglais).
 
-Jasha Sütterlin, lui, vient de Jayco AlUla, où il a également passé deux saisons. Il a notamment pris le départ du Tour d'Espagne 2026. Il a dit se réjouir tout particulièrement des classiques de printemps (traduction de l'anglais).
+Jasha Sütterlin, lui, vient de Jayco AlUla, où il a également passé deux saisons. Il a dit se réjouir tout particulièrement des classiques de printemps (traduction de l'anglais).
 
 Dans son communiqué, l'équipe souligne qu'à eux deux, ils totalisent plus de 20 grands tours et près de 50 départs de monuments.
 
