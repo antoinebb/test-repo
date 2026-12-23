@@ -19,7 +19,7 @@ tags: ["Cyclo-cross", "Trophée X2O", "Joris Nieuwenhuis", "Hommes"]
 
 Deuxième la veille à Hofstade, Joris Nieuwenhuis (Heizomat-Cube) a cette fois fini seul. Le Néerlandais de 30 ans est parti fort et a pris la tête dès le premier tour.
 
-Thibau Nys est revenu sur lui et les deux hommes se sont longtemps disputé la première place. Le Belge a toutefois multiplié les erreurs. Après une première glissade dans une côte, il a réussi à recoller au prix d'un gros effort. Une nouvelle faute au même endroit a permis à Nieuwenhuis de s'échapper.
+Thibau Nys est revenu sur lui et les deux hommes se sont longtemps disputé la première place. Le Belge a toutefois multiplié les erreurs. Après une première glissade dans une côte, il a réussi à recoller au prix d'un gros effort. Une nouvelle faute a ensuite permis à Nieuwenhuis de s'échapper.
 
 Le futur vainqueur a abordé le septième et dernier tour avec une vingtaine de secondes d'avance sur Jente Michels. Derrière, Nys a été repris par Michels, Gerben Kuypers et Witse Meeussen.
 
