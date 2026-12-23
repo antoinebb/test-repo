@@ -27,8 +27,8 @@ Michels termine deuxième, à 9 secondes. Kuypers, vainqueur à Hofstade, devanc
 
 Au classement général du Trophée X2O, Michael Vanthourenhout, sixième du jour, reste en tête devant Kuypers (à 26 secondes) et Nys (à 44 secondes).
 
-<figure class="inline">
-  <img src="{{ '/assets/img/2026-12-23-thibau-nys-troyes-2023.jpg' | relative_url }}" alt="Thibau Nys, dossard 13, porte son vélo dans des marches boueuses" loading="lazy">
+<figure class="hero inline">
+  <img src="{{ '/assets/img/2026-12-23-thibau-nys-troyes-2023.jpg' | relative_url }}" alt="Thibau Nys, dossard 13, porte son vélo dans des marches boueuses" width="1200" height="900" loading="lazy">
   <figcaption>Photo d'archive : Thibau Nys à Troyes, le 19 novembre 2023. <span class="credit">Photo : Rz98 (Wikimedia Commons), version redimensionnée et compressée · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Cyclocross_Troyes_2023_ME_011.jpg" rel="noopener">source</a></span></figcaption>
 </figure>
 

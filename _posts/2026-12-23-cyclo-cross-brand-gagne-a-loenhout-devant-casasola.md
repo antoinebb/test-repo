@@ -27,8 +27,8 @@ Derrière, Schreiber (Team SD Worx-Protime) a dépassé Bakker juste avant la li
 
 Ce résultat met fin à la série de quatre victoires consécutives de Casasola (Crelan-Corendon), acquises en Coupe du monde. Brand conforte sa place de leader du Trophée X2O, avec désormais plus de six minutes d'avance.
 
-<figure class="inline">
-  <img src="{{ '/assets/img/2026-12-20-casasola-alvarado-maasmechelen-2026.jpg' | relative_url }}" alt="Sara Casasola, au premier plan, et Ceylin del Carmen Alvarado à vélo" loading="lazy">
+<figure class="hero inline">
+  <img src="{{ '/assets/img/2026-12-20-casasola-alvarado-maasmechelen-2026.jpg' | relative_url }}" alt="Sara Casasola, au premier plan, et Ceylin del Carmen Alvarado à vélo" width="1250" height="938" loading="lazy">
   <figcaption>Photo d'archive : Sara Casasola, au premier plan, et Ceylin del Carmen Alvarado à Maasmechelen, le 24 janvier 2026. <span class="credit">Photo : Hoebele (Wikimedia Commons), version compressée · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_Alvarado_Casasola.jpg" rel="noopener">source</a></span></figcaption>
 </figure>
 
