@@ -13,14 +13,14 @@ Netcompany Ineos a officialisé ce mercredi 23 décembre l'arrivée de deux cour
 
 ## Deux profils d'expérience
 
-Max Schachmann arrive de Soudal Quick-Step, où il a passé deux saisons. Il compte à son palmarès deux victoires au classement général de Paris-Nice, en 2020 et en 2021. « Je regarde cette équipe avec admiration depuis que je suis un jeune coureur », a déclaré l'Allemand (traduction de l'anglais).
+Max Schachmann arrive de Soudal Quick-Step, où il a passé deux saisons. Il compte à son palmarès deux victoires au classement général de Paris-Nice, en 2020 et en 2021. « J'admire cette équipe depuis que je suis un jeune coureur », a déclaré l'Allemand (traduction de l'anglais).
 
 Jasha Sütterlin, lui, vient de Jayco AlUla, où il a également passé deux saisons. Il a dit se réjouir tout particulièrement des classiques de printemps (traduction de l'anglais).
 
-Dans son communiqué, l'équipe souligne qu'à eux deux, ils totalisent plus de 20 grands tours et près de 50 départs de monuments.
+Dans son communiqué, l'équipe souligne qu'à eux deux, ils totalisent 20 grands tours et près de 50 départs de monuments.
 
 ## Un feuilleton tardif
 
-L'arrivée de Max Schachmann avait été évoquée dès la mi-décembre, après son départ d'un stage de XEFI. Le directeur de cette équipe française, Stéphane Heulot, avait alors déclaré que le coureur n'avait jamais été annoncé officiellement par sa formation. Netcompany Ineos n'avait de son côté pas encore confirmé les deux signatures à ce moment-là.
+À la mi-décembre, la présence de Max Schachmann au camp de Netcompany Ineos avait été rapportée, après son bref passage à un stage de XEFI. Le directeur de cette équipe française, Stéphane Heulot, avait précisé que le coureur n'avait jamais été annoncé officiellement par sa formation. À ce moment-là, Netcompany Ineos n'avait pas encore confirmé les deux signatures.
 
 Ces deux arrivées complètent un recrutement 2027 déjà fourni : l'équipe avait notamment annoncé Michael Valgren, Joe Blackmore, James Shaw, Clément Champoussin et Riley Sheehan.
