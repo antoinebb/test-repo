@@ -6,11 +6,11 @@ format: Compte rendu
 description: >-
   Après son record au Coll de Rates, un rapport de police vise Tadej Pogačar et son équipe. Aucune sanction n'a été annoncée à ce stade.
 chapo: >-
-  Samedi 19 décembre, la police est intervenue à la fin de la montée record de Tadej Pogačar au Coll de Rates, en Espagne. Le contenu d'un rapport visant le Slovène et son équipe a été révélé mardi 22 décembre. Aucune sanction n'a été annoncée à ce stade.
+  Samedi 19 décembre, la police est intervenue à la fin de la montée record de Tadej Pogačar au Coll de Rates, en Espagne. Selon des informations de presse, un rapport visant le Slovène et son équipe a été révélé mardi 22 décembre. Aucune sanction n'a été annoncée à ce stade.
 tags: ["Tadej Pogačar", "UAE Team Emirates-XRG", "Coll de Rates"]
 ---
 
-Tadej Pogačar a signé un nouveau record sur le Coll de Rates, dans le sud-est de l'Espagne, mais la fin de sa montée a donné lieu à une intervention de la police. Un rapport visant le Slovène et son équipe existe, dont le contenu a été révélé mardi 22 décembre.
+Tadej Pogačar a signé un nouveau record sur le Coll de Rates, dans le sud-est de l'Espagne, mais la fin de sa montée a donné lieu à une intervention de la police. Selon des informations de presse, un rapport vise le Slovène et son équipe ; son contenu a été révélé mardi 22 décembre.
 
 ## Un record de 11 min 53 s
 
@@ -18,10 +18,10 @@ La tentative a eu lieu samedi 19 décembre, pendant le stage d'entraînement d'U
 
 ## Ce que dit le rapport
 
-Le rapport reproche à Pogačar d'avoir emprunté, près du sommet, la voie réservée aux véhicules motorisés et de ne pas avoir tenu compte des instructions des policiers. Il vise aussi son équipe.
+D'après les informations de presse révélées mardi 22 décembre, le rapport reprocherait à Pogačar d'avoir circulé sur une portion de route qui ne lui était pas destinée et de ne pas avoir suivi les consignes des policiers. Il viserait aussi son équipe. Ces éléments ne sont pas confirmés par une source officielle.
 
-Il fait également état d'une voiture de l'équipe qui n'aurait pas gardé une distance de sécurité en dépassant des cyclistes. Des premiers comptes rendus évoquaient par ailleurs une vitesse supérieure à la limite de 30 km/h dans les derniers virages ; ce point ne figure pas dans le contenu du rapport tel que rapporté.
+Le document ferait également état d'une voiture de l'équipe qui n'aurait pas gardé une distance de sécurité en dépassant des cyclistes. Des premiers comptes rendus évoquaient par ailleurs une vitesse supérieure à la limite de 30 km/h dans les derniers virages ; les sources divergent sur ce point.
 
 ## Une procédure, pas une sanction
 
-Un rapport n'est pas une sanction. À ce stade, aucune sanction contre Pogačar ou son équipe n'a été annoncée, et la suite de la procédure n'est pas connue. Aucune réaction de l'équipe n'a été relevée dans les comptes rendus consultés. Pogačar n'a pas réagi publiquement au rapport.
+Un rapport n'est pas une sanction. À ce stade, aucune sanction contre Pogačar ou son équipe n'a été annoncée, et la suite de la procédure n'est pas connue. Des informations de presse évoquent de possibles amendes, sans que leur existence soit confirmée officiellement.
