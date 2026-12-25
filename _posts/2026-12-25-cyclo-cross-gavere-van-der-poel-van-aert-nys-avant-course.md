@@ -24,7 +24,7 @@ Départ des femmes à 13h40, des hommes à 15h10. En France, les deux courses so
 
 ## Un tout autre circuit qu'en 2025
 
-L'an dernier, le sol était gelé, le circuit rapide et les écarts minuscules. Cette fois, il a plu les jours précédents, et le temps sera doux et venteux. Le tour de 2 750 m autour du château de Grenier devrait retrouver son visage habituel : lourd et usant.
+L'an dernier, le sol était gelé, le circuit rapide et les écarts minuscules. Cette fois, il a plu les jours précédents, et un temps doux et venteux est annoncé. Le tour de 2 750 m autour du château de Grenier devrait retrouver son visage habituel : lourd et usant.
 
 Le départ se fait sur l'asphalte, avant une descente vers les vergers et les premières côtes. Le passage clé est la longue montée du domaine militaire. Sur sol détrempé, courir peut y être plus rapide que pédaler, et chaque remise en selle compte. Après le sable d'Anvers et de Coxyde, c'est la première manche de l'hiver taillée pour les grimpeurs où Mathieu van der Poel et Wout van Aert se retrouvent.
 
@@ -34,16 +34,16 @@ Van der Poel a gagné les quatre éditions disputées ici en Coupe du monde et v
 
 Un terrain lourd change la donne : les écarts devraient se creuser plus vite, ce qui sert d'abord le plus fort. Le week-end dernier, Van der Poel s'était isolé dès le deuxième tour à Anvers et dès le troisième à Coxyde.
 
-**Wout van Aert** a la meilleure courbe : 3e à Anvers à 1'37", 2e à Coxyde à 49 secondes. Les deux fois, il partait de la cinquième ligne et pointait 19e dans le premier tour. Samedi, il sera en deuxième ligne. « Troisième, deuxième, et maintenant premier à Gavere ? On verra », a-t-il glissé, en espérant surtout pouvoir se replacer dès le départ. Il avait fini 2e ici en 2023, derrière Van der Poel.
+**Wout van Aert** a la meilleure courbe : 3e à Anvers à 1'37", 2e à Coxyde à 49 secondes. Les deux fois, il partait de la cinquième ligne. À Anvers, une chute l'avait relégué au 19e rang au premier passage ; à Coxyde, il était déjà 10e après un tour. Samedi, il sera en deuxième ligne. « Troisième, deuxième, et maintenant premier à Gavere ? On verra », a-t-il glissé, en espérant surtout pouvoir se replacer dès le départ. Il avait fini 2e ici en 2023, derrière Van der Poel.
 
 <figure class="hero inline portrait">
   <img src="{{ '/assets/img/2026-12-25-wout-van-aert-koppenbergcross-2015.jpg' | relative_url }}" alt="Wout van Aert de face sur son vélo, casque orange, devant des spectateurs" width="1000" height="1501" loading="lazy">
   <figcaption>Photo d'archive : Wout van Aert, alors chez Vastgoedservice-Golden Palace, au Koppenbergcross d'Audenarde, le 1er novembre 2015. <span class="credit">Photo : Dimitri Maladry (Wikimedia Commons), version redimensionnée et compressée · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Wout_van_Aert-1446505346.jpg" rel="noopener">source</a></span></figcaption>
 </figure>
 
-**Thibau Nys** est l'inconnue. Sur le papier, ce circuit est pour lui. Mais sa série de six victoires s'est arrêtée mardi à Hofstade : 10e, avec des crampes aux ischio-jambiers. « J'ai vraiment souffert », a-t-il admis, après trois semaines de stage en Espagne. Le lendemain à Loenhout, il a multiplié les erreurs et terminé 5e.
+**Thibau Nys** est l'inconnue. Sur le papier, ce circuit est pour lui. Mais sa série de six victoires s'est arrêtée mardi à Hofstade : 10e, pour son retour après trois semaines d'entraînement en Espagne. « J'ai vraiment souffert », a-t-il admis après l'arrivée, pris d'une crampe aux ischio-jambiers en pleine interview. Le lendemain à Loenhout, il a multiplié les erreurs et terminé 5e.
 
-**Joris Nieuwenhuis** arrive au contraire en confiance. Gêné par des douleurs au dos, il dit en avoir enfin trouvé la cause. Il a pris la 2e place à Hofstade, puis gagné en solitaire dans la boue de Loenhout, les deux manches du Trophée X2O disputées cette semaine.
+**Joris Nieuwenhuis** arrive au contraire en confiance. Il a raconté avoir beaucoup souffert du dos et douté, avant de trouver enfin l'origine du problème. Il a pris la 2e place à Hofstade, puis gagné en solitaire dans la boue de Loenhout, les deux manches du Trophée X2O disputées cette semaine.
 
 Derrière eux, **Tibor Del Grosso**, 3e ici en 2025, a fini 2e à Anvers mais a payé ses efforts à Coxyde (4e à 1'28"). **Gerben Kuypers**, vainqueur à Hofstade et 3e à Loenhout, est 5e du général. **Joran Wyseure**, 3e à Coxyde, s'est imposé vendredi à Heusden-Zolder, en Superprestige : un bon signal, mais une course de plus dans les jambes.
 
@@ -51,7 +51,7 @@ Au général, Michael Vanthourenhout (130 points) devance Cameron Mason (109), D
 
 ## Femmes : Casasola a montré une faille
 
-Quatre éditions, quatre lauréates néerlandaises différentes : Shirin van Anrooij, Puck Pieterse, Fem van Empel et Lucinda Brand. L'Italienne Sara Casasola peut rompre la série. Ses quatre succès de suite en Coupe du monde ont été obtenus sur des terrains très différents : dans la boue de Glasgow, seule avec 49 secondes d'avance, comme dans le sable de Coxyde.
+Quatre éditions en Coupe du monde, quatre lauréates néerlandaises différentes : Shirin van Anrooij, Puck Pieterse, Fem van Empel et Lucinda Brand. L'Italienne Sara Casasola peut rompre la série. Ses quatre succès de suite en Coupe du monde ont été obtenus sur des terrains très différents : dans la boue de Glasgow, seule avec 49 secondes d'avance, comme dans le sable de Coxyde.
 
 <figure class="hero inline">
   <img src="{{ '/assets/img/2026-12-20-casasola-alvarado-maasmechelen-2026.jpg' | relative_url }}" alt="Sara Casasola, en maillot de championne d'Italie, roule à côté de Ceylin del Carmen Alvarado" width="1250" height="938" loading="lazy">
@@ -62,7 +62,7 @@ Brand, championne du monde et tenante du titre, a cependant trouvé une solution
 
 Le classement, lui, ne basculera pas : avec 58 points d'avance, Casasola restera leader quel que soit le résultat.
 
-La lutte pour le podium est très ouverte. À Coxyde, cinq coureuses se sont tenues en cinq secondes pour la 2e place : Ceylin del Carmen Alvarado, Brand, Van Anrooij, Manon Bakker et Inge van der Heijden. Alvarado a fait l'impasse sur Loenhout. Aniek van Alphen, elle, a couru et gagné vendredi à Heusden-Zolder. Puck Pieterse et Marie Schreiber ne sont pas engagées.
+La lutte pour le podium est très ouverte. À Coxyde, cinq coureuses se sont tenues en cinq secondes pour la 2e place : Ceylin del Carmen Alvarado, Brand, Van Anrooij, Manon Bakker et Inge van der Heijden. Alvarado a fait l'impasse sur Loenhout. Zoe Bäckstedt, 4e à Glasgow et 8e à Coxyde, est cinquième du général. Aniek van Alphen, elle, a couru et gagné vendredi à Heusden-Zolder. Puck Pieterse et Marie Schreiber ne sont pas engagées.
 
 <figure class="hero inline portrait">
   <img src="{{ '/assets/img/2026-12-25-ceylin-alvarado-namur-2022-entrainement.jpg' | relative_url }}" alt="Ceylin del Carmen Alvarado, en tenue orange des Pays-Bas, pousse son vélo couvert de boue" width="1000" height="1335" loading="lazy">
@@ -77,7 +77,7 @@ Amandine Fouquenet avait fini 2e ici en 2025, à 15 secondes de Brand. Elle arri
 
 ## Trois clés de la course
 
-- **Le premier tour.** Van Aert part enfin devant. S'il est dans la roue de Van der Poel en haut de la première longue montée, la course change de nature.
+- **Le premier tour.** Van Aert part enfin mieux placé, en deuxième ligne. S'il est dans la roue de Van der Poel en haut de la première longue montée, la course change de nature.
 - **La course à pied.** Plus la montée du domaine militaire se fera à pied, plus la fraîcheur pèsera, et moins la pure vitesse comptera.
 - **Le lendemain.** La Coupe du monde enchaîne dimanche à Namur. Van Aert et Nys y sont attendus, pas Van der Poel, qui peut tout donner samedi.
 
