@@ -10,7 +10,7 @@ chapo: >-
 tags: ["Cyclo-cross", "Coupe du monde", "Van der Poel", "Van Aert", "Casasola"]
 ---
 
-Départ des femmes à 13h40, des hommes à 15h10. En France, les deux courses sont à suivre sur HBO Max.
+Départ des femmes à 13h40, des hommes à 15h10. En France, les deux courses sont à suivre en direct sur la chaîne L'Équipe, en clair, ainsi que sur Eurosport 1 et HBO Max. Prise d'antenne à 13h30, puis à 15h00.
 
 Après le sable d'Anvers et de Coxyde, place aux côtes : un tour de 2 750 m autour du château de Grenier, avec la longue montée du domaine militaire. Sur sol détrempé, courir peut y être plus rapide que pédaler. Le temps sera doux et venteux, sur un terrain déjà humide.
 
