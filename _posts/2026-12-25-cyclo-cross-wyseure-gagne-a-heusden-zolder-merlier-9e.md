@@ -20,13 +20,15 @@ image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 image_source: "https://commons.wikimedia.org/wiki/File:Cyclocross_Troyes_2023_ME_016.jpg"
 ---
 
-Une accélération a suffi. Au deuxième tour, Joran Wyseure (Crelan-Corendon) roulait encore dans un groupe de sept, avec Yordi Corsus, Felipe Orts, Thomas Mein, Wout Janssen, Mats Vanden Eynde et Clément Horny. Il a bouclé le suivant en 6'17" et pris 12 secondes d'avance. Personne ne l'a revu.
+Une accélération a suffi. Au deuxième tour, Joran Wyseure (Crelan-Corendon) roulait encore dans un groupe de sept, avec Yordi Corsus, Felipe Orts, Thomas Mein, Wout Janssen, Mats Vanden Eynde et Clément Horny. Il a accéléré juste avant d'entamer le troisième. Seul Corsus a pu répondre, un instant. Wyseure a bouclé ce tour en 6'17" et pris 12 secondes d'avance. Personne ne l'a revu.
+
+« Je voulais essayer de rouler un tour à fond et je sentais que j'avais assez de jambes », a expliqué le vainqueur, qui jugeait pourtant le parcours pas assez dur pour faire vite la différence.
 
 Orts a été le plus tenace. L'Espagnol est resté seul en chasse, à 10 secondes après quatre tours, puis à 18 après cinq. Il a ensuite été repris par ses poursuivants, et l'écart est monté à une demi-minute. Wyseure a compté jusqu'à 34 secondes d'avance, puis a géré les deux dernières boucles.
 
 ## Corsus gagne la bataille du podium
 
-À trois tours de l'arrivée, six hommes se tenaient en trois secondes pour la deuxième place. Corsus (Pauwels Sauzen-Altez Industriebouw), 21 ans, a fait la différence dans l'avant-dernier tour. Orts a sauvé la troisième place pour deux secondes face à Janssen. Jari Van Lee, 18 ans, est sixième.
+À trois tours de l'arrivée, six hommes se tenaient en trois secondes pour la deuxième place. Corsus (Pauwels Sauzen-Altez Industriebouw), 21 ans, a fait la différence dans l'avant-dernier tour. « Il a fallu se battre dur pour garder la deuxième place », a-t-il reconnu. Orts a sauvé la troisième place pour deux secondes face à Janssen. Jari Van Lee, 18 ans, est sixième.
 
 Mein a tout perdu dans la dernière boucle. Septième à la cloche, le Britannique a déjanté et ne figure pas parmi les coureurs classés.
 
@@ -37,7 +39,7 @@ Mein a tout perdu dans la dernière boucle. Septième à la cloche, le Britanniq
   <figcaption>Photo d'archive : Tim Merlier, en maillot de champion d'Europe, lors de la 4e étape du Tour de France, le 8 juillet 2025. <span class="credit">Photo : Renhour48 (Wikimedia Commons), version redimensionnée et compressée · <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener">CC0 1.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Tour_de_France_2025_-_Tim_Merlier_N24.jpg" rel="noopener">source</a></span></figcaption>
 </figure>
 
-Pointé 40e au premier chronométrage, Tim Merlier (Soudal Quick-Step) finit neuvième, à 1'34". Deux jours plus tôt, il était 20e à Loenhout. Quinten Hermans (Pinarello-Q36.5), 46e au même pointage, le devance d'une place. Gianni Vermeersch (Red Bull-Bora-Hansgrohe), retardé par un ennui mécanique, est 11e.
+Pointé 40e au premier chronométrage, Tim Merlier (Soudal Quick-Step) finit neuvième, à 1'34". Deux jours plus tôt, il était 20e à Loenhout. Le réveillon n'a pas aidé : « Je me suis couché à 4 heures », avait-il glissé avec malice avant la course. Quinten Hermans (Pinarello-Q36.5), 46e au même pointage, le devance d'une place. Gianni Vermeersch (Red Bull-Bora-Hansgrohe), retardé par un ennui mécanique, est 11e.
 
 Caliste Chainel est le premier Français, 23e à 3'52".
 
@@ -48,11 +50,11 @@ Caliste Chainel est le premier Français, 23e à 3'52".
   <figcaption>Photo d'archive : Joran Wyseure à l'échauffement avant le Koppenbergcross, le 1er novembre 2022. <span class="credit">Photo : Vincent Baert (Wikimedia Commons), version recadrée, redimensionnée et compressée · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Joran_Wyseure_(BEL)_2022.jpeg" rel="noopener">source</a></span></figcaption>
 </figure>
 
-Wyseure a profité d'une concurrence réduite : Mathieu van der Poel et Wout van Aert n'étaient pas engagés, son coéquipier Laurens Sweeck était malade et Kevin Kuhn, son dauphin au classement, était absent.
+Wyseure a profité d'une concurrence réduite : Mathieu van der Poel, Wout van Aert et Thibau Nys n'étaient pas engagés, son coéquipier Laurens Sweeck était malade et Kevin Kuhn, son dauphin au classement, était absent.
 
 Il compte désormais 80 points, contre 69 pour Orts, nouveau deuxième, et 58 pour Kuhn. « Je ne vais pas crier victoire trop tôt », prévenait-il avant le départ. Il reste deux manches, à Diegem le 30 décembre et à Gullegem le 2 janvier, avec 15 points pour chaque vainqueur.
 
-C'est sa deuxième victoire de l'hiver en Superprestige, après Middelkerke le 5 novembre. Ce jour-là, la course femmes avait déjà souri à [Aniek van Alphen, gagnante vendredi à Heusden-Zolder]({{ '/2026/12/25/cyclo-cross-van-alphen-gagne-a-heusden-zolder-pieterse-2e/' | relative_url }}).
+C'est sa troisième victoire de la saison, la deuxième en Superprestige après Middelkerke le 5 novembre. Ce jour-là, la course femmes avait déjà souri à [Aniek van Alphen, gagnante vendredi à Heusden-Zolder]({{ '/2026/12/25/cyclo-cross-van-alphen-gagne-a-heusden-zolder-pieterse-2e/' | relative_url }}).
 
 ## Le classement
 
