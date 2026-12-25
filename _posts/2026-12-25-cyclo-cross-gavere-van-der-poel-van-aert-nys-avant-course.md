@@ -26,13 +26,14 @@ Après le sable d'Anvers et de Coxyde, place aux côtes : un tour de 2 750 m aut
 
 ## Hommes : Van der Poel, maître des lieux
 
-Mathieu van der Poel a gagné les quatre éditions disputées ici en Coupe du monde et vise une 27e victoire de suite en cyclo-cross.
+Mathieu van der Poel a gagné les quatre éditions disputées ici en Coupe du monde et vise une 27e victoire de suite en cyclo-cross, toutes compétitions confondues.
 
 - **Wout van Aert :** 3e à Anvers, 2e à Coxyde à 49 secondes. Il avait déjà fini 2e à Gavere en 2023.
-- **Joris Nieuwenhuis :** 2e à Hofstade mardi, vainqueur à Loenhout mercredi, deux manches du Trophée X2O.
+- **Joris Nieuwenhuis :** 2e à Hofstade mardi, vainqueur à Loenhout mercredi, les deux manches du Trophée X2O disputées cette semaine.
 - **Tibor Del Grosso :** 3e ici en 2025, 2e à Anvers, puis 4e à Coxyde à 1'28".
 - **Thibau Nys :** 2e l'an dernier, mais 10e à Hofstade et 5e à Loenhout.
 - **Joran Wyseure :** 3e à Coxyde, vainqueur vendredi à Heusden-Zolder, en Superprestige.
+- **Gerben Kuypers :** vainqueur à Hofstade, 3e à Loenhout et 5e du général de la Coupe du monde.
 
 Au général, Michael Vanthourenhout (130 points) devance Cameron Mason (109) et Del Grosso (108), à égalité avec Wyseure.
 
@@ -46,6 +47,8 @@ Quatre éditions, quatre lauréates néerlandaises différentes : Shirin van Anr
 </figure>
 
 Tenante du titre, la championne du monde l'a toutefois battue au sprint mercredi à Loenhout. Derrière, tout est ouvert : à Coxyde, cinq coureuses se sont tenues en cinq secondes pour la 2e place, de Ceylin Alvarado à Inge van der Heijden. Puck Pieterse et Marie Schreiber ne sont pas engagées.
+
+Fem van Empel, triple championne du monde (2023, 2024 et 2025) et lauréate ici en 2024, part en outsider. Revenue à la compétition en octobre après près d'un an d'absence, elle a terminé 15e à Coxyde, puis 4e à Hofstade mardi.
 
 ## Quinze Français engagés
 
