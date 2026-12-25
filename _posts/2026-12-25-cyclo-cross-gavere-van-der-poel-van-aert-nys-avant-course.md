@@ -35,6 +35,11 @@ Mathieu van der Poel a gagné les quatre éditions disputées ici en Coupe du mo
 - **Joran Wyseure :** 3e à Coxyde, vainqueur vendredi à Heusden-Zolder, en Superprestige.
 - **Gerben Kuypers :** vainqueur à Hofstade, 3e à Loenhout et 5e du général de la Coupe du monde.
 
+<figure class="hero inline portrait">
+  <img src="{{ '/assets/img/2026-12-25-wout-van-aert-koppenbergcross-2015.jpg' | relative_url }}" alt="Wout van Aert de face sur son vélo, casque orange, devant des spectateurs" width="1000" height="1501" loading="lazy">
+  <figcaption>Photo d'archive : Wout van Aert, alors chez Vastgoedservice-Golden Palace, au Koppenbergcross d'Audenarde, le 1er novembre 2015. <span class="credit">Photo : Dimitri Maladry (Wikimedia Commons), version redimensionnée et compressée · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Wout_van_Aert-1446505346.jpg" rel="noopener">source</a></span></figcaption>
+</figure>
+
 Au général, Michael Vanthourenhout (130 points) devance Cameron Mason (109) et Del Grosso (108), à égalité avec Wyseure.
 
 ## Femmes : Casasola contre l'histoire
@@ -47,6 +52,11 @@ Quatre éditions, quatre lauréates néerlandaises différentes : Shirin van Anr
 </figure>
 
 Tenante du titre, la championne du monde l'a toutefois battue au sprint mercredi à Loenhout. Derrière, tout est ouvert : à Coxyde, cinq coureuses se sont tenues en cinq secondes pour la 2e place, de Ceylin Alvarado à Inge van der Heijden. Puck Pieterse et Marie Schreiber ne sont pas engagées.
+
+<figure class="hero inline portrait">
+  <img src="{{ '/assets/img/2026-12-25-ceylin-alvarado-namur-2022-entrainement.jpg' | relative_url }}" alt="Ceylin del Carmen Alvarado, en tenue orange des Pays-Bas, pousse son vélo couvert de boue" width="1000" height="1335" loading="lazy">
+  <figcaption>Photo d'archive : Ceylin del Carmen Alvarado à l'entraînement, et non en course, sur le site du championnat d'Europe de Namur, le 5 novembre 2022. <span class="credit">Photo : Hoebele (Wikimedia Commons), version redimensionnée et compressée · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2022_EK_Namur_training_Ceylin_del_Carmen_Alvarado.jpg" rel="noopener">source</a></span></figcaption>
+</figure>
 
 Fem van Empel, triple championne du monde (2023, 2024 et 2025) et lauréate ici en 2024, part en outsider. Revenue à la compétition en octobre après près d'un an d'absence, elle a terminé 15e à Coxyde, puis 4e à Hofstade mardi.
 
