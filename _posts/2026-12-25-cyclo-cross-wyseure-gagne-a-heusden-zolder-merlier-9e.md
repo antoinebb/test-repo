@@ -3,12 +3,21 @@ layout: post
 title: "Heusden-Zolder : Wyseure gagne en solitaire, Merlier 9e"
 date: 2026-12-25 16:30:00 +0100
 format: Compte rendu
-thumb: /assets/img/2026-12-24-tim-merlier-tdf-2025.jpg
 description: >-
   Superprestige : Joran Wyseure s'impose en solitaire à Heusden-Zolder et compte 11 points d'avance au général. Tim Merlier termine 9e.
 chapo: >-
   Leader du Superprestige, Joran Wyseure a dominé vendredi la sixième manche, à Heusden-Zolder. Parti seul dans le troisième des neuf tours, le Belge devance Yordi Corsus de 19 secondes et Felipe Orts de 25. Le sprinteur Tim Merlier prend la neuvième place.
 tags: ["Cyclo-cross", "Superprestige", "Joran Wyseure", "Tim Merlier"]
+image: /assets/img/2026-12-25-joran-wyseure-troyes-2023.jpg
+image_width: 1100
+image_height: 825
+image_position: "center top"
+image_alt: "Joran Wyseure, dossard 18, monte des marches boueuses en portant son vélo, devant deux autres coureurs"
+image_caption: "Photo d'archive : Joran Wyseure, au premier plan, à la Coupe du monde de Troyes, le 19 novembre 2023. Image redimensionnée et compressée."
+image_credit: "Rz98 (Wikimedia Commons)"
+image_license: "CC BY-SA 4.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+image_source: "https://commons.wikimedia.org/wiki/File:Cyclocross_Troyes_2023_ME_016.jpg"
 ---
 
 Une accélération a suffi. Au deuxième tour, Joran Wyseure (Crelan-Corendon) roulait encore dans un groupe de sept, avec Yordi Corsus, Felipe Orts, Thomas Mein, Wout Janssen, Mats Vanden Eynde et Clément Horny. Il a bouclé le suivant en 6'17" et pris 12 secondes d'avance. Personne ne l'a revu.
@@ -33,6 +42,11 @@ Pointé 40e au premier chronométrage, Tim Merlier (Soudal Quick-Step) finit neu
 Caliste Chainel est le premier Français, 23e à 3'52".
 
 ## Onze points d'avance au général
+
+<figure class="hero inline portrait">
+  <img src="{{ '/assets/img/2026-12-25-joran-wyseure-koppenbergcross-2022.jpg' | relative_url }}" alt="Joran Wyseure en maillot arc-en-ciel, casque audio sur les oreilles, s'échauffe sur son vélo" width="1071" height="1300" loading="lazy">
+  <figcaption>Photo d'archive : Joran Wyseure à l'échauffement avant le Koppenbergcross, le 1er novembre 2022. <span class="credit">Photo : Vincent Baert (Wikimedia Commons), version recadrée, redimensionnée et compressée · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Joran_Wyseure_(BEL)_2022.jpeg" rel="noopener">source</a></span></figcaption>
+</figure>
 
 Wyseure a profité d'une concurrence réduite : Mathieu van der Poel et Wout van Aert n'étaient pas engagés, son coéquipier Laurens Sweeck était malade et Kevin Kuhn, son dauphin au classement, était absent.
 
