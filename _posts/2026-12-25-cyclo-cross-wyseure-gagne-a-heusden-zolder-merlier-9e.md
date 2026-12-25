@@ -39,7 +39,7 @@ Mein a tout perdu dans la dernière boucle. Septième à la cloche, le Britanniq
   <figcaption>Photo d'archive : Tim Merlier, en maillot de champion d'Europe, lors de la 4e étape du Tour de France, le 8 juillet 2025. <span class="credit">Photo : Renhour48 (Wikimedia Commons), version redimensionnée et compressée · <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener">CC0 1.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Tour_de_France_2025_-_Tim_Merlier_N24.jpg" rel="noopener">source</a></span></figcaption>
 </figure>
 
-Pointé 40e au premier chronométrage, Tim Merlier (Soudal Quick-Step) finit neuvième, à 1'34". Deux jours plus tôt, il était 20e à Loenhout. Le réveillon n'a pas aidé : « Je me suis couché à 4 heures », avait-il glissé avec malice avant la course. Quinten Hermans (Pinarello-Q36.5), 46e au même pointage, le devance d'une place. Gianni Vermeersch (Red Bull-Bora-Hansgrohe), retardé par un ennui mécanique, est 11e.
+Pointé 40e au premier chronométrage, Tim Merlier (Soudal Quick-Step) finit neuvième, à 1'34". Deux jours plus tôt, il était 20e à Loenhout. « Je me suis couché à 4 heures », avait-il glissé avant la course, avec un clin d'œil, à propos de son réveillon. Quinten Hermans (Pinarello-Q36.5), 46e au même pointage, le devance d'une place. Gianni Vermeersch (Red Bull-Bora-Hansgrohe), retardé par un ennui mécanique, est 11e.
 
 Caliste Chainel est le premier Français, 23e à 3'52".
 
