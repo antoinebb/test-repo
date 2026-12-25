@@ -8,6 +8,16 @@ description: >-
 chapo: >-
   La Coupe du monde de cyclo-cross fait étape samedi 26 décembre à Gavere, pour sa sixième manche sur douze. C'est le premier face-à-face de l'hiver entre Mathieu van der Poel, Wout van Aert et Thibau Nys. Chez les femmes, Sara Casasola vise une cinquième victoire de suite dans la compétition.
 tags: ["Cyclo-cross", "Coupe du monde", "Van der Poel", "Van Aert", "Casasola"]
+image: /assets/img/2026-12-19-mathieu-van-der-poel-lievin-2025.jpg
+image_width: 1100
+image_height: 831
+image_position: "center 30%"
+image_alt: "Mathieu van der Poel à vélo, en maillot orange de l'équipe des Pays-Bas, sur un terrain boueux"
+image_caption: "Photo d'archive : Mathieu van der Poel, en tenue de l'équipe des Pays-Bas, aux championnats du monde de cyclo-cross à Liévin, le 2 février 2025. Image redimensionnée, luminosité légèrement baissée."
+image_credit: "Rz98 (Wikimedia Commons)"
+image_license: "CC BY-SA 4.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+image_source: "https://commons.wikimedia.org/wiki/File:Cyclocross_Lievin_2025_-_Mathieu_van_der_Poel.jpg"
 ---
 
 Départ des femmes à 13h40, des hommes à 15h10. En France, les deux courses sont à suivre en direct sur la chaîne L'Équipe, en clair, ainsi que sur Eurosport 1 et HBO Max. Prise d'antenne à 13h30, puis à 15h00.
@@ -29,6 +39,11 @@ Au général, Michael Vanthourenhout (130 points) devance Cameron Mason (109) et
 ## Femmes : Casasola contre l'histoire
 
 Quatre éditions, quatre lauréates néerlandaises différentes : Shirin van Anrooij, Puck Pieterse, Fem van Empel et Lucinda Brand. L'Italienne Sara Casasola peut rompre la série. Elle reste sur quatre succès en Coupe du monde et compte 58 points d'avance sur Brand.
+
+<figure class="hero inline">
+  <img src="{{ '/assets/img/2026-12-20-casasola-alvarado-maasmechelen-2026.jpg' | relative_url }}" alt="Sara Casasola, en maillot de championne d'Italie, roule à côté de Ceylin del Carmen Alvarado" width="1250" height="938" loading="lazy">
+  <figcaption>Photo d'archive : Sara Casasola, au premier plan, et Ceylin del Carmen Alvarado à la Coupe du monde de Maasmechelen, le 24 janvier 2026. <span class="credit">Photo : Hoebele (Wikimedia Commons), version redimensionnée et compressée · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_Alvarado_Casasola.jpg" rel="noopener">source</a></span></figcaption>
+</figure>
 
 Tenante du titre, la championne du monde l'a toutefois battue au sprint mercredi à Loenhout. Derrière, tout est ouvert : à Coxyde, cinq coureuses se sont tenues en cinq secondes pour la 2e place, de Ceylin Alvarado à Inge van der Heijden. Puck Pieterse et Marie Schreiber ne sont pas engagées.
 
