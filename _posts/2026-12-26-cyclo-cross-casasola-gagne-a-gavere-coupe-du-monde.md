@@ -8,6 +8,13 @@ description: >-
 chapo: >-
   Battue trois jours plus tôt à Loenhout, Sara Casasola a répondu en solitaire samedi à Gavere, sixième manche de la Coupe du monde de cyclo-cross. L'Italienne devance de 1'30" Zoe Bäckstedt, qui a battu Lucinda Brand au sprint. La Française Lison Desprez, 19 ans, termine sixième.
 tags: ["Cyclo-cross", "Coupe du monde", "Sara Casasola", "Lison Desprez", "Femmes"]
+image: /assets/img/2026-12-26-cyclo-cross-canyon-sram-illustration.jpg
+image_width: 1200
+image_height: 1600
+image_position: "center 25%"
+image_alt: "Coureuse en maillot bleu Canyon//SRAM, dossard 62, sur un parcours de cyclo-cross longé de barrières orange"
+image_caption: "Photo d'illustration : une coureuse de l'équipe Canyon//SRAM en cyclo-cross. Image redimensionnée et compressée."
+image_credit: "auteur non communiqué"
 ---
 
 La course n'a eu de suspense que pour la deuxième place. Partie moins vite que Bäckstedt, Casasola a pris les commandes au bout de deux minutes environ, dans la première longue montée. Elle n'a plus été rejointe.
