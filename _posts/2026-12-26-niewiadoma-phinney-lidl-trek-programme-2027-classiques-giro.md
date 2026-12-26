@@ -10,17 +10,17 @@ chapo: >-
 tags: ["Lidl-Trek", "Kasia Niewiadoma-Phinney", "Cyclisme féminin", "Classiques", "Saison 2027"]
 ---
 
-Kasia Niewiadoma-Phinney quitte Canyon-SRAM après neuf saisons pour rejoindre Lidl-Trek. Elle s'est engagée avec l'équipe américaine pour deux ans, jusqu'à fin 2028. Le calendrier de sa première saison avec sa nouvelle formation se dessine, et il est tourné vers les courses d'un jour.
+Kasia Niewiadoma-Phinney quitte Canyon-SRAM après neuf saisons pour rejoindre Lidl-Trek. Elle s'est engagée avec Lidl-Trek pour deux ans, jusqu'à fin 2028. Le calendrier de sa première saison avec sa nouvelle formation se dessine, et il est tourné vers les courses d'un jour.
 
 ## Un programme de classiques
 
-Parmi les épreuves prévues figurent l'Omloop Het Nieuwsblad, fin février, Strade Bianche, Dwars door Vlaanderen et le Tour des Flandres. Viennent ensuite les trois classiques ardennaises : l'Amstel Gold Race, la Flèche Wallonne et Liège-Bastogne-Liège, qui constitue son principal objectif du printemps.
+Parmi les épreuves prévues figurent l'Omloop Het Nieuwsblad, fin février, Strade Bianche, Dwars door Vlaanderen et le Tour des Flandres. Son programme comprend aussi les classiques ardennaises, l'Amstel Gold Race, la Flèche Wallonne et Liège-Bastogne-Liège, qui constitue son principal objectif du printemps.
 
-La Polonaise assume ce profil. « Je pense que naturellement je suis plus une coureuse de classiques », a-t-elle déclaré (traduction de l'anglais).
+La Polonaise assume ce profil. « Je pense que naturellement je suis plus une coureuse de classiques […] », a-t-elle déclaré (traduction de l'anglais).
 
 ## Les Ardennes, la pièce manquante
 
-Pour Lidl-Trek, cette arrivée répond à un besoin identifié. Frank Schleck, manager de l'équipe féminine, explique que la formation était nombreuse sur les Ardennes mais qu'il lui manquait « cette pièce » (traduction de l'anglais). Le recrutement de Niewiadoma-Phinney vise à combler ce manque.
+Pour Lidl-Trek, cette arrivée répond à un besoin identifié. Frank Schleck, manager de l'équipe féminine, explique que la formation était nombreuse sur les Ardennes mais qu'il lui manquait « cette pièce » (traduction de l'anglais). Schleck voit en la coureuse cette pièce manquante.
 
 ## Du Giro Women au Tour de France Femmes
 
