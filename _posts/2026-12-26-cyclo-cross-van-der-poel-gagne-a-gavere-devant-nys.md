@@ -8,6 +8,16 @@ description: >-
 chapo: >-
   Mathieu van der Poel reste invaincu cet hiver, mais il a dû attendre le neuvième et dernier tour pour se défaire de Thibau Nys, samedi à Gavere, sixième manche de la Coupe du monde. Tombé au septième tour, le champion du monde signe sa 27e victoire consécutive en cyclo-cross. Tibor Del Grosso est troisième, Wout van Aert cinquième.
 tags: ["Cyclo-cross", "Coupe du monde", "Mathieu van der Poel", "Thibau Nys", "Wout van Aert"]
+image: /assets/img/2026-12-26-mathieu-van-der-poel-lievin-2025-depart.jpg
+image_width: 976
+image_height: 1100
+image_position: "center 18%"
+image_alt: "Mathieu van der Poel, casque blanc et veste orange de l'équipe des Pays-Bas, à vélo devant des spectateurs"
+image_caption: "Photo d'archive : Mathieu van der Poel aux championnats du monde de cyclo-cross 2025 à Liévin. Image redimensionnée et compressée."
+image_credit: "MFonzatti (Wikimedia Commons)"
+image_license: "CC BY-SA 4.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+image_source: "https://commons.wikimedia.org/wiki/File:Li%C3%A9vin_2025_MVDP.jpg"
 ---
 
 Onze secondes : c'est l'écart entre Van der Poel et Nys après plus d'une heure de course, et il s'est creusé en un seul tour. À la cloche, les deux hommes étaient encore ensemble, avec trois poursuivants à quelques secondes.
