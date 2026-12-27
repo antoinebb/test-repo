@@ -8,6 +8,16 @@ description: >-
 chapo: >-
   Wout van Aert attendait une victoire en cyclo-cross depuis près de deux ans. Il l'a obtenue dimanche à Namur, septième manche de la Coupe du monde, avec 16 secondes d'avance sur Tibor Del Grosso et 21 sur Emiel Verstrynge. Longtemps dans le groupe de tête, le Français Aubin Sparfel termine quatrième.
 tags: ["Cyclo-cross", "Coupe du monde", "Wout van Aert", "Tibor Del Grosso", "Aubin Sparfel"]
+image: /assets/img/2026-12-27-wout-van-aert-namur-2015.jpg
+image_width: 1050
+image_height: 1575
+image_position: "center 14%"
+image_alt: "Wout van Aert, casque blanc et tenue blanche tachée de boue, monte un chemin de terre entre les arbres"
+image_caption: "Photo d'archive : Wout van Aert à la Coupe du monde de cyclo-cross de Namur, le 20 décembre 2015. Image redimensionnée et compressée."
+image_credit: "Flowizm (Wikimedia Commons)"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
+image_source: "https://commons.wikimedia.org/wiki/File:Wout_Van_Aert_(24423137231).jpg"
 ---
 
 Une glissade, puis une chaussure à changer en pleine course : rien n'a été simple pour le Belge de Visma-Lease a Bike autour de la Citadelle. Il a pourtant fait la différence dans le septième des huit tours et s'est imposé seul, en 56'57".
@@ -29,6 +39,11 @@ Le triple champion du monde revient sur eux, puis accélère dans l'avant-dernie
 ## Sparfel à 11 secondes du podium
 
 Troisième à l'entame du dernier tour, Sparfel voit Verstrynge, revenu de sa chute, le priver du podium. Le coureur de Decathlon CMA CGM, 20 ans, échoue à 11 secondes de la troisième place. Il devance Jente Michels, Nys et Michael Vanthourenhout.
+
+<figure class="hero inline">
+  <img src="{{ '/assets/img/2026-12-27-aubin-sparfel-pontchateau-2025.jpg' | relative_url }}" alt="Aubin Sparfel, casque vert d'eau et maillot bleu Decathlon, vire dans l'herbe devant deux coureurs" width="1150" height="1115" loading="lazy">
+  <figcaption>Photo d'archive : Aubin Sparfel aux championnats de France de cyclo-cross 2025, à Pontchâteau. <span class="credit">Photo : MFonzatti (Wikimedia Commons), version redimensionnée et compressée · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Pontch%C3%A2teau_2025_Aubin_Sparfel.jpg" rel="noopener">source</a></span></figcaption>
+</figure>
 
 ## Neuf ans après sa victoire de 2017
 
