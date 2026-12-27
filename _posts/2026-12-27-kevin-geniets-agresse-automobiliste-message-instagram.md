@@ -8,6 +8,16 @@ description: >-
 chapo: >-
   Kevin Geniets, coureur de Groupama-FDJ United, affirme dans un message publié sur Instagram avoir été délibérément mis en danger, puis physiquement agressé, par un automobiliste. Le lieu et la date des faits ne sont pas précisés.
 tags: ["Kevin Geniets", "Groupama-FDJ United", "Sécurité"]
+image: /assets/img/2026-12-27-kevin-geniets-mondiaux-2017.jpg
+image_width: 1250
+image_height: 938
+image_position: "center 65%"
+image_alt: "Kevin Geniets, en combinaison bleue et blanche du Luxembourg, sur un vélo de contre-la-montre"
+image_caption: "Photo d'archive, sans lien avec l'agression : Kevin Geniets, sous les couleurs du Luxembourg, pendant le contre-la-montre des championnats du monde 2017. Image redimensionnée et compressée."
+image_credit: "Løken (Wikimedia Commons)"
+image_license: "CC BY-SA 3.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+image_source: "https://commons.wikimedia.org/wiki/File:Kevin_Geniets.jpg"
 ---
 
 Kevin Geniets, coureur de Groupama-FDJ United, affirme avoir été agressé par un automobiliste. Dans un message publié sur son compte Instagram, il écrit avoir été délibérément mis en danger par un conducteur qui s'est approché très près de lui, s'est arrêté, puis l'a physiquement agressé. Le message est accompagné d'une photo sur laquelle il apparaît le visage ensanglanté.

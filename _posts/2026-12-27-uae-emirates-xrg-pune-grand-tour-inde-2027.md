@@ -8,6 +8,16 @@ description: >-
 chapo: >-
   UAE Team Emirates-XRG sera au départ du Pune Grand Tour, en Inde, du 26 au 31 janvier 2027. L'équipe devrait notamment y aligner l'Espagnol Marc Soler, aux côtés de Kevin Vermaerke et d'Ivo Oliveira. Le manager sportif, Matxin, justifie ce choix par l'importance de l'Inde pour les sponsors.
 tags: ["UAE Team Emirates-XRG", "Pune Grand Tour", "Marc Soler", "Saison 2027"]
+image: /assets/img/2026-12-27-marc-soler-tdf-2023.jpg
+image_width: 1250
+image_height: 833
+image_position: "center 25%"
+image_alt: "Marc Soler, casque noir et argent et lunettes dorées, en maillot blanc UAE Emirates, dans une montée"
+image_caption: "Photo d'archive : Marc Soler, sous le maillot d'UAE Team Emirates, pendant le Tour de France 2023. Image redimensionnée."
+image_credit: "Filip Bossuyt (Wikimedia Commons)"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
+image_source: "https://commons.wikimedia.org/wiki/File:TDF31719_soler_(53062517253).jpg"
 ---
 
 UAE Team Emirates-XRG ajoute l'Inde à son début de saison. L'équipe de Tadej Pogačar disputera le Pune Grand Tour, une course par étapes organisée du 26 au 31 janvier 2027 dans le district de Pune.
