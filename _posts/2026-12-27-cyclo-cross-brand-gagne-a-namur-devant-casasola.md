@@ -8,6 +8,16 @@ description: >-
 chapo: >-
   Tombée dès le premier tour, Lucinda Brand a renversé Sara Casasola dimanche dans la boue de la Citadelle de Namur, septième manche de la Coupe du monde de cyclo-cross. La championne du monde s'impose avec 26 secondes d'avance et stoppe l'Italienne après cinq victoires de suite dans la compétition. Puck Pieterse complète le podium.
 tags: ["Cyclo-cross", "Coupe du monde", "Lucinda Brand", "Sara Casasola", "Femmes"]
+image: /assets/img/2026-12-27-lucinda-brand-namur-2018.jpg
+image_width: 1250
+image_height: 937
+image_position: "center 80%"
+image_alt: "Lucinda Brand, couverte de boue, lève un bras en passant sous le portique d'arrivée de Namur"
+image_caption: "Photo d'archive : Lucinda Brand après sa victoire à la Coupe du monde de cyclo-cross de Namur, le 23 décembre 2018. Image redimensionnée et compressée."
+image_credit: "Hoebele (Wikimedia Commons)"
+image_license: "CC BY-SA 4.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+image_source: "https://commons.wikimedia.org/wiki/File:2018_Citadelcross_Namur_108.jpg"
 ---
 
 La veille à Gavere, Casasola avait relégué Brand à 1'31". Vingt-quatre heures plus tard, le rapport de force s'est inversé sur un circuit réputé très technique.
