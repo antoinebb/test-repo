@@ -61,7 +61,7 @@ Derrière, Emiel Verstrynge sort d'une 4e place à Gavere et avait fini 3e ici e
 
 Au général, rien ne changera en tête : avec 215 points contre 142 pour Brand, Casasola restera leader quoi qu'il arrive.
 
-## Les Français : Desprez en forme, Fouquenet de retour sur son podium
+## Les Français : Desprez en forme, Fouquenet 3e l'an dernier
 
 Huit Françaises et neuf Français sont engagés, plus un remplaçant chez les hommes. Lison Desprez, 19 ans, reste sur une 6e place à Gavere, son meilleur résultat en Coupe du monde élite. Amandine Fouquenet était 3e à Namur l'an dernier. Elle y arrive cette fois après une 15e place à Gavere, et pour sa troisième course en trois jours. Chez les hommes, Joris Delbove et Romain Debord ont fini 17e et 18e samedi. Aubin Sparfel, champion d'Europe espoirs, n'était pas engagé à Gavere.
 
