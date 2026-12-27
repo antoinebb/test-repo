@@ -4,9 +4,9 @@ title: "UAE Emirates-XRG courra le Pune Grand Tour, en Inde, fin janvier"
 date: 2026-12-27 21:34:00 +0100
 format: Mercato-équipes
 description: >-
-  Marc Soler, Ivo Oliveira et Kevin Vermaerke sont annoncés au Pune Grand Tour (26-31 janvier). Matxin met en avant l'intérêt des sponsors.
+  L'équipe de Tadej Pogačar disputera la course indienne du 26 au 31 janvier, avec notamment Marc Soler.
 chapo: >-
-  UAE Team Emirates-XRG sera au départ du Pune Grand Tour, en Inde, du 26 au 31 janvier 2027. Marc Soler, Ivo Oliveira et Kevin Vermaerke sont annoncés. Le manager sportif de l'équipe, Matxin, met en avant l'intérêt de ses sponsors pour le pays.
+  UAE Team Emirates-XRG sera au départ du Pune Grand Tour, en Inde, du 26 au 31 janvier 2027. L'équipe devrait notamment y aligner l'Espagnol Marc Soler, aux côtés de Kevin Vermaerke et d'Ivo Oliveira. Le manager sportif, Matxin, justifie ce choix par l'importance de l'Inde pour les sponsors.
 tags: ["UAE Team Emirates-XRG", "Pune Grand Tour", "Marc Soler", "Saison 2027"]
 ---
 
@@ -14,13 +14,13 @@ UAE Team Emirates-XRG ajoute l'Inde à son début de saison. L'équipe de Tadej 
 
 ## Un choix lié aux sponsors
 
-Joxean Fernández « Matxin », le manager sportif de l'équipe, l'explique d'abord par les partenaires. « C'est un lieu important pour les sponsors », dit-il (traduction de l'espagnol). Il estime aussi que le marché indien prend plus de poids chaque année, et précise que l'équipe est en contact avec les organisateurs depuis un certain temps.
+Joxean Fernández « Matxin », le manager sportif de l'équipe, avance un argument commercial : « C'est un lieu important pour les sponsors » (traduction de l'espagnol).
 
 Le règlement a également compté. Classé 2.2 en 2026, le Pune Grand Tour passe en catégorie 2.1 en 2027 : c'est ce changement, souligne Matxin, qui permet à UAE de s'y engager.
 
-## Soler, Oliveira et Vermaerke annoncés
+## Soler attendu, pas Pogačar
 
-Trois noms sont avancés pour ce déplacement : l'Espagnol Marc Soler, le Portugais Ivo Oliveira et l'Américain Kevin Vermaerke. Matxin prévoit d'aligner trois coureurs de l'effectif WorldTour et trois autres issus de l'équipe de développement.
+Trois noms sont avancés pour ce déplacement : l'Espagnol Marc Soler, le Portugais Ivo Oliveira et l'Américain Kevin Vermaerke.
 
 Tadej Pogačar n'est pas annoncé en Inde. Son programme, présenté mi-décembre, le fait débuter en février à l'UAE Tour, où Isaac Del Toro défendra son titre.
 
@@ -32,4 +32,4 @@ L'édition 2027 comptera six étapes et environ 960 kilomètres. Le parcours pas
 
 ## Pune, ville des Mondiaux 2032
 
-Matxin voit aussi dans ce voyage un premier contact avec un futur grand rendez-vous. En septembre, l'UCI a attribué à Pune les championnats du monde sur route 2032. Ce sera la première fois qu'une ville indienne les accueille.
+L'autre argument de Matxin regarde plus loin : son équipe découvrira la région qui recevra les Mondiaux 2032. L'UCI en a confié l'organisation à Pune en septembre. Ce sera la première fois qu'une ville indienne accueille les championnats du monde sur route.
