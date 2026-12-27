@@ -4,7 +4,7 @@ title: "UAE Emirates-XRG courra le Pune Grand Tour, en Inde, fin janvier"
 date: 2026-12-27 21:34:00 +0100
 format: Mercato-équipes
 description: >-
-  L'équipe de Tadej Pogačar disputera la course indienne du 26 au 31 janvier, avec notamment Marc Soler.
+  L'équipe de Tadej Pogačar disputera la course indienne du 26 au 31 janvier. Marc Soler y est attendu.
 chapo: >-
   UAE Team Emirates-XRG sera au départ du Pune Grand Tour, en Inde, du 26 au 31 janvier 2027. L'équipe devrait notamment y aligner l'Espagnol Marc Soler, aux côtés de Kevin Vermaerke et d'Ivo Oliveira. Le manager sportif, Matxin, justifie ce choix par l'importance de l'Inde pour les sponsors.
 tags: ["UAE Team Emirates-XRG", "Pune Grand Tour", "Marc Soler", "Saison 2027"]
@@ -22,13 +22,13 @@ Le règlement a également compté. Classé 2.2 en 2026, le Pune Grand Tour pass
 
 Trois noms sont avancés pour ce déplacement : l'Espagnol Marc Soler, le Portugais Ivo Oliveira et l'Américain Kevin Vermaerke.
 
-Tadej Pogačar n'est pas annoncé en Inde. Son programme, présenté mi-décembre, le fait débuter en février à l'UAE Tour, où Isaac Del Toro défendra son titre.
+Tadej Pogačar, lui, commencera sa saison en février à l'UAE Tour, où Isaac Del Toro défendra son titre.
 
 ## Une course encore jeune
 
 Le Pune Grand Tour n'en sera qu'à sa deuxième édition. La première, en janvier 2026, avait réuni 171 coureurs de 35 pays et avait été remportée par le Néo-Zélandais Luke Mudgway.
 
-L'édition 2027 comptera six étapes et environ 960 kilomètres. Le parcours passera notamment par Baramati, Junnar, Alandi et Lonavala, sur des terrains urbains, ruraux et vallonnés. La direction de course a été confiée à un Français, Laurent Bezault, ancien coureur professionnel passé par l'organisation du Tour de France.
+L'édition 2027 comptera six étapes et environ 960 kilomètres. Le parcours passera notamment par Baramati, Junnar, Alandi et Lonavala, entre ville, campagne et collines. La direction de course a été confiée à un Français, Laurent Bezault, ancien coureur professionnel passé par l'organisation du Tour de France.
 
 ## Pune, ville des Mondiaux 2032
 
