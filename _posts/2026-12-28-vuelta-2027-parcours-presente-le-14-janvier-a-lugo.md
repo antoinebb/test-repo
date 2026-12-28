@@ -1,0 +1,25 @@
+---
+layout: post
+title: "Vuelta 2027 : le parcours sera dévoilé le 14 janvier à Lugo"
+date: 2026-12-28 17:55:00 +0100
+format: Avant-course
+description: >-
+  La 82e Vuelta partira de Saint-Jacques-de-Compostelle le 4 septembre 2027. Son parcours sera présenté le 14 janvier à Lugo, avec les 21 villes-étapes.
+chapo: >-
+  La Vuelta 2027 se disputera du 4 au 26 septembre, de Saint-Jacques-de-Compostelle à Madrid. L'organisation dévoilera son parcours le jeudi 14 janvier à 20 h, à Lugo, en Galice. À ce jour, seuls le départ, l'arrivée, le nombre d'étapes et la présence marquée de la Galice sont officiels.
+tags: ["Vuelta 2027", "Grand Tour", "Galice", "Parcours"]
+---
+
+À un peu plus de deux semaines de la présentation, le cadre de la Vuelta 2027 est connu, mais pas son tracé. L'organisation dévoilera le parcours le jeudi 14 janvier 2027, à 20 h, à l'auditorium municipal Fuxan os Ventos de Lugo, en Galice. C'est à cette occasion qu'elle annoncera les villes qui accueilleront les 21 étapes.
+
+## Ce que l'organisation a confirmé
+
+La course se déroulera du 4 au 26 septembre 2027 et comptera 21 étapes. Le départ officiel sera donné le samedi 4 septembre à Saint-Jacques-de-Compostelle, avec une étape en ligne, et non un contre-la-montre. L'arrivée est prévue à Madrid le dimanche 26 septembre.
+
+Cette annonce date du 13 septembre 2026, avant la dernière étape de l'édition en cours, à Grenade. La Galice y tiendra une place importante : le directeur de la course, Javier Guillén, a évoqué au moins quatre étapes dans la région, avec l'objectif de passer par ses quatre provinces.
+
+## Ce qui reste à connaître
+
+L'organisation n'a pas publié le tracé des étapes galiciennes, ni le lieu d'arrivée de la première étape. Les jours de repos, le nombre d'arrivées au sommet et l'éventuelle présence de contre-la-montre ne sont pas non plus officiels. Les villes-étapes citées ici ou là d'ici le 14 janvier ne sont donc pas des informations confirmées.
+
+Le parcours de la Vuelta 2027 sera connu dans la soirée du 14 janvier, avec la liste complète des 21 villes-étapes.
