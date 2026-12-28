@@ -16,7 +16,7 @@ tags: ["Vuelta 2027", "Grand Tour", "Galice", "Parcours"]
 
 La course se déroulera du 4 au 26 septembre 2027 et comptera 21 étapes. Le départ officiel sera donné le samedi 4 septembre à Saint-Jacques-de-Compostelle, avec une étape en ligne, et non un contre-la-montre. L'arrivée est prévue à Madrid le dimanche 26 septembre.
 
-Cette annonce date du 13 septembre 2026, avant la dernière étape de l'édition en cours, à Grenade. La Galice y tiendra une place importante : le directeur de la course, Javier Guillén, a évoqué au moins quatre étapes dans la région, avec l'objectif de passer par ses quatre provinces.
+Le départ de Saint-Jacques et l'arrivée à Madrid ont été annoncés le 13 septembre 2026, avant la dernière étape de la Vuelta 2026, à Grenade. La Galice y tiendra une place importante : le directeur de la Vuelta, Javier Guillén, a évoqué au moins quatre étapes dans la région, avec l'objectif de passer par ses quatre provinces.
 
 ## Ce qui reste à connaître
 
