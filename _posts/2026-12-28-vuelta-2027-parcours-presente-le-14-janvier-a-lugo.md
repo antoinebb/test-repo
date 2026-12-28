@@ -4,7 +4,7 @@ title: "Vuelta 2027 : le parcours sera dévoilé le 14 janvier à Lugo"
 date: 2026-12-28 17:55:00 +0100
 format: Avant-course
 description: >-
-  La 82e Vuelta partira de Saint-Jacques-de-Compostelle le 4 septembre 2027. Son parcours sera présenté le 14 janvier à Lugo, avec les 21 villes-étapes.
+  La Vuelta 2027 partira de Saint-Jacques-de-Compostelle le 4 septembre 2027. Son parcours sera présenté le 14 janvier à Lugo, avec les 21 villes-étapes.
 chapo: >-
   La Vuelta 2027 se disputera du 4 au 26 septembre, de Saint-Jacques-de-Compostelle à Madrid. L'organisation dévoilera son parcours le jeudi 14 janvier à 20 h, à Lugo, en Galice. À ce jour, seuls le départ, l'arrivée, le nombre d'étapes et la présence marquée de la Galice sont officiels.
 tags: ["Vuelta 2027", "Grand Tour", "Galice", "Parcours"]
