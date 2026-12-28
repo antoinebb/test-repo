@@ -20,6 +20,6 @@ Le départ de Saint-Jacques et l'arrivée à Madrid ont été annoncés le 13 se
 
 ## Ce qui reste à connaître
 
-L'organisation n'a pas publié le tracé des étapes galiciennes, ni le lieu d'arrivée de la première étape. Les jours de repos, le nombre d'arrivées au sommet et l'éventuelle présence de contre-la-montre ne sont pas non plus officiels. Les villes-étapes citées ici ou là d'ici le 14 janvier ne sont donc pas des informations confirmées.
+À ce stade, les annonces disponibles ne détaillent ni le tracé des étapes galiciennes, ni le lieu d'arrivée de la première étape, ni les jours de repos, ni le nombre d'arrivées au sommet, ni l'éventuelle présence de contre-la-montre. Les villes-étapes citées ici ou là d'ici le 14 janvier ne sont donc pas des informations confirmées.
 
 Le parcours de la Vuelta 2027 sera connu dans la soirée du 14 janvier, avec la liste complète des 21 villes-étapes.
