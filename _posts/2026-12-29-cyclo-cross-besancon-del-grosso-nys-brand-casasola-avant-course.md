@@ -8,6 +8,16 @@ description: >-
 chapo: >-
   La Coupe du monde de cyclo-cross s'arrête mardi à Besançon, sa seule étape française de l'hiver. Sans Mathieu van der Poel ni Wout van Aert, Tibor Del Grosso peut prendre la tête du classement général. Chez les femmes, Lucinda Brand retrouve Sara Casasola deux jours après l'avoir battue à Namur.
 tags: ["Cyclo-cross", "Coupe du monde", "Tibor Del Grosso", "Thibau Nys", "Sara Casasola"]
+image: /assets/img/2026-12-29-michael-vanthourenhout-glasgow-2026.jpg
+image_width: 1150
+image_height: 920
+image_position: "center 25%"
+image_alt: "Michael Vanthourenhout, couvert de boue, sur son vélo de cyclo-cross devant des spectateurs"
+image_caption: "Photo d'archive : Michael Vanthourenhout à la Coupe du monde de cyclo-cross de Glasgow, le 13 décembre 2026. Image redimensionnée et compressée."
+image_credit: "Cs-wolves (Wikimedia Commons)"
+image_license: "CC BY-SA 4.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+image_source: "https://commons.wikimedia.org/wiki/File:Michael_Vanthourenhout_-_2026%E2%80%9327_UCI_Cyclo-cross_World_Cup,_Glasgow_(Men%27s_race,_lap_2).jpg"
 ---
 
 Départ des femmes à 13h40, des hommes à 15h10. En France, les deux courses sont à suivre en clair sur la chaîne L'Équipe, ainsi que sur Eurosport 2, à partir de 13h30 puis de 15h00. Quelque 10 000 spectateurs sont attendus à la Malcombe pour cette huitième manche sur douze.
