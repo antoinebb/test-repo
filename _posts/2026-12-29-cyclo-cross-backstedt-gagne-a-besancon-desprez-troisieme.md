@@ -8,6 +8,16 @@ description: >-
 chapo: >-
   Partie seule dès le premier tour dans la boue de la Malcombe, Zoe Bäckstedt a remporté mardi à Besançon la huitième manche de la Coupe du monde de cyclo-cross. La Britannique devance de 34 secondes Lucinda Brand et la Française Lison Desprez, battue au sprint pour la deuxième place. Sara Casasola, sixième, reste en tête du général.
 tags: ["Cyclo-cross", "Coupe du monde", "Zoe Bäckstedt", "Lison Desprez", "Femmes"]
+image: /assets/img/2026-12-29-zoe-backstedt-lievin-2025.jpg
+image_width: 850
+image_height: 1150
+image_position: "center 12%"
+image_alt: "Zoe Bäckstedt, casque bleu et maillot blanc de la Grande-Bretagne tachés de boue, sur son vélo de cyclo-cross"
+image_caption: "Photo d'archive : Zoe Bäckstedt aux championnats du monde de cyclo-cross à Liévin, en février 2025. Image redimensionnée et compressée."
+image_credit: "Rz98 (Wikimedia Commons)"
+image_license: "CC BY-SA 4.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+image_source: "https://commons.wikimedia.org/wiki/File:Cyclocross_Li%C3%A9vin_2025_-_Zoe_B%C3%A4ckstedt.jpg"
 ---
 
 À 22 ans, Bäckstedt tient sa première victoire en Coupe du monde chez les élites. Elle s'en était approchée trois fois : deuxième à Zonhoven en décembre 2024, à Maasmechelen un mois plus tard, puis à Gavere samedi dernier. Absente à Namur dimanche, elle s'est imposée en 47'47".
