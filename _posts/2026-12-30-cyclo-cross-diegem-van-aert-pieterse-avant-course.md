@@ -8,7 +8,16 @@ description: >-
 chapo: >-
   Trois jours après son succès à Namur, Wout van Aert est attendu ce mercredi soir au cyclo-cross nocturne de Diegem, en Belgique. Chez les femmes, Puck Pieterse y vise une quatrième victoire. Joran Wyseure et Aniek van Alphen, eux, défendent leur première place au classement général du Superprestige.
 tags: ["Cyclo-cross", "Superprestige", "Diegem", "Wout van Aert", "Puck Pieterse"]
+thumb: /assets/img/2026-12-30-wout-van-aert-namur-2026.jpg
+thumb_position: "center 22%"
+image_width: 1080
+image_height: 1440
 ---
+
+<figure class="hero inline portrait">
+  <img src="{{ '/assets/img/2026-12-30-wout-van-aert-namur-2026.jpg' | relative_url }}" alt="Wout van Aert, maillot jaune et casque gris, bleu et jaune, roule sur son vélo de cyclo-cross" width="1080" height="1440">
+  <figcaption>Wout van Aert avant la manche de Coupe du monde de Namur, le 27 décembre 2026. <span class="credit">Photo : Hoebele (Wikimedia Commons), version compressée · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026_Citadelcross_Namur_training_Wout_van_Aert.jpg" rel="noopener">source</a></span></figcaption>
+</figure>
 
 Diegem accueille ce 30 décembre la septième et avant-dernière manche du Superprestige, disputée sous les projecteurs. Les femmes s'élancent à 18 h 30, les hommes à 20 heures (heure de Paris). La finale est prévue le 2 janvier à Gullegem.
 
@@ -29,6 +38,11 @@ Au classement général, Joran Wyseure compte 80 points, soit onze de plus que l
 ## Pieterse à égalité avec Vos et Cant
 
 Victorieuse en 2022, 2023 et 2025, Puck Pieterse compte autant de succès à Diegem que Marianne Vos et Sanne Cant. Depuis 2011, aucune femme n'y a gagné plus de trois fois. La Néerlandaise a fait sa rentrée en cyclo-cross à Heusden-Zolder, où une crevaison l'a gênée et où elle a fini deuxième derrière Aniek van Alphen. Elle a ensuite pris la troisième place à Namur.
+
+<figure class="hero inline portrait">
+  <img src="{{ '/assets/img/2026-12-30-puck-pieterse-namur-2026.jpg' | relative_url }}" alt="Puck Pieterse, maillot orange et casque blanc, roule sur les pavés" width="1050" height="1575" loading="lazy">
+  <figcaption>Puck Pieterse avant la manche de Coupe du monde de Namur, le 27 décembre 2026. <span class="credit">Photo : Hoebele (Wikimedia Commons), version redimensionnée et compressée · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026_Citadelcross_Namur_training_Puck_Pieterse.jpg" rel="noopener">source</a></span></figcaption>
+</figure>
 
 Cette course de Namur a été remportée par la championne du monde, Lucinda Brand, elle aussi inscrite à Diegem, où elle s'était imposée en 2024. Mardi, à Besançon, Brand s'est classée deuxième derrière Zoe Bäckstedt. Ni cette dernière ni Sara Casasola, deuxième à Namur, ne figurent sur la liste de départ.
 
