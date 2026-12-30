@@ -18,6 +18,6 @@ Le Belge s'est notamment rendu sur la trouée d'Arenberg, sur le secteur de Mons
 
 ## Une reconnaissance sans départ à la clé
 
-Cette sortie ne signifie pas qu'Evenepoel prendra le départ de Paris-Roubaix en 2027. Lors du rendez-vous presse de son équipe, en décembre, il a été catégorique : « Ce n'est pas la peine d'attendre une surprise cette fois. C'est sûr à 100 % que je ne ferai pas Roubaix cette année » (traduction de l'anglais).
+Cette sortie ne signifie pas qu'Evenepoel prendra le départ de Paris-Roubaix en 2027. Lors du rendez-vous presse de son équipe, en décembre, il a été catégorique : « C'est sûr à 100 % que je ne ferai pas Roubaix cette année » (traduction de l'anglais).
 
 Il avait toutefois prévenu qu'il ferait, cet hiver, des essais et des reconnaissances de Roubaix.
