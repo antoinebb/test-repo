@@ -49,7 +49,7 @@ La deuxième place s'est jouée dans le dernier tour. Wyseure y a distancé Kuyp
 
 ## Le Superprestige est joué
 
-Au classement général, le coureur de Crelan-Corendon compte désormais 94 points, contre 69 pour Felipe Orts. Un vainqueur de manche en marque 15 : Wyseure ne peut donc plus être rejoint samedi 2 janvier à Gullegem.
+Au classement général, Wyseure (Crelan-Corendon) compte désormais 94 points, contre 69 pour Felipe Orts. Un vainqueur de manche en marque 15 : il ne peut donc plus être rejoint samedi 2 janvier à Gullegem.
 
 Il a gagné deux manches de la série cet hiver, à Middelkerke et à Heusden-Zolder. Orts, son dernier rival, a terminé 19e à Diegem et n'a marqué aucun point.
 
