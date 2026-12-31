@@ -8,6 +8,16 @@ description: >-
 chapo: >-
   Vainqueur à Namur puis à Diegem, Wout van Aert est attendu vendredi à Baal pour le GP Sven Nys. Chez les femmes, Lucinda Brand peut y obtenir sa 100e victoire en cyclo-cross. La course compte aussi pour le classement général du Trophée X2O.
 tags: ["Cyclo-cross", "Trophée X2O", "Baal", "Wout van Aert", "Lucinda Brand"]
+image: /assets/img/2026-12-31-lucinda-brand-glasgow-2026.jpg
+image_width: 1300
+image_height: 867
+image_position: "center 65%"
+image_alt: "Lucinda Brand, maillot de championne du monde taché de boue, roule sur un parcours boueux devant des spectateurs"
+image_caption: "Photo d'archive : Lucinda Brand à la Coupe du monde de cyclo-cross de Glasgow, le 13 décembre 2026. Image redimensionnée et compressée."
+image_credit: "Cs-wolves (Wikimedia Commons)"
+image_license: "CC BY-SA 4.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+image_source: "https://commons.wikimedia.org/wiki/File:Lucinda_Brand_-_2026%E2%80%9327_UCI_Cyclo-cross_World_Cup,_Glasgow_(Women%27s_race,_lap_3).jpg"
 ---
 
 Le GP Sven Nys se court vendredi 1er janvier à Baal, dans le Brabant flamand. Les femmes partent à 13h45, les hommes à 15h00 (heure de Paris). Les arrivées sont prévues vers 14h35 et 16h00. Les courses sont annoncées sur Eurosport et HBO Max. La liste de départ officielle n'est pas encore publiée.
