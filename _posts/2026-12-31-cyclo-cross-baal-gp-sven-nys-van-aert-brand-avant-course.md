@@ -20,7 +20,7 @@ image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 image_source: "https://commons.wikimedia.org/wiki/File:Lucinda_Brand_-_2026%E2%80%9327_UCI_Cyclo-cross_World_Cup,_Glasgow_(Women%27s_race,_lap_3).jpg"
 ---
 
-Le GP Sven Nys se court vendredi 1er janvier à Baal, dans le Brabant flamand. Les femmes partent à 13h45, les hommes à 15h00 (heure de Paris). Les arrivées sont prévues vers 14h35 et 16h00. Les courses sont annoncées sur Eurosport et HBO Max. L'organisation a publié jeudi les listes de départ.
+Le GP Sven Nys se court vendredi 1er janvier à Baal, dans le Brabant flamand. Les femmes partent à 13h45, les hommes à 15h00 (heure de Paris). Les arrivées sont prévues vers 14h35 et 16h00. Les courses sont annoncées sur Eurosport et HBO Max. L'organisation a publié les listes de départ.
 
 ## Van der Poel, inscrit au dernier moment
 
@@ -28,7 +28,7 @@ L'organisation a annoncé jeudi la présence de Mathieu van der Poel, qui n'avai
 
 Le Néerlandais a gagné ses trois courses de l'hiver, à Anvers, à Coxyde et à Gavere. Wout van Aert était au départ des trois : il a fini troisième, deuxième, puis cinquième.
 
-Tenant du titre à Baal, Van der Poel a remporté six des neuf dernières éditions, de 2018 à 2021, puis en 2024 et en 2026. Les trois autres sont revenues à Van Aert, en 2022, et à Eli Iserbyt, en 2023 et en 2025.
+Tenant du titre à Baal, Van der Poel a remporté six des neuf dernières éditions, de 2018 à 2021, puis en 2024 et en 2026. Les trois autres sont revenues à Van Aert et, deux fois, à Eli Iserbyt.
 
 ## Van Aert vise un troisième succès en six jours
 
@@ -57,7 +57,7 @@ Thibau Nys avait remporté les trois premières manches, avant de perdre la prem
 
 Vanthourenhout reste sur une deuxième place à Besançon et une quatrième à Diegem. Kuypers a gagné à Hofstade, puis terminé troisième à Loenhout et à Diegem. Nieuwenhuis, lui, a remporté la cinquième manche, à Loenhout.
 
-Ces six coureurs sont inscrits à Baal, comme Emiel Verstrynge, Quinten Hermans et Laurens Sweeck. Verstrynge avait fini deuxième à Baal le 1er janvier 2026, à 37 secondes de Van der Poel et devant Thibau Nys. Dimanche, il a pris la troisième place à Namur.
+Les six premiers du classement sont inscrits à Baal, comme Emiel Verstrynge, Quinten Hermans et Laurens Sweeck. Verstrynge avait fini deuxième à Baal le 1er janvier 2026, à 37 secondes de Van der Poel et devant Thibau Nys. Dimanche, il a pris la troisième place à Namur.
 
 ## Femmes : Brand à une victoire de la centaine
 
