@@ -8,16 +8,16 @@ description: >-
 chapo: >-
   Mathieu van der Poel a ajouté le GP Sven Nys à son programme. Il est annoncé vendredi à Baal face à Wout van Aert, vainqueur à Namur puis à Diegem. Chez les femmes, Lucinda Brand peut y obtenir sa 100e victoire en cyclo-cross. La course compte aussi pour le classement général du Trophée X2O.
 tags: ["Cyclo-cross", "Trophée X2O", "Mathieu van der Poel", "Wout van Aert", "Lucinda Brand"]
-image: /assets/img/2026-12-31-lucinda-brand-glasgow-2026.jpg
-image_width: 1300
-image_height: 867
-image_position: "center 65%"
-image_alt: "Lucinda Brand, maillot de championne du monde taché de boue, roule sur un parcours boueux devant des spectateurs"
-image_caption: "Photo d'archive : Lucinda Brand à la Coupe du monde de cyclo-cross de Glasgow, le 13 décembre 2026. Image redimensionnée et compressée."
-image_credit: "Cs-wolves (Wikimedia Commons)"
+image: /assets/img/2026-12-31-mathieu-van-der-poel-maasmechelen-2026.jpg
+image_width: 598
+image_height: 748
+image_position: "center 30%"
+image_alt: "Mathieu van der Poel, en maillot de leader de la Coupe du monde, lève un bouquet sur le podium"
+image_caption: "Photo d'archive : Mathieu van der Poel sur le podium de la Coupe du monde de cyclo-cross de Maasmechelen, le 24 janvier 2026. Image recadrée et compressée."
+image_credit: "Hoebele (Wikimedia Commons)"
 image_license: "CC BY-SA 4.0"
 image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-image_source: "https://commons.wikimedia.org/wiki/File:Lucinda_Brand_-_2026%E2%80%9327_UCI_Cyclo-cross_World_Cup,_Glasgow_(Women%27s_race,_lap_3).jpg"
+image_source: "https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_podium_men_Mathieu_van_der_Poel.jpg"
 ---
 
 Le GP Sven Nys se court vendredi 1er janvier à Baal, dans le Brabant flamand. Les femmes partent à 13h45, les hommes à 15h00 (heure de Paris). Les arrivées sont prévues vers 14h35 et 16h00. Les courses sont annoncées sur Eurosport et HBO Max. L'organisation a publié les listes de départ.
