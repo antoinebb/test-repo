@@ -16,7 +16,7 @@ Deux changements du règlement de l'UCI concernent la saison 2027, qui débute c
 
 À compter du 1er janvier 2027, une équipe route peut ajouter à son classement UCI les points gagnés par ses coureurs dans certaines épreuves d'autres disciplines que la route. Les points des manches individuelles de Coupe du monde ne sont pas reportés, et des critères spécifiques s'appliquent aux autres épreuves.
 
-L'UCI a publié une clarification de ce dispositif, datée du 19 octobre 2026. Parmi les coureurs qui pourraient en profiter figure Tom Pidcock.
+L'UCI a publié une clarification de ce dispositif. Parmi les coureurs qui pourraient en profiter figure Tom Pidcock.
 
 L'enjeu est celui du classement par équipes : un coureur qui brille hors de la route peut désormais rapporter des points à sa formation sur route.
 
