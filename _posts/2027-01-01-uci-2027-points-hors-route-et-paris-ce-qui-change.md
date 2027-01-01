@@ -10,7 +10,7 @@ chapo: >-
 tags: ["UCI", "Réglementation", "Saison 2027", "Cyclo-cross", "VTT"]
 ---
 
-Jusqu'à l'an dernier, seuls les résultats sur route comptaient dans le classement UCI des équipes sur route. Tom Pidcock est devenu champion du monde de VTT en 2026, mais ce titre n'a rapporté aucun point à son équipe, Pinarello-Q36.5. S'il le conserve en 2027, elle pourra en recevoir 300.
+Jusqu'à l'an dernier, seuls les résultats sur route comptaient dans le classement UCI des équipes sur route. Tom Pidcock est devenu champion du monde de VTT cross-country en 2026, mais ce titre n'a rapporté aucun point à son équipe, Pinarello-Q36.5. S'il le conserve en 2027, et s'il figure parmi les 20 meilleurs coureurs de l'équipe au classement UCI sur route, elle en recevra 300.
 
 ## Quels résultats rapportent des points ?
 
@@ -33,7 +33,7 @@ Ces points vont uniquement à l'équipe. Ils ne sont pas ajoutés au classement 
 
 ## Pourquoi est-ce important ?
 
-Le classement des équipes sur trois saisons sert à attribuer les licences WorldTour, qui donnent accès à la première division du cyclisme sur route. Chaque point peut donc compter. Les équipes dont un coureur gagne aussi dans d'autres disciplines sont les mieux placées pour en profiter : Pinarello-Q36.5 avec Tom Pidcock, ou Alpecin-Premier Tech avec Mathieu van der Poel, champion du monde de cyclo-cross en 2026.
+Le classement des équipes sur trois saisons sert à attribuer les licences WorldTour, qui donnent accès à la première division du cyclisme sur route. Chaque point peut donc compter. Les équipes dont un coureur gagne aussi dans d'autres disciplines semblent les mieux placées pour en profiter : Pinarello-Q36.5 avec Tom Pidcock, ou Alpecin-Premier Tech avec Mathieu van der Poel, champion du monde de cyclo-cross en 2026.
 
 ## Paris sportifs : une limite pour les sponsors
 
@@ -42,6 +42,6 @@ Une autre règle de l'UCI concerne les sociétés de paris sportifs qui sponsori
 Pour 2027, deux catégories n'y figurent pas :
 
 - les courses masculines de classe 1, c'est-à-dire les courses d'un jour classées 1.1 et les courses par étapes classées 2.1 ;
-- les courses féminines ProSeries, le deuxième niveau du calendrier féminin.
+- les courses féminines ProSeries, le niveau situé juste en dessous du WorldTour féminin.
 
 Ces sponsors ne peuvent donc pas y proposer de paris. Leurs équipes, elles, gardent le droit d'y participer.
