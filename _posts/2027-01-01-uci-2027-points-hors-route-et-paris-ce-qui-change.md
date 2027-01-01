@@ -1,32 +1,47 @@
 ---
 layout: post
-title: "UCI 2027 : points hors route et paris, ce qui change"
+title: "Cyclo-cross, VTT : des points UCI pour les équipes sur route"
 date: 2027-01-01 17:50:00 +0100
 format: Analyse
 description: >-
-  Depuis le 1er janvier, les équipes route cumulent des points gagnés dans d'autres disciplines. Les paris sponsorisés restent exclus des courses de classe 1.
+  En 2027, un titre mondial de cyclo-cross ou de VTT peut rapporter 300 points UCI à l'équipe sur route du coureur. Voici comment et à quelle condition.
 chapo: >-
-  La saison 2027 s'ouvre avec deux évolutions du règlement UCI. Les équipes route peuvent désormais ajouter à leur classement des points acquis par leurs coureurs dans d'autres disciplines. Côté paris, aucune course masculine de classe 1 ni aucune course féminine ProSeries n'a été autorisée pour les sociétés de paris qui sponsorisent des équipes.
-tags: ["UCI", "Réglementation", "Saison 2027", "Paris sportifs", "Cyclo-cross"]
+  Depuis ce 1er janvier, les équipes sur route peuvent aussi marquer des points UCI grâce aux résultats de leurs coureurs en cyclo-cross, en VTT, sur piste et en gravel. Un titre mondial individuel peut rapporter 300 points, plus qu'une victoire d'étape sur le Tour de France. Une condition : le coureur doit figurer parmi les 20 meilleurs de son équipe, ou les 8 meilleures chez les femmes.
+tags: ["UCI", "Réglementation", "Saison 2027", "Cyclo-cross", "VTT"]
 ---
 
-Deux changements du règlement de l'UCI concernent la saison 2027, qui débute ce 1er janvier. L'un touche au classement des équipes, l'autre aux sociétés de paris qui financent des formations.
+Jusqu'à l'an dernier, seuls les résultats sur route comptaient dans le classement UCI des équipes sur route. Tom Pidcock est devenu champion du monde de VTT en 2026, mais ce titre n'a rapporté aucun point à son équipe, Pinarello-Q36.5. S'il le conserve en 2027, elle pourra en recevoir 300.
 
-## Des points d'autres disciplines pour les équipes route
+## Quels résultats rapportent des points ?
 
-À compter du 1er janvier 2027, une équipe route peut ajouter à son classement UCI les points gagnés par ses coureurs dans certaines épreuves d'autres disciplines que la route. Les points des manches individuelles de Coupe du monde ne sont pas reportés, et des critères spécifiques s'appliquent aux autres épreuves.
+Le règlement de l'UCI retient deux types de résultats :
 
-L'UCI a publié une clarification de ce dispositif. Parmi les coureurs qui pourraient en profiter figure Tom Pidcock.
+- les championnats du monde de cyclo-cross, de VTT cross-country, de piste et de gravel ;
+- le classement final de la Coupe du monde ou de la Coupe des nations, en cyclo-cross, en VTT cross-country et sur piste.
 
-L'enjeu est celui du classement par équipes : un coureur qui brille hors de la route peut désormais rapporter des points à sa formation sur route.
+Gagner une seule manche de Coupe du monde ne rapporte donc rien à l'équipe sur route. C'est le classement de fin de saison qui compte.
 
-## Paris : aucune course de classe 1 masculine ni ProSeries féminine autorisée
+## Combien de points ?
 
-L'annexe à l'article 1.1.090 du règlement de l'UCI, mise à jour le 2 décembre 2026 après une date limite de demande fixée au 1er décembre, précise qu'aucune autorisation n'a été accordée à deux catégories pour 2027 : les courses masculines de classe 1 et les courses féminines ProSeries.
+Un titre mondial individuel vaut 300 points. Terminer premier du classement final de la Coupe du monde en vaut 200. À titre de comparaison, une victoire d'étape sur le Tour de France en vaut 210.
 
-La classe 1 regroupe les courses d'un jour classées 1.1 et les courses par étapes classées 2.1. Concrètement, une société de paris qui sponsorise une équipe ne peut pas proposer de marchés sur ces épreuves. Elle doit limiter son offre aux compétitions autorisées. Les équipes concernées peuvent toujours participer à ces courses.
+## À quelle condition ?
 
-## À retenir
+Le coureur doit figurer parmi les 20 meilleurs de son équipe au classement UCI sur route. Chez les femmes, la limite est fixée aux 8 meilleures. Au-delà, les résultats obtenus hors de la route n'apportent rien à l'équipe.
 
-- Le cumul des points hors route est en vigueur depuis le 1er janvier 2027.
-- Les paris des sponsors des équipes restent exclus des courses masculines de classe 1 et des ProSeries féminines pour la saison 2027.
+Ces points vont uniquement à l'équipe. Ils ne sont pas ajoutés au classement individuel du coureur sur route.
+
+## Pourquoi est-ce important ?
+
+Le classement des équipes sur trois saisons sert à attribuer les licences WorldTour, qui donnent accès à la première division du cyclisme sur route. Chaque point peut donc compter. Les équipes dont un coureur gagne aussi dans d'autres disciplines sont les mieux placées pour en profiter : Pinarello-Q36.5 avec Tom Pidcock, ou Alpecin-Premier Tech avec Mathieu van der Poel, champion du monde de cyclo-cross en 2026.
+
+## Paris sportifs : une limite pour les sponsors
+
+Une autre règle de l'UCI concerne les sociétés de paris sportifs qui sponsorisent des équipes. Elles ne peuvent proposer des paris que sur les courses autorisées par l'UCI, qui en publie la liste.
+
+Pour 2027, deux catégories n'y figurent pas :
+
+- les courses masculines de classe 1, c'est-à-dire les courses d'un jour classées 1.1 et les courses par étapes classées 2.1 ;
+- les courses féminines ProSeries, le deuxième niveau du calendrier féminin.
+
+Ces sponsors ne peuvent donc pas y proposer de paris. Leurs équipes, elles, gardent le droit d'y participer.
