@@ -6,11 +6,11 @@ format: Analyse
 description: >-
   En 2027, un titre mondial de cyclo-cross ou de VTT peut rapporter 300 points UCI à l'équipe sur route du coureur. Voici comment et à quelle condition.
 chapo: >-
-  Depuis ce 1er janvier, les équipes sur route peuvent aussi marquer des points UCI grâce aux résultats de leurs coureurs en cyclo-cross, en VTT, sur piste et en gravel. Un titre mondial individuel peut rapporter 300 points, plus qu'une victoire d'étape sur le Tour de France. Une condition : le coureur doit figurer parmi les 20 meilleurs de son équipe, ou les 8 meilleures chez les femmes.
+  Depuis ce 1er janvier, les équipes sur route peuvent aussi marquer des points UCI grâce aux résultats de leurs coureurs en cyclo-cross, en VTT, sur piste et en gravel. Un titre mondial de cyclo-cross, de VTT cross-country ou de gravel peut rapporter 300 points, plus qu'une victoire d'étape sur le Tour de France. Une condition : le coureur doit figurer parmi les 20 meilleurs de son équipe, ou les 8 meilleures chez les femmes.
 tags: ["UCI", "Réglementation", "Saison 2027", "Cyclo-cross", "VTT"]
 ---
 
-Jusqu'à l'an dernier, seuls les résultats sur route comptaient dans le classement UCI des équipes sur route. Tom Pidcock est devenu champion du monde de VTT cross-country en 2026, mais ce titre n'a rapporté aucun point à son équipe, Pinarello-Q36.5. S'il le conserve en 2027, et s'il figure parmi les 20 meilleurs coureurs de l'équipe au classement UCI sur route, elle en recevra 300.
+Jusqu'à l'an dernier, seuls les résultats sur route comptaient dans le classement UCI des équipes sur route. Tom Pidcock est devenu champion du monde de VTT cross-country en 2026, mais ce titre n'a rapporté aucun point à son équipe, Pinarello-Q36.5. S'il le conserve en 2027, et s'il figure parmi les 20 meilleurs coureurs de l'équipe au classement UCI sur route, elle pourra en recevoir 300.
 
 ## Quels résultats rapportent des points ?
 
@@ -23,7 +23,7 @@ Gagner une seule manche de Coupe du monde ne rapporte donc rien à l'équipe sur
 
 ## Combien de points ?
 
-Un titre mondial individuel vaut 300 points. Terminer premier du classement final de la Coupe du monde en vaut 200. À titre de comparaison, une victoire d'étape sur le Tour de France en vaut 210.
+Un titre mondial de cyclo-cross, de VTT cross-country ou de gravel vaut 300 points. En cyclo-cross et en VTT cross-country, terminer premier du classement final de la Coupe du monde en vaut 200. À titre de comparaison, une victoire d'étape sur le Tour de France en vaut 210.
 
 ## À quelle condition ?
 
