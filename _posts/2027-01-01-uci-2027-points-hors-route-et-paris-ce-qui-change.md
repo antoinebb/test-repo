@@ -24,7 +24,7 @@ L'enjeu est celui du classement par équipes : un coureur qui brille hors de la 
 
 L'annexe à l'article 1.1.090 du règlement de l'UCI, mise à jour le 2 décembre 2026 après une date limite de demande fixée au 1er décembre, précise qu'aucune autorisation n'a été accordée à deux catégories pour 2027 : les courses masculines de classe 1 et les courses féminines ProSeries.
 
-La classe 1 regroupe les courses d'un jour classées 1.1 et les courses par étapes classées 2.1. Concrètement, une société de paris qui sponsorise une équipe ne peut pas proposer de marchés sur ces épreuves. Elle doit limiter son offre aux compétitions autorisées.
+La classe 1 regroupe les courses d'un jour classées 1.1 et les courses par étapes classées 2.1. Concrètement, une société de paris qui sponsorise une équipe ne peut pas proposer de marchés sur ces épreuves. Elle doit limiter son offre aux compétitions autorisées. Les équipes concernées peuvent toujours participer à ces courses.
 
 ## À retenir
 
